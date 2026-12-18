@@ -33,7 +33,7 @@ Key fixtures the site must reproduce, and does (also unit-tested in `web/src/tes
 | Typecheck | `npm run typecheck` | pass |
 | Unit tests (Vitest) | `npm test` | **34 passed** (formatters, loan calculator incl. 0% rate and boundary inputs, odds, scenario selectors vs data, registry ↔ manifest ↔ pages, WCAG contrast of heat cells) |
 | Production build | `npx vite build` | pass |
-| Browser e2e (Playwright, desktop 1440 + mobile 390, served under `/All-Lending-Club/`) | `npx playwright test` | **runs in CI**. Playwright browsers are not installed on the authoring machine, so the suite was not run locally; its assertions were checked one by one against the built site in a browser |
+| Browser e2e (Playwright, desktop 1440 + mobile 390, served under `/All-Lending-Club/`) | `npx playwright test` | **CI** (first run: 42 passed, 2 failed on 360 px header overflow, since fixed). Not run locally: Playwright browsers are not installed on the authoring machine |
 
 ## 3. Manual browser checks on the production build (served under `/All-Lending-Club/`)
 
@@ -42,7 +42,7 @@ Key fixtures the site must reproduce, and does (also unit-tested in `web/src/tes
 - Deep links (`#/risk-lab?ret=0.5&model=…`) restore state; unsupported values (`ret=0.85`) fall back to a computed grid point rather than interpolating.
 - Corrupt JSON and HTTP 500 responses show an error with **Retry** and draw nothing.
 - CSV export contains raw canonical units in the header (for example `Retention [fraction]`, `Capital deployed [USD]`).
-- **Responsive:** no horizontal page overflow at 375, 768 and 1024 px (the e2e suite adds 360 px). Two overflow bugs were found and fixed: grid columns that could not shrink, and a long no-wrap badge.
+- **Responsive:** no horizontal page overflow at 360, 375, 768 and 1024 px. Three overflow bugs were found and fixed: grid columns that could not shrink, a long no-wrap badge, and (caught by the CI 360 px test) the header title, which now truncates.
 - **Accessibility sweep on every route:** all images have alt text, all inputs have labels, heading levels never skip, one `h1` per page, no duplicate ids, and all text meets WCAG AA contrast. Fixed during QA: kicker grey (4.27 → 5.5:1), heat-cell text colour now computed from the blended background, heading skips on Overview and Risk lab.
 
 ## 4. Performance (local, unthrottled desktop; not a throttled mobile run)
