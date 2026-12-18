@@ -9,6 +9,7 @@ The work covers econometrics (weighted GLMs, WOE/IV, VIF), machine learning (Lig
 | **Notebook** | [`notebooks/all-lending-club-reboot.ipynb`](notebooks/all-lending-club-reboot.ipynb) (62 cells, run on Kaggle) |
 | **Write-ups** | [`reports/`](reports/), seven Markdown reports, one per stage |
 | **All outputs** | [`results/`](results/README.md): 30 figures, 116 tables (CSV), 43 printed outputs |
+| **New to credit risk?** | The [project wiki](https://github.com/Harsh54pro/All-Lending-Club/wiki) explains lending basics, every feature and buzzword (A–Z glossary), the models and metrics, and includes interview Q&A |
 
 ---
 
