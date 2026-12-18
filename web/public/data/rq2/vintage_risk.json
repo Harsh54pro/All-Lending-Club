@@ -1,0 +1,182 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq2.vintage_risk",
+ "title": "Observed default rate by mature vintage and term",
+ "cohort_id": "mature_resolved",
+ "cohort": {
+  "id": "mature_resolved",
+  "label": "Mature resolved loans (36m through 2015, 60m through 2013)",
+  "population_count": 676302,
+  "observed_defaults": 100546,
+  "scope": "historically originated, resolved outcomes"
+ },
+ "source": {
+  "report_id": "D3",
+  "report_file": "lending_club_rq2_exploratory_findings.md",
+  "section": "4.1",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq2_exploratory_findings.md#41-mature-vintage-risk-and-loan-sizes",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   19
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": null
+ },
+ "units": {
+  "total": "count",
+  "known": "count",
+  "defaults": "count",
+  "observed_pd": "fraction",
+  "average_loan_usd": "USD",
+  "total_loan_usd": "USD",
+  "coverage": "fraction"
+ },
+ "rows": [
+  {
+   "year": 2007,
+   "term_months": 36,
+   "total": 603,
+   "known": 603,
+   "defaults": 158,
+   "observed_pd": 0.262,
+   "average_loan_usd": 8254.52,
+   "total_loan_usd": 4977475.0,
+   "coverage": 1.0
+  },
+  {
+   "year": 2008,
+   "term_months": 36,
+   "total": 2393,
+   "known": 2393,
+   "defaults": 496,
+   "observed_pd": 0.2073,
+   "average_loan_usd": 8825.43,
+   "total_loan_usd": 21119250.0,
+   "coverage": 1.0
+  },
+  {
+   "year": 2009,
+   "term_months": 36,
+   "total": 5281,
+   "known": 5281,
+   "defaults": 723,
+   "observed_pd": 0.1369,
+   "average_loan_usd": 9833.03,
+   "total_loan_usd": 51928250.0,
+   "coverage": 1.0
+  },
+  {
+   "year": 2010,
+   "term_months": 36,
+   "total": 9156,
+   "known": 9156,
+   "defaults": 1000,
+   "observed_pd": 0.1092,
+   "average_loan_usd": 9801.32,
+   "total_loan_usd": 89740900.0,
+   "coverage": 1.0
+  },
+  {
+   "year": 2010,
+   "term_months": 60,
+   "total": 3381,
+   "known": 3381,
+   "defaults": 757,
+   "observed_pd": 0.2239,
+   "average_loan_usd": 12496.79,
+   "total_loan_usd": 42251650.0,
+   "coverage": 1.0
+  },
+  {
+   "year": 2011,
+   "term_months": 36,
+   "total": 14101,
+   "known": 14101,
+   "defaults": 1499,
+   "observed_pd": 0.1063,
+   "average_loan_usd": 9421.14,
+   "total_loan_usd": 132847400.0,
+   "coverage": 1.0
+  },
+  {
+   "year": 2011,
+   "term_months": 60,
+   "total": 7620,
+   "known": 7620,
+   "defaults": 1798,
+   "observed_pd": 0.236,
+   "average_loan_usd": 16907.66,
+   "total_loan_usd": 128836400.0,
+   "coverage": 1.0
+  },
+  {
+   "year": 2012,
+   "term_months": 36,
+   "total": 43470,
+   "known": 43470,
+   "defaults": 5903,
+   "observed_pd": 0.1358,
+   "average_loan_usd": 11681.6,
+   "total_loan_usd": 507799100.0,
+   "coverage": 1.0
+  },
+  {
+   "year": 2012,
+   "term_months": 60,
+   "total": 9897,
+   "known": 9897,
+   "defaults": 2741,
+   "observed_pd": 0.277,
+   "average_loan_usd": 21280.38,
+   "total_loan_usd": 210611900.0,
+   "coverage": 1.0
+  },
+  {
+   "year": 2013,
+   "term_months": 36,
+   "total": 100422,
+   "known": 100422,
+   "defaults": 12378,
+   "observed_pd": 0.1233,
+   "average_loan_usd": 12667.46,
+   "total_loan_usd": 1272091000.0,
+   "coverage": 1.0
+  },
+  {
+   "year": 2013,
+   "term_months": 60,
+   "total": 34392,
+   "known": 34382,
+   "defaults": 8646,
+   "observed_pd": 0.2515,
+   "average_loan_usd": 20663.93,
+   "total_loan_usd": 710673800.0,
+   "coverage": 0.9997
+  },
+  {
+   "year": 2014,
+   "term_months": 36,
+   "total": 162570,
+   "known": 162570,
+   "defaults": 22315,
+   "observed_pd": 0.1373,
+   "average_loan_usd": 12585.6,
+   "total_loan_usd": 2046041000.0,
+   "coverage": 1.0
+  },
+  {
+   "year": 2015,
+   "term_months": 36,
+   "total": 283173,
+   "known": 283026,
+   "defaults": 42132,
+   "observed_pd": 0.1489,
+   "average_loan_usd": 12806.52,
+   "total_loan_usd": 3626461000.0,
+   "coverage": 0.9995
+  }
+ ]
+}

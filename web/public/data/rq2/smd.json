@@ -1,0 +1,173 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq2.smd",
+ "title": "Standardised mean differences, default minus non-default",
+ "cohort_id": "mature_resolved",
+ "cohort": {
+  "id": "mature_resolved",
+  "label": "Mature resolved loans (36m through 2015, 60m through 2013)",
+  "population_count": 676302,
+  "observed_defaults": 100546,
+  "scope": "historically originated, resolved outcomes"
+ },
+ "source": {
+  "report_id": "D3",
+  "report_file": "lending_club_rq2_exploratory_findings.md",
+  "section": "7",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq2_exploratory_findings.md#7-economic-comparison-of-defaulters-and-non-defaulters-cell-9",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   22
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": null
+ },
+ "units": {
+  "smd": "standard deviations",
+  "means": "feature units"
+ },
+ "rows": [
+  {
+   "feature": "int_rate",
+   "mean_non_default": 12.1012,
+   "mean_default": 14.4698,
+   "median_non_default": 11.99,
+   "median_default": 14.09,
+   "mean_difference": 2.3686,
+   "smd": 0.5803
+  },
+  {
+   "feature": "fico_range_low",
+   "mean_non_default": 696.9952,
+   "mean_default": 686.7737,
+   "median_non_default": 690.0,
+   "median_default": 680.0,
+   "mean_difference": -10.2215,
+   "smd": -0.3573
+  },
+  {
+   "feature": "term_months",
+   "mean_non_default": 37.7231,
+   "mean_default": 39.3279,
+   "median_non_default": 36.0,
+   "median_default": 36.0,
+   "mean_difference": 1.6048,
+   "smd": 0.2192
+  },
+  {
+   "feature": "dti",
+   "mean_non_default": 17.2706,
+   "mean_default": 19.0735,
+   "median_non_default": 16.75,
+   "median_default": 18.86,
+   "mean_difference": 1.8029,
+   "smd": 0.2171
+  },
+  {
+   "feature": "inq_last_6mths",
+   "mean_non_default": 0.6839,
+   "mean_default": 0.895,
+   "median_non_default": 0.0,
+   "median_default": 1.0,
+   "mean_difference": 0.211,
+   "smd": 0.1966
+  },
+  {
+   "feature": "revol_util",
+   "mean_non_default": 53.6905,
+   "mean_default": 57.1338,
+   "median_non_default": 54.4,
+   "median_default": 58.3,
+   "mean_difference": 3.4432,
+   "smd": 0.1453
+  },
+  {
+   "feature": "annual_inc",
+   "mean_non_default": 74379.7024,
+   "mean_default": 65503.6942,
+   "median_non_default": 63000.0,
+   "median_default": 55000.0,
+   "mean_difference": -8876.0082,
+   "smd": -0.1352
+  },
+  {
+   "feature": "revol_bal",
+   "mean_non_default": 16105.4341,
+   "mean_default": 14432.1008,
+   "median_non_default": 11067.0,
+   "median_default": 10354.0,
+   "mean_difference": -1673.3333,
+   "smd": -0.0806
+  },
+  {
+   "feature": "pub_rec_bankruptcies",
+   "mean_non_default": 0.1175,
+   "mean_default": 0.1399,
+   "median_non_default": 0.0,
+   "median_default": 0.0,
+   "mean_difference": 0.0224,
+   "smd": 0.0601
+  },
+  {
+   "feature": "pub_rec",
+   "mean_non_default": 0.1906,
+   "mean_default": 0.2217,
+   "median_non_default": 0.0,
+   "median_default": 0.0,
+   "mean_difference": 0.0311,
+   "smd": 0.0502
+  },
+  {
+   "feature": "total_acc",
+   "mean_non_default": 24.6937,
+   "mean_default": 24.1688,
+   "median_non_default": 23.0,
+   "median_default": 22.0,
+   "mean_difference": -0.525,
+   "smd": -0.0446
+  },
+  {
+   "feature": "delinq_2yrs",
+   "mean_non_default": 0.3036,
+   "mean_default": 0.3329,
+   "median_non_default": 0.0,
+   "median_default": 0.0,
+   "mean_difference": 0.0293,
+   "smd": 0.0336
+  },
+  {
+   "feature": "open_acc",
+   "mean_non_default": 11.2226,
+   "mean_default": 11.3954,
+   "median_non_default": 10.0,
+   "median_default": 10.0,
+   "mean_difference": 0.1728,
+   "smd": 0.0331
+  },
+  {
+   "feature": "installment",
+   "mean_non_default": 419.0811,
+   "mean_default": 427.1726,
+   "median_non_default": 354.37,
+   "median_default": 360.595,
+   "mean_difference": 8.0914,
+   "smd": 0.0314
+  },
+  {
+   "feature": "loan_amnt",
+   "mean_non_default": 13051.4769,
+   "mean_default": 13213.8601,
+   "median_non_default": 11000.0,
+   "median_default": 11000.0,
+   "mean_difference": 162.3831,
+   "smd": 0.0201
+  }
+ ],
+ "population_counts": {
+  "non_default": 575756,
+  "default": 100546
+ }
+}

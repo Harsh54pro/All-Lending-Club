@@ -1,0 +1,124 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq2.cohort",
+ "title": "Cohort construction and chronological split",
+ "cohort_id": "originated_2007_2018",
+ "cohort": {
+  "id": "originated_2007_2018",
+  "label": "Originated loans 2007–2018",
+  "population_count": 2260668,
+  "scope": "historically originated loans (33 metadata rows excluded)"
+ },
+ "source": {
+  "report_id": "D3",
+  "report_file": "lending_club_rq2_exploratory_findings.md",
+  "section": "4",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq2_exploratory_findings.md#4-final-primary-modelling-population",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   18,
+   34
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": null
+ },
+ "units": {
+  "total": "count",
+  "non_default": "count",
+  "default": "count",
+  "unresolved": "count",
+  "coverage": "fraction",
+  "observed_pd": "fraction",
+  "originated_usd": "USD (converted from $M)"
+ },
+ "rows": [
+  {
+   "population": "All Originated Loans",
+   "total": 2260668,
+   "non_default": 1078739,
+   "default": 269360,
+   "unresolved": 912569,
+   "coverage": 0.5963,
+   "observed_pd": 0.1998,
+   "originated_usd": 34016120000
+  },
+  {
+   "population": "All Known Outcomes",
+   "total": 1348099,
+   "non_default": 1078739,
+   "default": 269360,
+   "unresolved": 0,
+   "coverage": 1.0,
+   "observed_pd": 0.1998,
+   "originated_usd": 19424760000
+  },
+  {
+   "population": "Mature 36-Month Loans",
+   "total": 621169,
+   "non_default": 534418,
+   "default": 86604,
+   "unresolved": 147,
+   "coverage": 0.9998,
+   "observed_pd": 0.1395,
+   "originated_usd": 7753010000
+  },
+  {
+   "population": "Mature 60-Month Loans",
+   "total": 55290,
+   "non_default": 41338,
+   "default": 13942,
+   "unresolved": 10,
+   "coverage": 0.9998,
+   "observed_pd": 0.2522,
+   "originated_usd": 1092370000
+  },
+  {
+   "population": "Combined Mature Population",
+   "total": 676459,
+   "non_default": 575756,
+   "default": 100546,
+   "unresolved": 157,
+   "coverage": 0.9998,
+   "observed_pd": 0.1487,
+   "originated_usd": 8845380000
+  },
+  {
+   "population": "Mature Known Outcomes",
+   "total": 676302,
+   "non_default": 575756,
+   "default": 100546,
+   "unresolved": 0,
+   "coverage": 1.0,
+   "observed_pd": 0.1487,
+   "originated_usd": 8843070000
+  }
+ ],
+ "raw_accepted_records": 2260701,
+ "metadata_rows_excluded": 33,
+ "split": [
+  {
+   "split": "train",
+   "years": "2007–2013",
+   "loans": 175426,
+   "defaults": 22157,
+   "observed_pd": 0.126304
+  },
+  {
+   "split": "validation",
+   "years": "2014",
+   "loans": 162570,
+   "defaults": 22315,
+   "observed_pd": 0.137264
+  },
+  {
+   "split": "holdout",
+   "years": "2015",
+   "loans": 283026,
+   "defaults": 42132,
+   "observed_pd": 0.148863
+  }
+ ]
+}

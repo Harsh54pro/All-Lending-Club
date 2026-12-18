@@ -1,0 +1,116 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq1.feature_audit",
+ "title": "Comparable accepted/rejected fields",
+ "cohort_id": "raw_files_2007_2018",
+ "cohort": {
+  "id": "raw_files_2007_2018",
+  "label": "Raw accepted + rejected files, 2007–2018Q4",
+  "accepted_records": 2260701,
+  "rejected_records": 27648741,
+  "scope": "raw records, not unique applicants"
+ },
+ "source": {
+  "report_id": "D1",
+  "report_file": "lending_club_underwriting_findings.md",
+  "section": "2",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_underwriting_findings.md#2-dataset-and-comparable-features",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   3
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": "Missing shares from notebook cell 3; caveats summarise D1 section 2 and D2 section 3."
+ },
+ "units": {
+  "accepted_missing": "fraction",
+  "rejected_missing": "fraction",
+  "accepted_unique": "count",
+  "rejected_unique": "count"
+ },
+ "rows": [
+  {
+   "accepted_feature": "loan_amnt",
+   "rejected_feature": "Amount Requested",
+   "accepted_missing": 1.5e-05,
+   "rejected_missing": 0.0,
+   "accepted_unique": 1572,
+   "rejected_unique": 3640,
+   "caveat": "Issued amount vs requested amount: not necessarily the same quantity.",
+   "rq1_model_use": "used (banded)"
+  },
+  {
+   "accepted_feature": "issue_d",
+   "rejected_feature": "Application Date",
+   "accepted_missing": 1.5e-05,
+   "rejected_missing": 0.0,
+   "accepted_unique": 139,
+   "rejected_unique": 4238,
+   "caveat": "Different events: issuance month vs application date.",
+   "rq1_model_use": "year effects"
+  },
+  {
+   "accepted_feature": "title",
+   "rejected_feature": "Loan Title",
+   "accepted_missing": 0.010333,
+   "rejected_missing": 4.7e-05,
+   "accepted_unique": 63154,
+   "rejected_unique": 73927,
+   "caveat": "Free text, different standardisation.",
+   "rq1_model_use": "not used"
+  },
+  {
+   "accepted_feature": "dti",
+   "rejected_feature": "Debt-To-Income Ratio",
+   "accepted_missing": 0.000771,
+   "rejected_missing": 0.0,
+   "accepted_unique": 10845,
+   "rejected_unique": 126145,
+   "caveat": "Rejected DTI stored as percentage strings; negative values look like sentinels.",
+   "rq1_model_use": "used (banded)"
+  },
+  {
+   "accepted_feature": "zip_code",
+   "rejected_feature": "Zip Code",
+   "accepted_missing": 1.5e-05,
+   "rejected_missing": 1.1e-05,
+   "accepted_unique": 956,
+   "rejected_unique": 1001,
+   "caveat": "Masked 3-digit ZIP.",
+   "rq1_model_use": "not used"
+  },
+  {
+   "accepted_feature": "addr_state",
+   "rejected_feature": "State",
+   "accepted_missing": 1.5e-05,
+   "rejected_missing": 1e-06,
+   "accepted_unique": 51,
+   "rejected_unique": 51,
+   "caveat": "Comparable geography.",
+   "rq1_model_use": "not used"
+  },
+  {
+   "accepted_feature": "emp_length",
+   "rejected_feature": "Employment Length",
+   "accepted_missing": 0.064998,
+   "rejected_missing": 0.034409,
+   "accepted_unique": 11,
+   "rejected_unique": 11,
+   "caveat": "Rejected file concentrates at '< 1 year' and '5 years' — probable recording difference.",
+   "rq1_model_use": "benchmarked, suspect"
+  },
+  {
+   "accepted_feature": "policy_code",
+   "rejected_feature": "Policy Code",
+   "accepted_missing": 1.5e-05,
+   "rejected_missing": 3.3e-05,
+   "accepted_unique": 1,
+   "rejected_unique": 2,
+   "caveat": "Perfectly separates the two files — leakage, excluded from models.",
+   "rq1_model_use": "excluded (leakage)"
+  }
+ ]
+}

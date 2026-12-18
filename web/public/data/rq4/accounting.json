@@ -1,0 +1,146 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq4.accounting",
+ "title": "Payment identity reconciliation and gross cash economics",
+ "cohort_id": "resolved_36m_2007_2015",
+ "cohort": {
+  "id": "resolved_36m_2007_2015",
+  "label": "Resolved 36-month loans, 2007–2015",
+  "population_count": 621022
+ },
+ "source": {
+  "report_id": "D7",
+  "report_file": "lending_club_rq4_final.md",
+  "section": "4",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq4_final.md#4-accounting-and-undiscounted-economics-cell-38",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   50
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": null
+ },
+ "units": {
+  "usd": "USD",
+  "within": "fraction",
+  "gross_return": "fraction"
+ },
+ "rows": [
+  {
+   "reconstruction": "payment_without_recoveries",
+   "mean_diff_usd": 126.1264,
+   "median_diff_usd": 0.0,
+   "mae_usd": 126.1278,
+   "p99_abs_usd": 2728.4618,
+   "within_1": 0.892976,
+   "within_10": 0.898139
+  },
+  {
+   "reconstruction": "payment_with_recoveries",
+   "mean_diff_usd": 0.0,
+   "median_diff_usd": 0.0,
+   "mae_usd": 0.0015,
+   "p99_abs_usd": 0.0049,
+   "within_1": 1.0,
+   "within_10": 1.0
+  },
+  {
+   "reconstruction": "payment_net_collection_fee",
+   "mean_diff_usd": 20.3642,
+   "median_diff_usd": 0.0,
+   "mae_usd": 20.3657,
+   "p99_abs_usd": 470.5442,
+   "within_1": 0.899743,
+   "within_10": 0.910082
+  }
+ ],
+ "cash_summary": [
+  {
+   "period": "Training",
+   "outcome": "Non-default",
+   "loans": 153269,
+   "mean_funded_usd": 11887.8712,
+   "mean_interest_usd": 2024.8289,
+   "mean_principal_usd": 11887.8711,
+   "mean_recoveries_usd": 0.0,
+   "mean_gross_surplus_usd": 2025.415,
+   "median_gross_surplus_usd": 1626.53,
+   "aggregate_gross_surplus_usd": 310433300,
+   "capital_weighted_gross_return": 0.170377,
+   "share_negative": 0.0
+  },
+  {
+   "period": "Training",
+   "outcome": "Default",
+   "loans": 22157,
+   "mean_funded_usd": 11479.7073,
+   "mean_interest_usd": 1725.9657,
+   "mean_principal_usd": 4785.8423,
+   "mean_recoveries_usd": 767.1283,
+   "mean_gross_surplus_usd": -4197.6527,
+   "median_gross_surplus_usd": -3143.81,
+   "aggregate_gross_surplus_usd": -93007400,
+   "capital_weighted_gross_return": -0.365659,
+   "share_negative": 0.867672
+  },
+  {
+   "period": "Validation",
+   "outcome": "Non-default",
+   "loans": 140255,
+   "mean_funded_usd": 12656.5185,
+   "mean_interest_usd": 1976.6731,
+   "mean_principal_usd": 12656.5184,
+   "mean_recoveries_usd": 0.0,
+   "mean_gross_surplus_usd": 1977.2829,
+   "median_gross_surplus_usd": 1547.16,
+   "aggregate_gross_surplus_usd": 277323800,
+   "capital_weighted_gross_return": 0.156226,
+   "share_negative": 0.0
+  },
+  {
+   "period": "Validation",
+   "outcome": "Default",
+   "loans": 22315,
+   "mean_funded_usd": 12139.8499,
+   "mean_interest_usd": 1794.8534,
+   "mean_principal_usd": 5210.4255,
+   "mean_recoveries_usd": 951.6786,
+   "mean_gross_surplus_usd": -4179.5739,
+   "median_gross_surplus_usd": -3105.81,
+   "aggregate_gross_surplus_usd": -93267200,
+   "capital_weighted_gross_return": -0.344285,
+   "share_negative": 0.869639
+  },
+  {
+   "period": "Testing",
+   "outcome": "Non-default",
+   "loans": 240894,
+   "mean_funded_usd": 12868.0657,
+   "mean_interest_usd": 1800.4232,
+   "mean_principal_usd": 12868.0657,
+   "mean_recoveries_usd": 0.0,
+   "mean_gross_surplus_usd": 1801.4272,
+   "median_gross_surplus_usd": 1385.474,
+   "aggregate_gross_surplus_usd": 433953000,
+   "capital_weighted_gross_return": 0.139992,
+   "share_negative": 0.0
+  },
+  {
+   "period": "Testing",
+   "outcome": "Default",
+   "loans": 42132,
+   "mean_funded_usd": 12448.0436,
+   "mean_interest_usd": 1664.5186,
+   "mean_principal_usd": 5162.9765,
+   "mean_recoveries_usd": 951.6115,
+   "mean_gross_surplus_usd": -4664.3858,
+   "median_gross_surplus_usd": -3396.67,
+   "aggregate_gross_surplus_usd": -196519900,
+   "capital_weighted_gross_return": -0.374708,
+   "share_negative": 0.890463
+  }
+ ]
+}

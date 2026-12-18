@@ -1,0 +1,109 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq2.leaderboard_2014",
+ "title": "2014 validation leaderboard (raw scores, before calibration)",
+ "cohort_id": "valid_2014_36m",
+ "cohort": {
+  "id": "valid_2014_36m",
+  "label": "2014 validation · 36-month mature loans",
+  "year": 2014,
+  "term_months": 36,
+  "population_count": 162570,
+  "observed_defaults": 22315
+ },
+ "source": {
+  "report_id": "D5",
+  "report_file": "lending_club_rq2_machine_learning_final.md",
+  "section": "3",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq2_machine_learning_final.md#3-initial-boosting-experiments-cells-2324",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   31,
+   37,
+   38
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": "2014 was used for early stopping and model selection; not an independent test."
+ },
+ "units": {
+  "roc_auc": "probability",
+  "mean_predicted_pd": "fraction"
+ },
+ "rows": [
+  {
+   "model_id": "constant_baseline",
+   "variant": "benchmark",
+   "roc_auc": 0.5,
+   "gini": 0.0,
+   "average_precision": 0.1373,
+   "ks": 0.0,
+   "brier": 0.1185,
+   "log_loss": 0.4005,
+   "mean_predicted_pd": 0.126304,
+   "observed_pd": 0.137264
+  },
+  {
+   "model_id": "lc_subgrade",
+   "variant": "benchmark",
+   "roc_auc": 0.6593,
+   "gini": 0.3185,
+   "average_precision": 0.2156,
+   "ks": 0.2365,
+   "brier": 0.1142,
+   "log_loss": 0.3813,
+   "mean_predicted_pd": 0.13082,
+   "observed_pd": 0.137264
+  },
+  {
+   "model_id": "linear_logit",
+   "variant": "benchmark",
+   "roc_auc": 0.6519,
+   "gini": 0.3039,
+   "average_precision": 0.2171,
+   "ks": 0.2217,
+   "brier": 0.1145,
+   "log_loss": 0.383,
+   "mean_predicted_pd": 0.131024,
+   "observed_pd": 0.137264
+  },
+  {
+   "model_id": "contract_lgb_raw",
+   "variant": "tuned (Shallow Trees)",
+   "roc_auc": 0.6787,
+   "gini": 0.3574,
+   "average_precision": 0.2381,
+   "ks": 0.2625,
+   "brier": 0.1129,
+   "log_loss": 0.3763,
+   "mean_predicted_pd": 0.127903,
+   "observed_pd": 0.137264
+  },
+  {
+   "model_id": "independent_lgb_raw",
+   "variant": "tuned (Strong Regularization)",
+   "roc_auc": 0.6635,
+   "gini": 0.327,
+   "average_precision": 0.2259,
+   "ks": 0.235,
+   "brier": 0.1138,
+   "log_loss": 0.3801,
+   "mean_predicted_pd": 0.130054,
+   "observed_pd": 0.137264
+  },
+  {
+   "model_id": "hybrid_subgrade_lgb_raw",
+   "variant": "ablation set E (original hyperparameters)",
+   "roc_auc": 0.6787,
+   "gini": 0.3574,
+   "average_precision": 0.238,
+   "ks": 0.2618,
+   "brier": 0.1129,
+   "log_loss": 0.3763,
+   "mean_predicted_pd": 0.128345,
+   "observed_pd": 0.137264
+  }
+ ]
+}

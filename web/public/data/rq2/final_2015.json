@@ -1,0 +1,151 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq2.final_2015",
+ "title": "Retrospective 2015 holdout evaluation",
+ "cohort_id": "issued_2015_36m_resolved",
+ "cohort": {
+  "id": "issued_2015_36m_resolved",
+  "label": "2015 · 36-month originated loans",
+  "year": 2015,
+  "term_months": 36,
+  "population_count": 283026,
+  "observed_defaults": 42132,
+  "original_principal_usd": 3624300800,
+  "scope": "historically originated loans"
+ },
+ "source": {
+  "report_id": "D5",
+  "report_file": "lending_club_rq2_machine_learning_final.md",
+  "section": "9",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq2_machine_learning_final.md#9-final-2015-retrospective-holdout-cell-30",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   42
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": "expected_defaults_approx = mean predicted PD × 283,026 (derived, approximate)."
+ },
+ "units": {
+  "roc_auc": "probability",
+  "mean_predicted_pd": "fraction",
+  "observed_pd": "fraction",
+  "underprediction_pp": "percentage points"
+ },
+ "rows": [
+  {
+   "model_id": "hybrid_subgrade_lgb_cal",
+   "model": "Independent + Sub-grade — Calibrated",
+   "roc_auc": 0.68434,
+   "gini": 0.36868,
+   "average_precision": 0.25995,
+   "ks": 0.26543,
+   "brier": 0.12017,
+   "log_loss": 0.39425,
+   "mean_predicted_pd": 0.1329561,
+   "observed_pd": 0.1488626,
+   "expected_defaults_approx": 37630,
+   "underprediction_pp": 1.59065
+  },
+  {
+   "model_id": "contract_lgb_cal",
+   "model": "Contract-Aware LightGBM — Calibrated",
+   "roc_auc": 0.68564,
+   "gini": 0.37129,
+   "average_precision": 0.26042,
+   "ks": 0.27002,
+   "brier": 0.12019,
+   "log_loss": 0.39443,
+   "mean_predicted_pd": 0.1300933,
+   "observed_pd": 0.1488626,
+   "expected_defaults_approx": 36820,
+   "underprediction_pp": 1.87693
+  },
+  {
+   "model_id": "hybrid_subgrade_lgb_raw",
+   "model": "Independent + Sub-grade — Raw",
+   "roc_auc": 0.68434,
+   "gini": 0.36868,
+   "average_precision": 0.25995,
+   "ks": 0.26543,
+   "brier": 0.12058,
+   "log_loss": 0.39592,
+   "mean_predicted_pd": 0.1242177,
+   "observed_pd": 0.1488626,
+   "expected_defaults_approx": 35157,
+   "underprediction_pp": 2.46449
+  },
+  {
+   "model_id": "contract_lgb_raw",
+   "model": "Contract-Aware LightGBM — Raw",
+   "roc_auc": 0.68564,
+   "gini": 0.37129,
+   "average_precision": 0.26042,
+   "ks": 0.27002,
+   "brier": 0.12067,
+   "log_loss": 0.39651,
+   "mean_predicted_pd": 0.1210538,
+   "observed_pd": 0.1488626,
+   "expected_defaults_approx": 34261,
+   "underprediction_pp": 2.78088
+  },
+  {
+   "model_id": "lc_subgrade",
+   "model": "Lending Club Sub-grade",
+   "roc_auc": 0.67844,
+   "gini": 0.35688,
+   "average_precision": 0.24987,
+   "ks": 0.26194,
+   "brier": 0.1215,
+   "log_loss": 0.39852,
+   "mean_predicted_pd": 0.1252028,
+   "observed_pd": 0.1488626,
+   "expected_defaults_approx": 35436,
+   "underprediction_pp": 2.36598
+  },
+  {
+   "model_id": "independent_lgb_cal",
+   "model": "Independent LightGBM — Calibrated",
+   "roc_auc": 0.66532,
+   "gini": 0.33064,
+   "average_precision": 0.24446,
+   "ks": 0.23834,
+   "brier": 0.12147,
+   "log_loss": 0.39943,
+   "mean_predicted_pd": 0.1344048,
+   "observed_pd": 0.1488626,
+   "expected_defaults_approx": 38040,
+   "underprediction_pp": 1.44578
+  },
+  {
+   "model_id": "independent_lgb_raw",
+   "model": "Independent LightGBM — Raw",
+   "roc_auc": 0.66532,
+   "gini": 0.33064,
+   "average_precision": 0.24446,
+   "ks": 0.23834,
+   "brier": 0.12176,
+   "log_loss": 0.4006,
+   "mean_predicted_pd": 0.127323,
+   "observed_pd": 0.1488626,
+   "expected_defaults_approx": 36036,
+   "underprediction_pp": 2.15396
+  },
+  {
+   "model_id": "linear_logit",
+   "model": "Linear Logistic",
+   "roc_auc": 0.65286,
+   "gini": 0.30572,
+   "average_precision": 0.23373,
+   "ks": 0.22111,
+   "brier": 0.1226,
+   "log_loss": 0.40402,
+   "mean_predicted_pd": 0.1278158,
+   "observed_pd": 0.1488626,
+   "expected_defaults_approx": 36175,
+   "underprediction_pp": 2.10468
+  }
+ ]
+}

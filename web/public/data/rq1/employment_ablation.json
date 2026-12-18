@@ -1,0 +1,62 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq1.employment_ablation",
+ "title": "Out-of-time acceptance benchmark with and without employment",
+ "cohort_id": "acceptance_sample_300k",
+ "cohort": {
+  "id": "acceptance_sample_300k",
+  "label": "Stratified acceptance sample (100k accepted + 200k rejected, seed 42)",
+  "population_count": 300000,
+  "weights": {
+   "accepted": 22.60701,
+   "rejected": 138.243705
+  },
+  "scope": "sample with inverse sampling weights; restores record proportions, not selection bias"
+ },
+ "source": {
+  "report_id": "D2",
+  "report_file": "lending_club_rq1_final.md",
+  "section": "7",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq1_final.md#7-cell-12--out-of-time-validation",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   11
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": "Train 2007–2016, test 2017–2018, weighted evaluation. Acceptance target, not default."
+ },
+ "units": {
+  "roc_auc": "probability",
+  "average_precision": "probability",
+  "brier": "score",
+  "log_loss": "score",
+  "predicted_share": "fraction",
+  "observed_share": "fraction"
+ },
+ "rows": [
+  {
+   "model": "With Employment",
+   "with_employment": true,
+   "roc_auc": 0.9403,
+   "average_precision": 0.587,
+   "brier": 0.0296,
+   "log_loss": 0.1072,
+   "predicted_share": 0.064962,
+   "observed_share": 0.053907
+  },
+  {
+   "model": "Without Employment",
+   "with_employment": false,
+   "roc_auc": 0.7392,
+   "average_precision": 0.1134,
+   "brier": 0.054,
+   "log_loss": 0.2078,
+   "predicted_share": 0.101342,
+   "observed_share": 0.053907
+  }
+ ],
+ "no_skill_average_precision": 0.053907
+}

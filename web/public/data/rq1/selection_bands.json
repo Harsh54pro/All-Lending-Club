@@ -1,0 +1,324 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq1.selection_bands",
+ "title": "Observed issued-record share by band",
+ "cohort_id": "raw_files_2007_2018",
+ "cohort": {
+  "id": "raw_files_2007_2018",
+  "label": "Raw accepted + rejected files, 2007–2018Q4",
+  "accepted_records": 2260701,
+  "rejected_records": 27648741,
+  "scope": "raw records, not unique applicants"
+ },
+ "source": {
+  "report_id": "D2",
+  "report_file": "lending_club_rq1_final.md",
+  "section": "4",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq1_final.md#4-univariate-observed-acceptance-shares",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   8
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": "Univariate shares; not an individual approval probability."
+ },
+ "units": {
+  "accepted": "count",
+  "rejected": "count",
+  "total": "count",
+  "issued_record_share": "fraction"
+ },
+ "rows": [
+  {
+   "band": "[-inf, 500.0)",
+   "accepted": 0,
+   "rejected": 1319,
+   "total": 1319,
+   "issued_record_share": 0.0,
+   "feature": "loan_amount"
+  },
+  {
+   "band": "[500.0, 1000.0)",
+   "accepted": 33,
+   "rejected": 472,
+   "total": 505,
+   "issued_record_share": 0.0653,
+   "feature": "loan_amount"
+  },
+  {
+   "band": "[1000.0, 5000.0)",
+   "accepted": 214573,
+   "rejected": 6918566,
+   "total": 7133139,
+   "issued_record_share": 0.0301,
+   "feature": "loan_amount"
+  },
+  {
+   "band": "[5000.0, 10000.0)",
+   "accepted": 495455,
+   "rejected": 5895752,
+   "total": 6391207,
+   "issued_record_share": 0.0775,
+   "feature": "loan_amount"
+  },
+  {
+   "band": "[10000.0, 15000.0)",
+   "accepted": 527006,
+   "rejected": 5115830,
+   "total": 5642836,
+   "issued_record_share": 0.0934,
+   "feature": "loan_amount"
+  },
+  {
+   "band": "[15000.0, 20000.0)",
+   "accepted": 355499,
+   "rejected": 2494210,
+   "total": 2849709,
+   "issued_record_share": 0.1247,
+   "feature": "loan_amount"
+  },
+  {
+   "band": "[20000.0, 25000.0)",
+   "accepted": 290948,
+   "rejected": 2376133,
+   "total": 2667081,
+   "issued_record_share": 0.1091,
+   "feature": "loan_amount"
+  },
+  {
+   "band": "[25000.0, 30000.0)",
+   "accepted": 145311,
+   "rejected": 1359412,
+   "total": 1504723,
+   "issued_record_share": 0.0966,
+   "feature": "loan_amount"
+  },
+  {
+   "band": "[30000.0, 35000.0)",
+   "accepted": 100786,
+   "rejected": 1057834,
+   "total": 1158620,
+   "issued_record_share": 0.087,
+   "feature": "loan_amount"
+  },
+  {
+   "band": "[35000.0, 40001.0)",
+   "accepted": 131057,
+   "rejected": 2248395,
+   "total": 2379452,
+   "issued_record_share": 0.0551,
+   "feature": "loan_amount"
+  },
+  {
+   "band": "[40001.0, inf)",
+   "accepted": 0,
+   "rejected": 180818,
+   "total": 180818,
+   "issued_record_share": 0.0,
+   "feature": "loan_amount"
+  },
+  {
+   "band": "[-inf, 0.0)",
+   "accepted": 2,
+   "rejected": 1203063,
+   "total": 1203065,
+   "issued_record_share": 0.0,
+   "feature": "dti"
+  },
+  {
+   "band": "[0.0, 5.0)",
+   "accepted": 115069,
+   "rejected": 4148155,
+   "total": 4263224,
+   "issued_record_share": 0.027,
+   "feature": "dti"
+  },
+  {
+   "band": "[5.0, 10.0)",
+   "accepted": 292779,
+   "rejected": 2611715,
+   "total": 2904494,
+   "issued_record_share": 0.1008,
+   "feature": "dti"
+  },
+  {
+   "band": "[10.0, 15.0)",
+   "accepted": 447089,
+   "rejected": 2940294,
+   "total": 3387383,
+   "issued_record_share": 0.132,
+   "feature": "dti"
+  },
+  {
+   "band": "[15.0, 20.0)",
+   "accepted": 475217,
+   "rejected": 2926757,
+   "total": 3401974,
+   "issued_record_share": 0.1397,
+   "feature": "dti"
+  },
+  {
+   "band": "[20.0, 25.0)",
+   "accepted": 399409,
+   "rejected": 2561959,
+   "total": 2961368,
+   "issued_record_share": 0.1349,
+   "feature": "dti"
+  },
+  {
+   "band": "[25.0, 30.0)",
+   "accepted": 283361,
+   "rejected": 2105767,
+   "total": 2389128,
+   "issued_record_share": 0.1186,
+   "feature": "dti"
+  },
+  {
+   "band": "[30.0, 35.0)",
+   "accepted": 163044,
+   "rejected": 1717990,
+   "total": 1881034,
+   "issued_record_share": 0.0867,
+   "feature": "dti"
+  },
+  {
+   "band": "[35.0, 40.0)",
+   "accepted": 55790,
+   "rejected": 1440676,
+   "total": 1496466,
+   "issued_record_share": 0.0373,
+   "feature": "dti"
+  },
+  {
+   "band": "[40.0, 50.0)",
+   "accepted": 13446,
+   "rejected": 1954815,
+   "total": 1968261,
+   "issued_record_share": 0.0068,
+   "feature": "dti"
+  },
+  {
+   "band": "[50.0, 75.0)",
+   "accepted": 8974,
+   "rejected": 1525383,
+   "total": 1534357,
+   "issued_record_share": 0.0058,
+   "feature": "dti"
+  },
+  {
+   "band": "[75.0, 100.0)",
+   "accepted": 2210,
+   "rejected": 341640,
+   "total": 343850,
+   "issued_record_share": 0.0064,
+   "feature": "dti"
+  },
+  {
+   "band": "[100.0, inf)",
+   "accepted": 2567,
+   "rejected": 2170527,
+   "total": 2173094,
+   "issued_record_share": 0.0012,
+   "feature": "dti"
+  },
+  {
+   "band": "< 1 year",
+   "accepted": 189988,
+   "rejected": 22994315,
+   "total": 23184303,
+   "issued_record_share": 0.0082,
+   "feature": "employment"
+  },
+  {
+   "band": "1 year",
+   "accepted": 148403,
+   "rejected": 267840,
+   "total": 416243,
+   "issued_record_share": 0.3565,
+   "feature": "employment"
+  },
+  {
+   "band": "2 years",
+   "accepted": 203677,
+   "rejected": 199204,
+   "total": 402881,
+   "issued_record_share": 0.5056,
+   "feature": "employment"
+  },
+  {
+   "band": "3 years",
+   "accepted": 180753,
+   "rejected": 177344,
+   "total": 358097,
+   "issued_record_share": 0.5048,
+   "feature": "employment"
+  },
+  {
+   "band": "4 years",
+   "accepted": 136605,
+   "rejected": 121623,
+   "total": 258228,
+   "issued_record_share": 0.529,
+   "feature": "employment"
+  },
+  {
+   "band": "5 years",
+   "accepted": 139698,
+   "rejected": 2279466,
+   "total": 2419164,
+   "issued_record_share": 0.0577,
+   "feature": "employment"
+  },
+  {
+   "band": "6 years",
+   "accepted": 102628,
+   "rejected": 71625,
+   "total": 174253,
+   "issued_record_share": 0.589,
+   "feature": "employment"
+  },
+  {
+   "band": "7 years",
+   "accepted": 92695,
+   "rejected": 55666,
+   "total": 148361,
+   "issued_record_share": 0.6248,
+   "feature": "employment"
+  },
+  {
+   "band": "8 years",
+   "accepted": 91914,
+   "rejected": 65965,
+   "total": 157879,
+   "issued_record_share": 0.5822,
+   "feature": "employment"
+  },
+  {
+   "band": "9 years",
+   "accepted": 79395,
+   "rejected": 47954,
+   "total": 127349,
+   "issued_record_share": 0.6234,
+   "feature": "employment"
+  },
+  {
+   "band": "10+ years",
+   "accepted": 748005,
+   "rejected": 416384,
+   "total": 1164389,
+   "issued_record_share": 0.6424,
+   "feature": "employment"
+  },
+  {
+   "band": "Missing",
+   "accepted": 146940,
+   "rejected": 951355,
+   "total": 1098295,
+   "issued_record_share": 0.1338,
+   "feature": "employment"
+  }
+ ]
+}

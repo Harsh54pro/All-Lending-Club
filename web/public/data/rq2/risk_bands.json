@@ -1,0 +1,576 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq2.risk_bands",
+ "title": "Observed default rate by feature band",
+ "cohort_id": "mature_resolved",
+ "cohort": {
+  "id": "mature_resolved",
+  "label": "Mature resolved loans (36m through 2015, 60m through 2013)",
+  "population_count": 676302,
+  "observed_defaults": 100546,
+  "scope": "historically originated, resolved outcomes"
+ },
+ "source": {
+  "report_id": "D3",
+  "report_file": "lending_club_rq2_exploratory_findings.md",
+  "section": "8",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq2_exploratory_findings.md#8-nonlinear-default-relationships-cell-10",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   23
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": "Unadjusted associations; bands are left-inclusive; missing values excluded from bands."
+ },
+ "units": {
+  "loans": "count",
+  "defaults": "count",
+  "observed_pd": "fraction"
+ },
+ "rows": [
+  {
+   "feature": "fico_range_low",
+   "unit": "FICO lower bound",
+   "order": 0,
+   "band": "[0.0, 660.0)",
+   "loans": 489,
+   "defaults": 151,
+   "observed_pd": 0.30879,
+   "small_sample": true
+  },
+  {
+   "feature": "fico_range_low",
+   "unit": "FICO lower bound",
+   "order": 1,
+   "band": "[660.0, 670.0)",
+   "loans": 119402,
+   "defaults": 23812,
+   "observed_pd": 0.19943,
+   "small_sample": false
+  },
+  {
+   "feature": "fico_range_low",
+   "unit": "FICO lower bound",
+   "order": 2,
+   "band": "[670.0, 680.0)",
+   "loans": 113392,
+   "defaults": 20669,
+   "observed_pd": 0.18228,
+   "small_sample": false
+  },
+  {
+   "feature": "fico_range_low",
+   "unit": "FICO lower bound",
+   "order": 3,
+   "band": "[680.0, 690.0)",
+   "loans": 99358,
+   "defaults": 16682,
+   "observed_pd": 0.1679,
+   "small_sample": false
+  },
+  {
+   "feature": "fico_range_low",
+   "unit": "FICO lower bound",
+   "order": 4,
+   "band": "[690.0, 700.0)",
+   "loans": 85803,
+   "defaults": 12814,
+   "observed_pd": 0.14934,
+   "small_sample": false
+  },
+  {
+   "feature": "fico_range_low",
+   "unit": "FICO lower bound",
+   "order": 5,
+   "band": "[700.0, 720.0)",
+   "loans": 123350,
+   "defaults": 15344,
+   "observed_pd": 0.12439,
+   "small_sample": false
+  },
+  {
+   "feature": "fico_range_low",
+   "unit": "FICO lower bound",
+   "order": 6,
+   "band": "[720.0, 740.0)",
+   "loans": 65578,
+   "defaults": 6463,
+   "observed_pd": 0.09855,
+   "small_sample": false
+  },
+  {
+   "feature": "fico_range_low",
+   "unit": "FICO lower bound",
+   "order": 7,
+   "band": "[740.0, 760.0)",
+   "loans": 33156,
+   "defaults": 2666,
+   "observed_pd": 0.08041,
+   "small_sample": false
+  },
+  {
+   "feature": "fico_range_low",
+   "unit": "FICO lower bound",
+   "order": 8,
+   "band": "[760.0, 800.0)",
+   "loans": 29183,
+   "defaults": 1681,
+   "observed_pd": 0.0576,
+   "small_sample": false
+  },
+  {
+   "feature": "fico_range_low",
+   "unit": "FICO lower bound",
+   "order": 9,
+   "band": "[800.0, inf)",
+   "loans": 6591,
+   "defaults": 264,
+   "observed_pd": 0.04005,
+   "small_sample": false
+  },
+  {
+   "feature": "dti",
+   "unit": "percent",
+   "order": 0,
+   "band": "[0.0, 5.0)",
+   "loans": 35634,
+   "defaults": 3987,
+   "observed_pd": 0.11189,
+   "small_sample": false
+  },
+  {
+   "feature": "dti",
+   "unit": "percent",
+   "order": 1,
+   "band": "[5.0, 10.0)",
+   "loans": 96671,
+   "defaults": 11296,
+   "observed_pd": 0.11685,
+   "small_sample": false
+  },
+  {
+   "feature": "dti",
+   "unit": "percent",
+   "order": 2,
+   "band": "[10.0, 15.0)",
+   "loans": 143345,
+   "defaults": 18210,
+   "observed_pd": 0.12704,
+   "small_sample": false
+  },
+  {
+   "feature": "dti",
+   "unit": "percent",
+   "order": 3,
+   "band": "[15.0, 20.0)",
+   "loans": 148580,
+   "defaults": 21703,
+   "observed_pd": 0.14607,
+   "small_sample": false
+  },
+  {
+   "feature": "dti",
+   "unit": "percent",
+   "order": 4,
+   "band": "[20.0, 25.0)",
+   "loans": 121260,
+   "defaults": 20091,
+   "observed_pd": 0.16569,
+   "small_sample": false
+  },
+  {
+   "feature": "dti",
+   "unit": "percent",
+   "order": 5,
+   "band": "[25.0, 30.0)",
+   "loans": 79332,
+   "defaults": 14647,
+   "observed_pd": 0.18463,
+   "small_sample": false
+  },
+  {
+   "feature": "dti",
+   "unit": "percent",
+   "order": 6,
+   "band": "[30.0, 35.0)",
+   "loans": 39476,
+   "defaults": 7898,
+   "observed_pd": 0.20007,
+   "small_sample": false
+  },
+  {
+   "feature": "dti",
+   "unit": "percent",
+   "order": 7,
+   "band": "[35.0, 40.0)",
+   "loans": 11968,
+   "defaults": 2705,
+   "observed_pd": 0.22602,
+   "small_sample": false
+  },
+  {
+   "feature": "dti",
+   "unit": "percent",
+   "order": 8,
+   "band": "[40.0, 50.0)",
+   "loans": 18,
+   "defaults": 4,
+   "observed_pd": 0.22222,
+   "small_sample": true
+  },
+  {
+   "feature": "dti",
+   "unit": "percent",
+   "order": 9,
+   "band": "[50.0, inf)",
+   "loans": 16,
+   "defaults": 4,
+   "observed_pd": 0.25,
+   "small_sample": true
+  },
+  {
+   "feature": "annual_inc",
+   "unit": "USD",
+   "order": 0,
+   "band": "[0.0, 25000.0)",
+   "loans": 25334,
+   "defaults": 5411,
+   "observed_pd": 0.21359,
+   "small_sample": false
+  },
+  {
+   "feature": "annual_inc",
+   "unit": "USD",
+   "order": 1,
+   "band": "[25000.0, 40000.0)",
+   "loans": 97761,
+   "defaults": 18396,
+   "observed_pd": 0.18817,
+   "small_sample": false
+  },
+  {
+   "feature": "annual_inc",
+   "unit": "USD",
+   "order": 2,
+   "band": "[40000.0, 55000.0)",
+   "loans": 148798,
+   "defaults": 24585,
+   "observed_pd": 0.16522,
+   "small_sample": false
+  },
+  {
+   "feature": "annual_inc",
+   "unit": "USD",
+   "order": 3,
+   "band": "[55000.0, 75000.0)",
+   "loans": 157417,
+   "defaults": 23234,
+   "observed_pd": 0.1476,
+   "small_sample": false
+  },
+  {
+   "feature": "annual_inc",
+   "unit": "USD",
+   "order": 4,
+   "band": "[75000.0, 100000.0)",
+   "loans": 121181,
+   "defaults": 15398,
+   "observed_pd": 0.12707,
+   "small_sample": false
+  },
+  {
+   "feature": "annual_inc",
+   "unit": "USD",
+   "order": 5,
+   "band": "[100000.0, 150000.0)",
+   "loans": 88016,
+   "defaults": 9600,
+   "observed_pd": 0.10907,
+   "small_sample": false
+  },
+  {
+   "feature": "annual_inc",
+   "unit": "USD",
+   "order": 6,
+   "band": "[150000.0, 250000.0)",
+   "loans": 30358,
+   "defaults": 3181,
+   "observed_pd": 0.10478,
+   "small_sample": false
+  },
+  {
+   "feature": "annual_inc",
+   "unit": "USD",
+   "order": 7,
+   "band": "[250000.0, inf)",
+   "loans": 7433,
+   "defaults": 741,
+   "observed_pd": 0.09969,
+   "small_sample": false
+  },
+  {
+   "feature": "revol_util",
+   "unit": "percent",
+   "order": 0,
+   "band": "[0.0, 10.0)",
+   "loans": 24663,
+   "defaults": 2691,
+   "observed_pd": 0.10911,
+   "small_sample": false
+  },
+  {
+   "feature": "revol_util",
+   "unit": "percent",
+   "order": 1,
+   "band": "[10.0, 20.0)",
+   "loans": 36424,
+   "defaults": 4091,
+   "observed_pd": 0.11232,
+   "small_sample": false
+  },
+  {
+   "feature": "revol_util",
+   "unit": "percent",
+   "order": 2,
+   "band": "[20.0, 30.0)",
+   "loans": 57471,
+   "defaults": 7185,
+   "observed_pd": 0.12502,
+   "small_sample": false
+  },
+  {
+   "feature": "revol_util",
+   "unit": "percent",
+   "order": 3,
+   "band": "[30.0, 40.0)",
+   "loans": 78564,
+   "defaults": 10584,
+   "observed_pd": 0.13472,
+   "small_sample": false
+  },
+  {
+   "feature": "revol_util",
+   "unit": "percent",
+   "order": 4,
+   "band": "[40.0, 50.0)",
+   "loans": 91584,
+   "defaults": 13282,
+   "observed_pd": 0.14503,
+   "small_sample": false
+  },
+  {
+   "feature": "revol_util",
+   "unit": "percent",
+   "order": 5,
+   "band": "[50.0, 60.0)",
+   "loans": 98318,
+   "defaults": 14982,
+   "observed_pd": 0.15238,
+   "small_sample": false
+  },
+  {
+   "feature": "revol_util",
+   "unit": "percent",
+   "order": 6,
+   "band": "[60.0, 70.0)",
+   "loans": 94857,
+   "defaults": 15045,
+   "observed_pd": 0.15861,
+   "small_sample": false
+  },
+  {
+   "feature": "revol_util",
+   "unit": "percent",
+   "order": 7,
+   "band": "[70.0, 80.0)",
+   "loans": 83044,
+   "defaults": 13550,
+   "observed_pd": 0.16317,
+   "small_sample": false
+  },
+  {
+   "feature": "revol_util",
+   "unit": "percent",
+   "order": 8,
+   "band": "[80.0, 90.0)",
+   "loans": 65886,
+   "defaults": 11049,
+   "observed_pd": 0.1677,
+   "small_sample": false
+  },
+  {
+   "feature": "revol_util",
+   "unit": "percent",
+   "order": 9,
+   "band": "[90.0, 100.0)",
+   "loans": 42580,
+   "defaults": 7506,
+   "observed_pd": 0.17628,
+   "small_sample": false
+  },
+  {
+   "feature": "revol_util",
+   "unit": "percent",
+   "order": 10,
+   "band": "[100.0, inf)",
+   "loans": 2493,
+   "defaults": 497,
+   "observed_pd": 0.19936,
+   "small_sample": false
+  },
+  {
+   "feature": "inq_last_6mths",
+   "unit": "count",
+   "order": 0,
+   "band": "[0.0, 1.0)",
+   "loans": 373846,
+   "defaults": 47844,
+   "observed_pd": 0.12798,
+   "small_sample": false
+  },
+  {
+   "feature": "inq_last_6mths",
+   "unit": "count",
+   "order": 1,
+   "band": "[1.0, 2.0)",
+   "loans": 185114,
+   "defaults": 29687,
+   "observed_pd": 0.16037,
+   "small_sample": false
+  },
+  {
+   "feature": "inq_last_6mths",
+   "unit": "count",
+   "order": 2,
+   "band": "[2.0, 3.0)",
+   "loans": 74069,
+   "defaults": 13786,
+   "observed_pd": 0.18612,
+   "small_sample": false
+  },
+  {
+   "feature": "inq_last_6mths",
+   "unit": "count",
+   "order": 3,
+   "band": "[3.0, 4.0)",
+   "loans": 30072,
+   "defaults": 6258,
+   "observed_pd": 0.2081,
+   "small_sample": false
+  },
+  {
+   "feature": "inq_last_6mths",
+   "unit": "count",
+   "order": 4,
+   "band": "[4.0, 5.0)",
+   "loans": 8448,
+   "defaults": 1817,
+   "observed_pd": 0.21508,
+   "small_sample": false
+  },
+  {
+   "feature": "inq_last_6mths",
+   "unit": "count",
+   "order": 5,
+   "band": "[5.0, 6.0)",
+   "loans": 3191,
+   "defaults": 721,
+   "observed_pd": 0.22595,
+   "small_sample": false
+  },
+  {
+   "feature": "inq_last_6mths",
+   "unit": "count",
+   "order": 6,
+   "band": "[6.0, inf)",
+   "loans": 1533,
+   "defaults": 430,
+   "observed_pd": 0.2805,
+   "small_sample": false
+  },
+  {
+   "feature": "loan_amnt",
+   "unit": "USD",
+   "order": 0,
+   "band": "[0.0, 5000.0)",
+   "loans": 75384,
+   "defaults": 11014,
+   "observed_pd": 0.14611,
+   "small_sample": false
+  },
+  {
+   "feature": "loan_amnt",
+   "unit": "USD",
+   "order": 1,
+   "band": "[5000.0, 10000.0)",
+   "loans": 197879,
+   "defaults": 29731,
+   "observed_pd": 0.15025,
+   "small_sample": false
+  },
+  {
+   "feature": "loan_amnt",
+   "unit": "USD",
+   "order": 2,
+   "band": "[10000.0, 15000.0)",
+   "loans": 157341,
+   "defaults": 22718,
+   "observed_pd": 0.14439,
+   "small_sample": false
+  },
+  {
+   "feature": "loan_amnt",
+   "unit": "USD",
+   "order": 3,
+   "band": "[15000.0, 20000.0)",
+   "loans": 100503,
+   "defaults": 15358,
+   "observed_pd": 0.15281,
+   "small_sample": false
+  },
+  {
+   "feature": "loan_amnt",
+   "unit": "USD",
+   "order": 4,
+   "band": "[20000.0, 25000.0)",
+   "loans": 74247,
+   "defaults": 10807,
+   "observed_pd": 0.14555,
+   "small_sample": false
+  },
+  {
+   "feature": "loan_amnt",
+   "unit": "USD",
+   "order": 5,
+   "band": "[25000.0, 30000.0)",
+   "loans": 34473,
+   "defaults": 4906,
+   "observed_pd": 0.14231,
+   "small_sample": false
+  },
+  {
+   "feature": "loan_amnt",
+   "unit": "USD",
+   "order": 6,
+   "band": "[30000.0, 35000.0)",
+   "loans": 16638,
+   "defaults": 2766,
+   "observed_pd": 0.16625,
+   "small_sample": false
+  },
+  {
+   "feature": "loan_amnt",
+   "unit": "USD",
+   "order": 7,
+   "band": "[35000.0, 40001.0)",
+   "loans": 19837,
+   "defaults": 3246,
+   "observed_pd": 0.16363,
+   "small_sample": false
+  }
+ ],
+ "baseline_pd": 0.1486702686
+}

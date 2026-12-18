@@ -1,0 +1,186 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq2.calibration_2014",
+ "title": "Calibration methods compared (Jul–Dec 2014)",
+ "cohort_id": "valid_2014_36m",
+ "cohort": {
+  "id": "valid_2014_36m",
+  "label": "2014 validation · 36-month mature loans",
+  "year": 2014,
+  "term_months": 36,
+  "population_count": 162570,
+  "observed_defaults": 22315
+ },
+ "source": {
+  "report_id": "D5",
+  "report_file": "lending_club_rq2_machine_learning_final.md",
+  "section": "8",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq2_machine_learning_final.md#8-probability-calibration-cell-29",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   41
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": "Calibrators fitted Jan–Jun 2014, compared Jul–Dec 2014, selected by log loss and refitted on all 2014."
+ },
+ "units": {
+  "brier": "score",
+  "log_loss": "score",
+  "predicted_pd": "fraction",
+  "observed_pd": "fraction"
+ },
+ "rows": [
+  {
+   "model": "Contract-Aware LightGBM",
+   "method": "Platt",
+   "roc_auc": 0.68214,
+   "gini": 0.36428,
+   "average_precision": 0.24549,
+   "ks": 0.26663,
+   "brier": 0.11529,
+   "log_loss": 0.38188,
+   "predicted_pd": 0.1329892,
+   "observed_pd": 0.141257
+  },
+  {
+   "model": "Contract-Aware LightGBM",
+   "method": "Intercept",
+   "roc_auc": 0.68214,
+   "gini": 0.36428,
+   "average_precision": 0.24549,
+   "ks": 0.26663,
+   "brier": 0.11529,
+   "log_loss": 0.3819,
+   "predicted_pd": 0.1330551,
+   "observed_pd": 0.141257
+  },
+  {
+   "model": "Contract-Aware LightGBM",
+   "method": "Uncalibrated",
+   "roc_auc": 0.68214,
+   "gini": 0.36428,
+   "average_precision": 0.24549,
+   "ks": 0.26663,
+   "brier": 0.1154,
+   "log_loss": 0.38237,
+   "predicted_pd": 0.1282676,
+   "observed_pd": 0.141257
+  },
+  {
+   "model": "Contract-Aware LightGBM",
+   "method": "Isotonic",
+   "roc_auc": 0.68169,
+   "gini": 0.36339,
+   "average_precision": 0.23933,
+   "ks": 0.26548,
+   "brier": 0.11531,
+   "log_loss": 0.38405,
+   "predicted_pd": 0.1329124,
+   "observed_pd": 0.141257
+  },
+  {
+   "model": "Independent + Sub-grade",
+   "method": "Platt",
+   "roc_auc": 0.68186,
+   "gini": 0.36372,
+   "average_precision": 0.24529,
+   "ks": 0.26516,
+   "brier": 0.11529,
+   "log_loss": 0.38187,
+   "predicted_pd": 0.1344224,
+   "observed_pd": 0.141257
+  },
+  {
+   "model": "Independent + Sub-grade",
+   "method": "Intercept",
+   "roc_auc": 0.68186,
+   "gini": 0.36372,
+   "average_precision": 0.24529,
+   "ks": 0.26516,
+   "brier": 0.11529,
+   "log_loss": 0.38188,
+   "predicted_pd": 0.1345139,
+   "observed_pd": 0.141257
+  },
+  {
+   "model": "Independent + Sub-grade",
+   "method": "Uncalibrated",
+   "roc_auc": 0.68186,
+   "gini": 0.36372,
+   "average_precision": 0.24529,
+   "ks": 0.26516,
+   "brier": 0.1154,
+   "log_loss": 0.38233,
+   "predicted_pd": 0.1293311,
+   "observed_pd": 0.141257
+  },
+  {
+   "model": "Independent + Sub-grade",
+   "method": "Isotonic",
+   "roc_auc": 0.68161,
+   "gini": 0.36321,
+   "average_precision": 0.23983,
+   "ks": 0.26493,
+   "brier": 0.11531,
+   "log_loss": 0.38426,
+   "predicted_pd": 0.1342482,
+   "observed_pd": 0.141257
+  },
+  {
+   "model": "Independent LightGBM",
+   "method": "Intercept",
+   "roc_auc": 0.66554,
+   "gini": 0.33107,
+   "average_precision": 0.23303,
+   "ks": 0.23772,
+   "brier": 0.11634,
+   "log_loss": 0.38626,
+   "predicted_pd": 0.1341578,
+   "observed_pd": 0.141257
+  },
+  {
+   "model": "Independent LightGBM",
+   "method": "Platt",
+   "roc_auc": 0.66554,
+   "gini": 0.33107,
+   "average_precision": 0.23303,
+   "ks": 0.23772,
+   "brier": 0.11635,
+   "log_loss": 0.38629,
+   "predicted_pd": 0.1340825,
+   "observed_pd": 0.141257
+  },
+  {
+   "model": "Independent LightGBM",
+   "method": "Uncalibrated",
+   "roc_auc": 0.66554,
+   "gini": 0.33107,
+   "average_precision": 0.23303,
+   "ks": 0.23772,
+   "brier": 0.11641,
+   "log_loss": 0.38652,
+   "predicted_pd": 0.1308886,
+   "observed_pd": 0.141257
+  },
+  {
+   "model": "Independent LightGBM",
+   "method": "Isotonic",
+   "roc_auc": 0.66518,
+   "gini": 0.33036,
+   "average_precision": 0.22807,
+   "ks": 0.23684,
+   "brier": 0.11635,
+   "log_loss": 0.38734,
+   "predicted_pd": 0.1339838,
+   "observed_pd": 0.141257
+  }
+ ],
+ "selected": {
+  "Independent LightGBM": "Intercept",
+  "Independent + Sub-grade": "Platt",
+  "Contract-Aware LightGBM": "Platt"
+ }
+}

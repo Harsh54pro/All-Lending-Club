@@ -1,0 +1,429 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq1.boundaries",
+ "title": "Accepted-loan boundaries by origination year",
+ "cohort_id": "originated_2007_2018",
+ "cohort": {
+  "id": "originated_2007_2018",
+  "label": "Originated loans 2007–2018",
+  "population_count": 2260668,
+  "scope": "historically originated loans (33 metadata rows excluded)"
+ },
+ "source": {
+  "report_id": "D2",
+  "report_file": "lending_club_rq1_final.md",
+  "section": "2",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq1_final.md#2-historical-boundaries-evidence-of-eligibility-screening",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   6
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": "Quantiles of issued loans by year; extrema are observed boundaries, not verified rules."
+ },
+ "units": {
+  "loan_amount": "USD",
+  "fico_midpoint": "score points",
+  "dti": "percent (as recorded)"
+ },
+ "rows": [],
+ "series": {
+  "loan_amount": [
+   {
+    "year": 2007,
+    "min": 500.0,
+    "p01": 602.0,
+    "p05": 1205.0,
+    "median": 6000.0,
+    "p95": 22350.0,
+    "p99": 25000.0,
+    "max": 25000.0
+   },
+   {
+    "year": 2008,
+    "min": 500.0,
+    "p01": 1000.0,
+    "p05": 1815.0,
+    "median": 7500.0,
+    "p95": 20485.0,
+    "p99": 25000.0,
+    "max": 25000.0
+   },
+   {
+    "year": 2009,
+    "min": 1000.0,
+    "p01": 1000.0,
+    "p05": 2075.0,
+    "median": 8800.0,
+    "p95": 21000.0,
+    "p99": 25000.0,
+    "max": 25000.0
+   },
+   {
+    "year": 2010,
+    "min": 1000.0,
+    "p01": 1200.0,
+    "p05": 2100.0,
+    "median": 9300.0,
+    "p95": 25000.0,
+    "p99": 25000.0,
+    "max": 25000.0
+   },
+   {
+    "year": 2011,
+    "min": 1000.0,
+    "p01": 1250.0,
+    "p05": 2500.0,
+    "median": 10000.0,
+    "p95": 30000.0,
+    "p99": 35000.0,
+    "max": 35000.0
+   },
+   {
+    "year": 2012,
+    "min": 1000.0,
+    "p01": 1500.0,
+    "p05": 3000.0,
+    "median": 12000.0,
+    "p95": 30000.0,
+    "p99": 35000.0,
+    "max": 35000.0
+   },
+   {
+    "year": 2013,
+    "min": 1000.0,
+    "p01": 2000.0,
+    "p05": 4000.0,
+    "median": 13000.0,
+    "p95": 30000.0,
+    "p99": 35000.0,
+    "max": 35000.0
+   },
+   {
+    "year": 2014,
+    "min": 1000.0,
+    "p01": 2000.0,
+    "p05": 3975.0,
+    "median": 13000.0,
+    "p95": 32480.0,
+    "p99": 35000.0,
+    "max": 35000.0
+   },
+   {
+    "year": 2015,
+    "min": 1000.0,
+    "p01": 2000.0,
+    "p05": 3950.0,
+    "median": 14000.0,
+    "p95": 33600.0,
+    "p99": 35000.0,
+    "max": 35000.0
+   },
+   {
+    "year": 2016,
+    "min": 1000.0,
+    "p01": 1500.0,
+    "p05": 3200.0,
+    "median": 12400.0,
+    "p95": 34850.0,
+    "p99": 36000.0,
+    "max": 40000.0
+   },
+   {
+    "year": 2017,
+    "min": 1000.0,
+    "p01": 1500.0,
+    "p05": 3000.0,
+    "median": 12000.0,
+    "p95": 35000.0,
+    "p99": 40000.0,
+    "max": 40000.0
+   },
+   {
+    "year": 2018,
+    "min": 1000.0,
+    "p01": 1500.0,
+    "p05": 3200.0,
+    "median": 14000.0,
+    "p95": 36000.0,
+    "p99": 40000.0,
+    "max": 40000.0
+   }
+  ],
+  "fico_midpoint": [
+   {
+    "year": 2007,
+    "min": 612.0,
+    "p01": 632.0,
+    "p05": 642.0,
+    "median": 682.0,
+    "p95": 777.0,
+    "p99": 802.0,
+    "max": 822.0
+   },
+   {
+    "year": 2008,
+    "min": 637.0,
+    "p01": 642.0,
+    "p05": 647.0,
+    "median": 692.0,
+    "p95": 772.0,
+    "p99": 797.0,
+    "max": 827.0
+   },
+   {
+    "year": 2009,
+    "min": 662.0,
+    "p01": 662.0,
+    "p05": 667.0,
+    "median": 712.0,
+    "p95": 782.0,
+    "p99": 807.0,
+    "max": 822.0
+   },
+   {
+    "year": 2010,
+    "min": 662.0,
+    "p01": 662.0,
+    "p05": 667.0,
+    "median": 712.0,
+    "p95": 782.0,
+    "p99": 802.0,
+    "max": 822.0
+   },
+   {
+    "year": 2011,
+    "min": 662.0,
+    "p01": 662.0,
+    "p05": 667.0,
+    "median": 712.0,
+    "p95": 782.0,
+    "p99": 802.0,
+    "max": 827.0
+   },
+   {
+    "year": 2012,
+    "min": 662.0,
+    "p01": 662.0,
+    "p05": 662.0,
+    "median": 697.0,
+    "p95": 767.0,
+    "p99": 802.0,
+    "max": 847.5
+   },
+   {
+    "year": 2013,
+    "min": 662.0,
+    "p01": 662.0,
+    "p05": 662.0,
+    "median": 692.0,
+    "p95": 752.0,
+    "p99": 797.0,
+    "max": 847.5
+   },
+   {
+    "year": 2014,
+    "min": 662.0,
+    "p01": 662.0,
+    "p05": 662.0,
+    "median": 687.0,
+    "p95": 752.0,
+    "p99": 792.0,
+    "max": 847.5
+   },
+   {
+    "year": 2015,
+    "min": 662.0,
+    "p01": 662.0,
+    "p05": 662.0,
+    "median": 687.0,
+    "p95": 757.0,
+    "p99": 797.0,
+    "max": 847.5
+   },
+   {
+    "year": 2016,
+    "min": 662.0,
+    "p01": 662.0,
+    "p05": 662.0,
+    "median": 692.0,
+    "p95": 762.0,
+    "p99": 802.0,
+    "max": 847.5
+   },
+   {
+    "year": 2017,
+    "min": 662.0,
+    "p01": 662.0,
+    "p05": 662.0,
+    "median": 697.0,
+    "p95": 772.0,
+    "p99": 807.0,
+    "max": 847.5
+   },
+   {
+    "year": 2018,
+    "min": 662.0,
+    "p01": 662.0,
+    "p05": 662.0,
+    "median": 702.0,
+    "p95": 782.0,
+    "p99": 812.0,
+    "max": 847.5
+   }
+  ],
+  "dti": [
+   {
+    "year": 2007,
+    "min": 0.0,
+    "p01": 0.0,
+    "p05": 0.39,
+    "median": 10.0,
+    "p95": 23.65,
+    "p99": 26.87,
+    "max": 28.73
+   },
+   {
+    "year": 2008,
+    "min": 0.0,
+    "p01": 0.13,
+    "p05": 1.45,
+    "median": 13.1,
+    "p95": 25.4,
+    "p99": 28.66,
+    "max": 29.96
+   },
+   {
+    "year": 2009,
+    "min": 0.0,
+    "p01": 0.13,
+    "p05": 1.3,
+    "median": 12.59,
+    "p95": 23.18,
+    "p99": 24.59,
+    "max": 24.99
+   },
+   {
+    "year": 2010,
+    "min": 0.0,
+    "p01": 0.33,
+    "p05": 1.95,
+    "median": 13.24,
+    "p95": 23.39,
+    "p99": 24.66,
+    "max": 24.99
+   },
+   {
+    "year": 2011,
+    "min": 0.0,
+    "p01": 0.56,
+    "p05": 2.66,
+    "median": 13.92,
+    "p95": 24.33,
+    "p99": 27.92,
+    "max": 29.99
+   },
+   {
+    "year": 2012,
+    "min": 0.0,
+    "p01": 1.39,
+    "p05": 4.47,
+    "median": 16.48,
+    "p95": 29.74,
+    "p99": 33.51,
+    "max": 34.99
+   },
+   {
+    "year": 2013,
+    "min": 0.0,
+    "p01": 2.19,
+    "p05": 5.22,
+    "median": 16.89,
+    "p95": 30.17,
+    "p99": 33.71,
+    "max": 34.99
+   },
+   {
+    "year": 2014,
+    "min": 0.0,
+    "p01": 2.31,
+    "p05": 5.44,
+    "median": 17.63,
+    "p95": 31.93,
+    "p99": 36.44,
+    "max": 39.99
+   },
+   {
+    "year": 2015,
+    "min": 0.0,
+    "p01": 2.4,
+    "p05": 5.66,
+    "median": 18.6,
+    "p95": 34.3,
+    "p99": 38.42,
+    "max": 999.0
+   },
+   {
+    "year": 2016,
+    "min": -1.0,
+    "p01": 2.09,
+    "p05": 5.35,
+    "median": 18.22,
+    "p95": 33.55,
+    "p99": 39.5,
+    "max": 999.0
+   },
+   {
+    "year": 2017,
+    "min": -1.0,
+    "p01": 1.68,
+    "p05": 4.88,
+    "median": 17.98,
+    "p95": 33.84,
+    "p99": 51.01,
+    "max": 999.0
+   },
+   {
+    "year": 2018,
+    "min": 0.0,
+    "p01": 1.2,
+    "p05": 4.21,
+    "median": 17.71,
+    "p95": 37.03,
+    "p99": 60.6,
+    "max": 999.0
+   }
+  ]
+ },
+ "annotations": [
+  {
+   "series": "fico_midpoint",
+   "from": 2009,
+   "to": 2018,
+   "text": "Minimum midpoint 662 (lower bound 660) every year",
+   "kind": "observed"
+  },
+  {
+   "series": "loan_amount",
+   "year": 2011,
+   "text": "Ceiling $25k → $35k",
+   "kind": "observed"
+  },
+  {
+   "series": "loan_amount",
+   "year": 2016,
+   "text": "Ceiling $35k → $40k",
+   "kind": "observed"
+  },
+  {
+   "series": "dti",
+   "from": 2015,
+   "to": 2018,
+   "text": "Max 999 is a suspect value, not a confirmed ceiling",
+   "kind": "data_quality"
+  }
+ ]
+}

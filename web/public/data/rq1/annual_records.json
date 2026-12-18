@@ -1,0 +1,118 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq1.annual_records",
+ "title": "Accepted and rejected records by year",
+ "cohort_id": "raw_files_by_year",
+ "cohort": {
+  "id": "raw_files_by_year",
+  "label": "Raw records by year (accepted: issue date; rejected: application date)",
+  "scope": "issued-record share, not a verified approval rate"
+ },
+ "source": {
+  "report_id": "D1",
+  "report_file": "lending_club_underwriting_findings.md",
+  "section": "9",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_underwriting_findings.md#9-historical-selection-patterns",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   4
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": null
+ },
+ "units": {
+  "accepted": "count",
+  "rejected": "count",
+  "total": "count",
+  "issued_record_share": "fraction"
+ },
+ "rows": [
+  {
+   "year": 2007,
+   "accepted": 603,
+   "rejected": 5274,
+   "total": 5877,
+   "issued_record_share": 0.1026
+  },
+  {
+   "year": 2008,
+   "accepted": 2393,
+   "rejected": 25596,
+   "total": 27989,
+   "issued_record_share": 0.0855
+  },
+  {
+   "year": 2009,
+   "accepted": 5281,
+   "rejected": 56991,
+   "total": 62272,
+   "issued_record_share": 0.0848
+  },
+  {
+   "year": 2010,
+   "accepted": 12537,
+   "rejected": 112561,
+   "total": 125098,
+   "issued_record_share": 0.1002
+  },
+  {
+   "year": 2011,
+   "accepted": 21721,
+   "rejected": 217792,
+   "total": 239513,
+   "issued_record_share": 0.0907
+  },
+  {
+   "year": 2012,
+   "accepted": 53367,
+   "rejected": 337277,
+   "total": 390644,
+   "issued_record_share": 0.1366
+  },
+  {
+   "year": 2013,
+   "accepted": 134814,
+   "rejected": 760942,
+   "total": 895756,
+   "issued_record_share": 0.1505
+  },
+  {
+   "year": 2014,
+   "accepted": 235629,
+   "rejected": 1933700,
+   "total": 2169329,
+   "issued_record_share": 0.1086
+  },
+  {
+   "year": 2015,
+   "accepted": 421095,
+   "rejected": 2859379,
+   "total": 3280474,
+   "issued_record_share": 0.1284
+  },
+  {
+   "year": 2016,
+   "accepted": 434407,
+   "rejected": 4769874,
+   "total": 5204281,
+   "issued_record_share": 0.0835
+  },
+  {
+   "year": 2017,
+   "accepted": 443579,
+   "rejected": 7072573,
+   "total": 7516152,
+   "issued_record_share": 0.059
+  },
+  {
+   "year": 2018,
+   "accepted": 495242,
+   "rejected": 9496782,
+   "total": 9992024,
+   "issued_record_share": 0.0496
+  }
+ ]
+}

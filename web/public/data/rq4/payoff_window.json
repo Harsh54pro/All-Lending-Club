@@ -1,0 +1,145 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq4.payoff_window",
+ "title": "Payoff estimation window × PD stress (profit policy)",
+ "cohort_id": "issued_2015_36m_resolved",
+ "cohort": {
+  "id": "issued_2015_36m_resolved",
+  "label": "2015 · 36-month originated loans",
+  "year": 2015,
+  "term_months": 36,
+  "population_count": 283026,
+  "observed_defaults": 42132,
+  "original_principal_usd": 3624300800,
+  "scope": "historically originated loans"
+ },
+ "source": {
+  "report_id": "D7",
+  "report_file": "lending_club_rq4_final.md",
+  "section": "12",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq4_final.md#12-payoff-recency-and-pd-stress-cell-46",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   58
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": "2012–2014 window uses lifetime outcomes not available at 2015 origination; retrospective diagnostic only."
+ },
+ "units": {
+  "usd": "USD (from $M)",
+  "retention": "fraction"
+ },
+ "rows": [
+  {
+   "window": "Original 2007–2013",
+   "stress": 1.0,
+   "portfolio_expected_usd": 58223200,
+   "loans": 203617,
+   "retention": 0.719429,
+   "capital_deployed_usd": 2770483600,
+   "selected_expected_usd": 73195200,
+   "approx_npv_usd": 7878100,
+   "observed_pd": 0.138427,
+   "realized_return": 0.002844
+  },
+  {
+   "window": "Original 2007–2013",
+   "stress": 1.1,
+   "portfolio_expected_usd": 34419100,
+   "loans": 178922,
+   "retention": 0.632175,
+   "capital_deployed_usd": 2480118700,
+   "selected_expected_usd": 58649500,
+   "approx_npv_usd": 11045200,
+   "observed_pd": 0.132762,
+   "realized_return": 0.004454
+  },
+  {
+   "window": "Original 2007–2013",
+   "stress": 1.2,
+   "portfolio_expected_usd": 10615000,
+   "loans": 154339,
+   "retention": 0.545317,
+   "capital_deployed_usd": 2184304500,
+   "selected_expected_usd": 46521000,
+   "approx_npv_usd": 13928500,
+   "observed_pd": 0.125736,
+   "realized_return": 0.006377
+  },
+  {
+   "window": "Recent 2012–2013",
+   "stress": 1.0,
+   "portfolio_expected_usd": 65181000,
+   "loans": 212578,
+   "retention": 0.75109,
+   "capital_deployed_usd": 2864266400,
+   "selected_expected_usd": 77980300,
+   "approx_npv_usd": 7040500,
+   "observed_pd": 0.138457,
+   "realized_return": 0.002458
+  },
+  {
+   "window": "Recent 2012–2013",
+   "stress": 1.1,
+   "portfolio_expected_usd": 41954000,
+   "loans": 188508,
+   "retention": 0.666045,
+   "capital_deployed_usd": 2586175900,
+   "selected_expected_usd": 63139900,
+   "approx_npv_usd": 10656900,
+   "observed_pd": 0.132859,
+   "realized_return": 0.004121
+  },
+  {
+   "window": "Recent 2012–2013",
+   "stress": 1.2,
+   "portfolio_expected_usd": 18726900,
+   "loans": 164414,
+   "retention": 0.580915,
+   "capital_deployed_usd": 2299606000,
+   "selected_expected_usd": 50637800,
+   "approx_npv_usd": 13163400,
+   "observed_pd": 0.126449,
+   "realized_return": 0.005724
+  },
+  {
+   "window": "Updated 2012–2014",
+   "stress": 1.0,
+   "portfolio_expected_usd": 58998800,
+   "loans": 210426,
+   "retention": 0.743486,
+   "capital_deployed_usd": 2805382000,
+   "selected_expected_usd": 72082600,
+   "approx_npv_usd": 7543100,
+   "observed_pd": 0.138804,
+   "realized_return": 0.002689
+  },
+  {
+   "window": "Updated 2012–2014",
+   "stress": 1.1,
+   "portfolio_expected_usd": 36042500,
+   "loans": 185779,
+   "retention": 0.656403,
+   "capital_deployed_usd": 2511557000,
+   "selected_expected_usd": 57718000,
+   "approx_npv_usd": 10820000,
+   "observed_pd": 0.133244,
+   "realized_return": 0.004308
+  },
+  {
+   "window": "Updated 2012–2014",
+   "stress": 1.2,
+   "portfolio_expected_usd": 13086100,
+   "loans": 161236,
+   "retention": 0.569686,
+   "capital_deployed_usd": 2209844500,
+   "selected_expected_usd": 45722800,
+   "approx_npv_usd": 13473500,
+   "observed_pd": 0.12705,
+   "realized_return": 0.006097
+  }
+ ]
+}

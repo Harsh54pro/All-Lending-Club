@@ -1,0 +1,189 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq4.population",
+ "title": "Resolved 36-month loans used for financial analysis",
+ "cohort_id": "resolved_36m_2007_2015",
+ "cohort": {
+  "id": "resolved_36m_2007_2015",
+  "label": "Resolved 36-month loans, 2007–2015",
+  "population_count": 621022
+ },
+ "source": {
+  "report_id": "D7",
+  "report_file": "lending_club_rq4_final.md",
+  "section": "2",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq4_final.md#2-research-question-data-and-notation",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   49
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": null
+ },
+ "units": {
+  "loans": "count",
+  "defaults": "count",
+  "observed_pd": "fraction",
+  "usd": "USD (from $M)"
+ },
+ "rows": [
+  {
+   "period": "Training",
+   "loans": 175426,
+   "defaults": 22157,
+   "observed_pd": 0.126304,
+   "issued_usd": 2080503900,
+   "funded_usd": 2076398000,
+   "total_payments_usd": 2293823900
+  },
+  {
+   "period": "Validation",
+   "loans": 162570,
+   "defaults": 22315,
+   "observed_pd": 0.137264,
+   "issued_usd": 2046040800,
+   "funded_usd": 2046040800,
+   "total_payments_usd": 2230097400
+  },
+  {
+   "period": "Testing",
+   "loans": 283026,
+   "defaults": 42132,
+   "observed_pd": 0.148863,
+   "issued_usd": 3624300800,
+   "funded_usd": 3624300800,
+   "total_payments_usd": 3861733900
+  }
+ ],
+ "audit": [
+  {
+   "variable": "loan_amnt",
+   "missing": 0,
+   "negative": 0,
+   "zero": 0,
+   "mean": 12480.7905,
+   "median": 10000.0,
+   "p01": 1500.0,
+   "p99": 35000.0,
+   "max": 35000.0
+  },
+  {
+   "variable": "funded_amnt",
+   "missing": 0,
+   "negative": 0,
+   "zero": 0,
+   "mean": 12474.1789,
+   "median": 10000.0,
+   "p01": 1500.0,
+   "p99": 35000.0,
+   "max": 35000.0
+  },
+  {
+   "variable": "int_rate",
+   "missing": 0,
+   "negative": 0,
+   "zero": 0,
+   "mean": 12.0177,
+   "median": 11.99,
+   "p01": 5.32,
+   "p99": 21.99,
+   "max": 28.99
+  },
+  {
+   "variable": "installment",
+   "missing": 0,
+   "negative": 0,
+   "zero": 0,
+   "mean": 413.506,
+   "median": 342.28,
+   "p01": 51.6021,
+   "p99": 1207.13,
+   "max": 1445.46
+  },
+  {
+   "variable": "total_pymnt",
+   "missing": 0,
+   "negative": 0,
+   "zero": 110,
+   "mean": 13502.9922,
+   "median": 11313.4539,
+   "p01": 1196.3505,
+   "p99": 41637.1997,
+   "max": 51912.5192
+  },
+  {
+   "variable": "total_rec_prncp",
+   "missing": 0,
+   "negative": 0,
+   "zero": 513,
+   "mean": 11492.1194,
+   "median": 10000.0,
+   "p01": 641.0542,
+   "p99": 35000.0,
+   "max": 35000.0
+  },
+  {
+   "variable": "total_rec_int",
+   "missing": 0,
+   "negative": 0,
+   "zero": 499,
+   "mean": 1883.5352,
+   "median": 1468.34,
+   "p01": 76.5342,
+   "p99": 7898.38,
+   "max": 16602.7
+  },
+  {
+   "variable": "total_rec_late_fee",
+   "missing": 0,
+   "negative": 3,
+   "zero": 598358,
+   "mean": 1.2111,
+   "median": 0.0,
+   "p01": 0.0,
+   "p99": 34.42,
+   "max": 1098.36
+  },
+  {
+   "variable": "recoveries",
+   "missing": 0,
+   "negative": 0,
+   "zero": 552830,
+   "mean": 126.1264,
+   "median": 0.0,
+   "p01": 0.0,
+   "p99": 2728.4618,
+   "max": 34294.1
+  },
+  {
+   "variable": "collection_recovery_fee",
+   "missing": 0,
+   "negative": 0,
+   "zero": 558333,
+   "mean": 20.3642,
+   "median": 0.0,
+   "p01": 0.0,
+   "p99": 470.5442,
+   "max": 7002.19
+  },
+  {
+   "variable": "out_prncp",
+   "missing": 0,
+   "negative": 0,
+   "zero": 621022,
+   "mean": 0.0,
+   "median": 0.0,
+   "p01": 0.0,
+   "p99": 0.0,
+   "max": 0.0
+  }
+ ],
+ "issued_funded_discrepancy": {
+  "loans": 873,
+  "aggregate_usd": 4105925,
+  "max_abs_usd": 21025
+ }
+}

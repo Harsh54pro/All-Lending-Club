@@ -1,0 +1,447 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq2.deciles_2014",
+ "title": "2014 validation risk-decile tables",
+ "cohort_id": "valid_2014_36m",
+ "cohort": {
+  "id": "valid_2014_36m",
+  "label": "2014 validation · 36-month mature loans",
+  "year": 2014,
+  "term_months": 36,
+  "population_count": 162570,
+  "observed_defaults": 22315
+ },
+ "source": {
+  "report_id": "D4",
+  "report_file": "lending_club_rq2_econometrics_final.md",
+  "section": null,
+  "report_url": null,
+  "report_available": false,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   33
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": "LC sub-grade scores are tied, so its groups have unequal sizes."
+ },
+ "units": {
+  "loans": "count",
+  "defaults": "count",
+  "predicted_pd": "fraction",
+  "observed_pd": "fraction",
+  "lift": "ratio"
+ },
+ "rows": [],
+ "tables": {
+  "lc_subgrade": [
+   {
+    "rank": 0,
+    "risk_group": "(0.0289, 0.0646]",
+    "loans": 25240,
+    "defaults": 1145,
+    "predicted_pd": 0.049892,
+    "observed_pd": 0.045365,
+    "lift": 0.3305,
+    "share_of_defaults": 0.051311
+   },
+   {
+    "rank": 1,
+    "risk_group": "(0.0646, 0.0752]",
+    "loans": 10093,
+    "defaults": 757,
+    "predicted_pd": 0.075189,
+    "observed_pd": 0.075002,
+    "lift": 0.5464,
+    "share_of_defaults": 0.033923
+   },
+   {
+    "rank": 2,
+    "risk_group": "(0.0752, 0.0938]",
+    "loans": 19784,
+    "defaults": 1747,
+    "predicted_pd": 0.090101,
+    "observed_pd": 0.088304,
+    "lift": 0.6433,
+    "share_of_defaults": 0.078288
+   },
+   {
+    "rank": 3,
+    "risk_group": "(0.0938, 0.105]",
+    "loans": 11316,
+    "defaults": 1245,
+    "predicted_pd": 0.104621,
+    "observed_pd": 0.110021,
+    "lift": 0.8015,
+    "share_of_defaults": 0.055792
+   },
+   {
+    "rank": 4,
+    "risk_group": "(0.105, 0.133]",
+    "loans": 22360,
+    "defaults": 2741,
+    "predicted_pd": 0.125598,
+    "observed_pd": 0.122585,
+    "lift": 0.8931,
+    "share_of_defaults": 0.122832
+   },
+   {
+    "rank": 5,
+    "risk_group": "(0.133, 0.139]",
+    "loans": 10310,
+    "defaults": 1542,
+    "predicted_pd": 0.138767,
+    "observed_pd": 0.149564,
+    "lift": 1.0896,
+    "share_of_defaults": 0.069102
+   },
+   {
+    "rank": 6,
+    "risk_group": "(0.139, 0.17]",
+    "loans": 19015,
+    "defaults": 3211,
+    "predicted_pd": 0.159499,
+    "observed_pd": 0.168867,
+    "lift": 1.2302,
+    "share_of_defaults": 0.143894
+   },
+   {
+    "rank": 7,
+    "risk_group": "(0.17, 0.176]",
+    "loans": 14717,
+    "defaults": 2820,
+    "predicted_pd": 0.175912,
+    "observed_pd": 0.191615,
+    "lift": 1.396,
+    "share_of_defaults": 0.126372
+   },
+   {
+    "rank": 8,
+    "risk_group": "(0.176, 0.202]",
+    "loans": 14523,
+    "defaults": 3154,
+    "predicted_pd": 0.200917,
+    "observed_pd": 0.217173,
+    "lift": 1.5822,
+    "share_of_defaults": 0.14134
+   },
+   {
+    "rank": 9,
+    "risk_group": "(0.202, 0.377]",
+    "loans": 15212,
+    "defaults": 3953,
+    "predicted_pd": 0.230345,
+    "observed_pd": 0.259861,
+    "lift": 1.8931,
+    "share_of_defaults": 0.177145
+   }
+  ],
+  "linear_logit": [
+   {
+    "rank": 0,
+    "risk_group": "(0.0059499999999999996, 0.0586]",
+    "loans": 16257,
+    "defaults": 715,
+    "predicted_pd": 0.042875,
+    "observed_pd": 0.043981,
+    "lift": 0.3204,
+    "share_of_defaults": 0.032041
+   },
+   {
+    "rank": 1,
+    "risk_group": "(0.0586, 0.0775]",
+    "loans": 16257,
+    "defaults": 1148,
+    "predicted_pd": 0.068585,
+    "observed_pd": 0.070616,
+    "lift": 0.5145,
+    "share_of_defaults": 0.051445
+   },
+   {
+    "rank": 2,
+    "risk_group": "(0.0775, 0.0928]",
+    "loans": 16257,
+    "defaults": 1472,
+    "predicted_pd": 0.085335,
+    "observed_pd": 0.090546,
+    "lift": 0.6596,
+    "share_of_defaults": 0.065965
+   },
+   {
+    "rank": 3,
+    "risk_group": "(0.0928, 0.107]",
+    "loans": 16257,
+    "defaults": 1652,
+    "predicted_pd": 0.099858,
+    "observed_pd": 0.101618,
+    "lift": 0.7403,
+    "share_of_defaults": 0.074031
+   },
+   {
+    "rank": 4,
+    "risk_group": "(0.107, 0.121]",
+    "loans": 16257,
+    "defaults": 2005,
+    "predicted_pd": 0.114091,
+    "observed_pd": 0.123331,
+    "lift": 0.8985,
+    "share_of_defaults": 0.08985
+   },
+   {
+    "rank": 5,
+    "risk_group": "(0.121, 0.137]",
+    "loans": 16257,
+    "defaults": 2210,
+    "predicted_pd": 0.129027,
+    "observed_pd": 0.135941,
+    "lift": 0.9904,
+    "share_of_defaults": 0.099037
+   },
+   {
+    "rank": 6,
+    "risk_group": "(0.137, 0.155]",
+    "loans": 16257,
+    "defaults": 2571,
+    "predicted_pd": 0.145681,
+    "observed_pd": 0.158147,
+    "lift": 1.1521,
+    "share_of_defaults": 0.115214
+   },
+   {
+    "rank": 7,
+    "risk_group": "(0.155, 0.178]",
+    "loans": 16257,
+    "defaults": 2906,
+    "predicted_pd": 0.166106,
+    "observed_pd": 0.178754,
+    "lift": 1.3023,
+    "share_of_defaults": 0.130226
+   },
+   {
+    "rank": 8,
+    "risk_group": "(0.178, 0.215]",
+    "loans": 16257,
+    "defaults": 3419,
+    "predicted_pd": 0.19478,
+    "observed_pd": 0.210309,
+    "lift": 1.5322,
+    "share_of_defaults": 0.153215
+   },
+   {
+    "rank": 9,
+    "risk_group": "(0.215, 0.681]",
+    "loans": 16257,
+    "defaults": 4217,
+    "predicted_pd": 0.263904,
+    "observed_pd": 0.259396,
+    "lift": 1.8898,
+    "share_of_defaults": 0.188976
+   }
+  ],
+  "quadratic_logit": [
+   {
+    "rank": 0,
+    "risk_group": "(0.00725, 0.0588]",
+    "loans": 16257,
+    "defaults": 688,
+    "predicted_pd": 0.042938,
+    "observed_pd": 0.04232,
+    "lift": 0.3083,
+    "share_of_defaults": 0.030831
+   },
+   {
+    "rank": 1,
+    "risk_group": "(0.0588, 0.0776]",
+    "loans": 16257,
+    "defaults": 1131,
+    "predicted_pd": 0.068734,
+    "observed_pd": 0.06957,
+    "lift": 0.5068,
+    "share_of_defaults": 0.050683
+   },
+   {
+    "rank": 2,
+    "risk_group": "(0.0776, 0.0928]",
+    "loans": 16257,
+    "defaults": 1491,
+    "predicted_pd": 0.085435,
+    "observed_pd": 0.091714,
+    "lift": 0.6682,
+    "share_of_defaults": 0.066816
+   },
+   {
+    "rank": 3,
+    "risk_group": "(0.0928, 0.107]",
+    "loans": 16257,
+    "defaults": 1658,
+    "predicted_pd": 0.099794,
+    "observed_pd": 0.101987,
+    "lift": 0.743,
+    "share_of_defaults": 0.0743
+   },
+   {
+    "rank": 4,
+    "risk_group": "(0.107, 0.121]",
+    "loans": 16257,
+    "defaults": 1981,
+    "predicted_pd": 0.113842,
+    "observed_pd": 0.121855,
+    "lift": 0.8877,
+    "share_of_defaults": 0.088774
+   },
+   {
+    "rank": 5,
+    "risk_group": "(0.121, 0.137]",
+    "loans": 16257,
+    "defaults": 2181,
+    "predicted_pd": 0.128678,
+    "observed_pd": 0.134158,
+    "lift": 0.9774,
+    "share_of_defaults": 0.097737
+   },
+   {
+    "rank": 6,
+    "risk_group": "(0.137, 0.155]",
+    "loans": 16257,
+    "defaults": 2607,
+    "predicted_pd": 0.145438,
+    "observed_pd": 0.160362,
+    "lift": 1.1683,
+    "share_of_defaults": 0.116827
+   },
+   {
+    "rank": 7,
+    "risk_group": "(0.155, 0.178]",
+    "loans": 16257,
+    "defaults": 2940,
+    "predicted_pd": 0.166092,
+    "observed_pd": 0.180845,
+    "lift": 1.3175,
+    "share_of_defaults": 0.13175
+   },
+   {
+    "rank": 8,
+    "risk_group": "(0.178, 0.216]",
+    "loans": 16257,
+    "defaults": 3411,
+    "predicted_pd": 0.195479,
+    "observed_pd": 0.209817,
+    "lift": 1.5286,
+    "share_of_defaults": 0.152857
+   },
+   {
+    "rank": 9,
+    "risk_group": "(0.216, 1.0]",
+    "loans": 16257,
+    "defaults": 4227,
+    "predicted_pd": 0.266996,
+    "observed_pd": 0.260011,
+    "lift": 1.8942,
+    "share_of_defaults": 0.189424
+   }
+  ],
+  "interaction_logit": [
+   {
+    "rank": 0,
+    "risk_group": "(0.00632, 0.0577]",
+    "loans": 16257,
+    "defaults": 691,
+    "predicted_pd": 0.04144,
+    "observed_pd": 0.042505,
+    "lift": 0.3097,
+    "share_of_defaults": 0.030966
+   },
+   {
+    "rank": 1,
+    "risk_group": "(0.0577, 0.0773]",
+    "loans": 16257,
+    "defaults": 1122,
+    "predicted_pd": 0.067964,
+    "observed_pd": 0.069016,
+    "lift": 0.5028,
+    "share_of_defaults": 0.05028
+   },
+   {
+    "rank": 2,
+    "risk_group": "(0.0773, 0.093]",
+    "loans": 16257,
+    "defaults": 1511,
+    "predicted_pd": 0.085379,
+    "observed_pd": 0.092945,
+    "lift": 0.6771,
+    "share_of_defaults": 0.067712
+   },
+   {
+    "rank": 3,
+    "risk_group": "(0.093, 0.107]",
+    "loans": 16257,
+    "defaults": 1638,
+    "predicted_pd": 0.100291,
+    "observed_pd": 0.100757,
+    "lift": 0.734,
+    "share_of_defaults": 0.073404
+   },
+   {
+    "rank": 4,
+    "risk_group": "(0.107, 0.122]",
+    "loans": 16257,
+    "defaults": 1976,
+    "predicted_pd": 0.114726,
+    "observed_pd": 0.121548,
+    "lift": 0.8855,
+    "share_of_defaults": 0.08855
+   },
+   {
+    "rank": 5,
+    "risk_group": "(0.122, 0.138]",
+    "loans": 16257,
+    "defaults": 2192,
+    "predicted_pd": 0.129964,
+    "observed_pd": 0.134834,
+    "lift": 0.9823,
+    "share_of_defaults": 0.09823
+   },
+   {
+    "rank": 6,
+    "risk_group": "(0.138, 0.157]",
+    "loans": 16257,
+    "defaults": 2623,
+    "predicted_pd": 0.146872,
+    "observed_pd": 0.161346,
+    "lift": 1.1754,
+    "share_of_defaults": 0.117544
+   },
+   {
+    "rank": 7,
+    "risk_group": "(0.157, 0.18]",
+    "loans": 16257,
+    "defaults": 2942,
+    "predicted_pd": 0.16766,
+    "observed_pd": 0.180968,
+    "lift": 1.3184,
+    "share_of_defaults": 0.13184
+   },
+   {
+    "rank": 8,
+    "risk_group": "(0.18, 0.217]",
+    "loans": 16257,
+    "defaults": 3378,
+    "predicted_pd": 0.196785,
+    "observed_pd": 0.207787,
+    "lift": 1.5138,
+    "share_of_defaults": 0.151378
+   },
+   {
+    "rank": 9,
+    "risk_group": "(0.217, 1.0]",
+    "loans": 16257,
+    "defaults": 4242,
+    "predicted_pd": 0.266593,
+    "observed_pd": 0.260934,
+    "lift": 1.901,
+    "share_of_defaults": 0.190096
+   }
+  ]
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq3.capital_frontier",
+ "title": "Capital-weighted observed default rate, objective B",
+ "cohort_id": "issued_2015_36m_resolved",
+ "cohort": {
+  "id": "issued_2015_36m_resolved",
+  "label": "2015 · 36-month originated loans",
+  "year": 2015,
+  "term_months": 36,
+  "population_count": 283026,
+  "observed_defaults": 42132,
+  "original_principal_usd": 3624300800,
+  "scope": "historically originated loans"
+ },
+ "source": {
+  "report_id": "D6",
+  "report_file": "lending_club_rq3_final.md",
+  "section": "4.5",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq3_final.md#45-capital-weighted-observed-default-rate-frontier---objective-b",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   46
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": "Objective A frontier was not exported; only the 80% point exists for it."
+ },
+ "units": {
+  "capital_target": "fraction",
+  "capital_weighted_observed_pd": "fraction"
+ },
+ "rows": [
+  {
+   "model_id": "contract_lgb_cal",
+   "capital_target": 0.3,
+   "capital_weighted_observed_pd": 0.05192
+  },
+  {
+   "model_id": "hybrid_subgrade_lgb_cal",
+   "capital_target": 0.3,
+   "capital_weighted_observed_pd": 0.05187
+  },
+  {
+   "model_id": "independent_lgb_cal",
+   "capital_target": 0.3,
+   "capital_weighted_observed_pd": 0.060857
+  },
+  {
+   "model_id": "lc_subgrade",
+   "capital_target": 0.3,
+   "capital_weighted_observed_pd": 0.053752
+  },
+  {
+   "model_id": "linear_logit",
+   "capital_target": 0.3,
+   "capital_weighted_observed_pd": 0.068523
+  },
+  {
+   "model_id": "contract_lgb_cal",
+   "capital_target": 0.5,
+   "capital_weighted_observed_pd": 0.074354
+  },
+  {
+   "model_id": "hybrid_subgrade_lgb_cal",
+   "capital_target": 0.5,
+   "capital_weighted_observed_pd": 0.074995
+  },
+  {
+   "model_id": "independent_lgb_cal",
+   "capital_target": 0.5,
+   "capital_weighted_observed_pd": 0.082307
+  },
+  {
+   "model_id": "lc_subgrade",
+   "capital_target": 0.5,
+   "capital_weighted_observed_pd": 0.07553
+  },
+  {
+   "model_id": "linear_logit",
+   "capital_target": 0.5,
+   "capital_weighted_observed_pd": 0.088144
+  },
+  {
+   "model_id": "contract_lgb_cal",
+   "capital_target": 0.6,
+   "capital_weighted_observed_pd": 0.086051
+  },
+  {
+   "model_id": "hybrid_subgrade_lgb_cal",
+   "capital_target": 0.6,
+   "capital_weighted_observed_pd": 0.086955
+  },
+  {
+   "model_id": "independent_lgb_cal",
+   "capital_target": 0.6,
+   "capital_weighted_observed_pd": 0.09279
+  },
+  {
+   "model_id": "lc_subgrade",
+   "capital_target": 0.6,
+   "capital_weighted_observed_pd": 0.087096
+  },
+  {
+   "model_id": "linear_logit",
+   "capital_target": 0.6,
+   "capital_weighted_observed_pd": 0.097641
+  },
+  {
+   "model_id": "contract_lgb_cal",
+   "capital_target": 0.7,
+   "capital_weighted_observed_pd": 0.097837
+  },
+  {
+   "model_id": "hybrid_subgrade_lgb_cal",
+   "capital_target": 0.7,
+   "capital_weighted_observed_pd": 0.098725
+  },
+  {
+   "model_id": "independent_lgb_cal",
+   "capital_target": 0.7,
+   "capital_weighted_observed_pd": 0.103772
+  },
+  {
+   "model_id": "lc_subgrade",
+   "capital_target": 0.7,
+   "capital_weighted_observed_pd": 0.100255
+  },
+  {
+   "model_id": "linear_logit",
+   "capital_target": 0.7,
+   "capital_weighted_observed_pd": 0.10791
+  },
+  {
+   "model_id": "contract_lgb_cal",
+   "capital_target": 0.8,
+   "capital_weighted_observed_pd": 0.110912
+  },
+  {
+   "model_id": "hybrid_subgrade_lgb_cal",
+   "capital_target": 0.8,
+   "capital_weighted_observed_pd": 0.111257
+  },
+  {
+   "model_id": "independent_lgb_cal",
+   "capital_target": 0.8,
+   "capital_weighted_observed_pd": 0.115577
+  },
+  {
+   "model_id": "lc_subgrade",
+   "capital_target": 0.8,
+   "capital_weighted_observed_pd": 0.113147
+  },
+  {
+   "model_id": "linear_logit",
+   "capital_target": 0.8,
+   "capital_weighted_observed_pd": 0.118282
+  },
+  {
+   "model_id": "contract_lgb_cal",
+   "capital_target": 0.9,
+   "capital_weighted_observed_pd": 0.125667
+  },
+  {
+   "model_id": "hybrid_subgrade_lgb_cal",
+   "capital_target": 0.9,
+   "capital_weighted_observed_pd": 0.125666
+  },
+  {
+   "model_id": "independent_lgb_cal",
+   "capital_target": 0.9,
+   "capital_weighted_observed_pd": 0.128225
+  },
+  {
+   "model_id": "lc_subgrade",
+   "capital_target": 0.9,
+   "capital_weighted_observed_pd": 0.126538
+  },
+  {
+   "model_id": "linear_logit",
+   "capital_target": 0.9,
+   "capital_weighted_observed_pd": 0.129379
+  },
+  {
+   "model_id": "contract_lgb_cal",
+   "capital_target": 0.95,
+   "capital_weighted_observed_pd": 0.134065
+  },
+  {
+   "model_id": "hybrid_subgrade_lgb_cal",
+   "capital_target": 0.95,
+   "capital_weighted_observed_pd": 0.134213
+  },
+  {
+   "model_id": "independent_lgb_cal",
+   "capital_target": 0.95,
+   "capital_weighted_observed_pd": 0.135348
+  },
+  {
+   "model_id": "lc_subgrade",
+   "capital_target": 0.95,
+   "capital_weighted_observed_pd": 0.134956
+  },
+  {
+   "model_id": "linear_logit",
+   "capital_target": 0.95,
+   "capital_weighted_observed_pd": 0.136283
+  },
+  {
+   "model_id": "contract_lgb_cal",
+   "capital_target": 1.0,
+   "capital_weighted_observed_pd": 0.144707
+  },
+  {
+   "model_id": "hybrid_subgrade_lgb_cal",
+   "capital_target": 1.0,
+   "capital_weighted_observed_pd": 0.144707
+  },
+  {
+   "model_id": "independent_lgb_cal",
+   "capital_target": 1.0,
+   "capital_weighted_observed_pd": 0.144707
+  },
+  {
+   "model_id": "lc_subgrade",
+   "capital_target": 1.0,
+   "capital_weighted_observed_pd": 0.144707
+  },
+  {
+   "model_id": "linear_logit",
+   "capital_target": 1.0,
+   "capital_weighted_observed_pd": 0.144707
+  }
+ ]
+}

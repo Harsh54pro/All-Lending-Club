@@ -1,0 +1,103 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq2.vif",
+ "title": "Variance inflation factors (preliminary numeric specification)",
+ "cohort_id": "train_2007_2013_pooled",
+ "cohort": {
+  "id": "train_2007_2013_pooled",
+  "label": "Training years 2007–2013, pooled 36m + 60m mature loans",
+  "scope": "WOE/IV/VIF diagnostics; not the 36-month-only model sample"
+ },
+ "source": {
+  "report_id": "D4",
+  "report_file": "lending_club_rq2_econometrics_final.md",
+  "section": null,
+  "report_url": null,
+  "report_available": false,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   28
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": "Training-only complete cases (coverage 99.329%), sample up to 50,000, standardised. Full categorical design-matrix VIF not completed."
+ },
+ "units": {
+  "vif": "ratio",
+  "tolerance": "fraction"
+ },
+ "rows": [
+  {
+   "feature": "total_acc",
+   "vif": 2.1581,
+   "tolerance": 0.4634
+  },
+  {
+   "feature": "pub_rec_bankruptcies",
+   "vif": 2.1034,
+   "tolerance": 0.4754
+  },
+  {
+   "feature": "open_acc",
+   "vif": 2.0847,
+   "tolerance": 0.4797
+  },
+  {
+   "feature": "pub_rec",
+   "vif": 2.0552,
+   "tolerance": 0.4866
+  },
+  {
+   "feature": "revol_util",
+   "vif": 1.8904,
+   "tolerance": 0.529
+  },
+  {
+   "feature": "fico",
+   "vif": 1.7507,
+   "tolerance": 0.5712
+  },
+  {
+   "feature": "log_income",
+   "vif": 1.6319,
+   "tolerance": 0.6128
+  },
+  {
+   "feature": "dti",
+   "vif": 1.4616,
+   "tolerance": 0.6842
+  },
+  {
+   "feature": "loan_to_income",
+   "vif": 1.4425,
+   "tolerance": 0.6932
+  },
+  {
+   "feature": "revol_balance_to_income",
+   "vif": 1.409,
+   "tolerance": 0.7097
+  },
+  {
+   "feature": "credit_history_years",
+   "vif": 1.2448,
+   "tolerance": 0.8033
+  },
+  {
+   "feature": "term_months",
+   "vif": 1.2105,
+   "tolerance": 0.8261
+  },
+  {
+   "feature": "delinq_2yrs",
+   "vif": 1.1033,
+   "tolerance": 0.9064
+  },
+  {
+   "feature": "inq_last_6mths",
+   "vif": 1.0514,
+   "tolerance": 0.9511
+  }
+ ],
+ "complete_case_coverage": 0.99329
+}

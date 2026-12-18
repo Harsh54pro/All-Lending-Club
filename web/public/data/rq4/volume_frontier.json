@@ -1,0 +1,317 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq4.volume_frontier",
+ "title": "Approximate realised NPV at equal loan count",
+ "cohort_id": "issued_2015_36m_resolved",
+ "cohort": {
+  "id": "issued_2015_36m_resolved",
+  "label": "2015 · 36-month originated loans",
+  "year": 2015,
+  "term_months": 36,
+  "population_count": 283026,
+  "observed_defaults": 42132,
+  "original_principal_usd": 3624300800,
+  "scope": "historically originated loans"
+ },
+ "source": {
+  "report_id": "D7",
+  "report_file": "lending_club_rq4_final.md",
+  "section": "10",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq4_final.md#10-fixed-volume-policy-comparison-cell-44",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   56
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": "Retention fractions are the notebook's exact K/N. Only realised NPV was exported for the full grid; full ledgers exist at K = 203,617."
+ },
+ "units": {
+  "retention": "fraction (K/N)",
+  "approx_npv_usd": "USD (from $M, ±$50)"
+ },
+ "rows": [
+  {
+   "policy_id": "expected_profit",
+   "retention": 0.09999788,
+   "approx_npv_usd": 6979100
+  },
+  {
+   "policy_id": "expected_return",
+   "retention": 0.09999788,
+   "approx_npv_usd": 5069400
+  },
+  {
+   "policy_id": "lc_subgrade",
+   "retention": 0.09999788,
+   "approx_npv_usd": -1385500
+  },
+  {
+   "policy_id": "risk_min",
+   "retention": 0.09999788,
+   "approx_npv_usd": 1589300
+  },
+  {
+   "policy_id": "expected_profit",
+   "retention": 0.19999929,
+   "approx_npv_usd": 8475600
+  },
+  {
+   "policy_id": "expected_return",
+   "retention": 0.19999929,
+   "approx_npv_usd": 7907600
+  },
+  {
+   "policy_id": "lc_subgrade",
+   "retention": 0.19999929,
+   "approx_npv_usd": -598600
+  },
+  {
+   "policy_id": "risk_min",
+   "retention": 0.19999929,
+   "approx_npv_usd": 3148900
+  },
+  {
+   "policy_id": "expected_profit",
+   "retention": 0.29999717,
+   "approx_npv_usd": 9461600
+  },
+  {
+   "policy_id": "expected_return",
+   "retention": 0.29999717,
+   "approx_npv_usd": 10440100
+  },
+  {
+   "policy_id": "lc_subgrade",
+   "retention": 0.29999717,
+   "approx_npv_usd": 325400
+  },
+  {
+   "policy_id": "risk_min",
+   "retention": 0.29999717,
+   "approx_npv_usd": 5505800
+  },
+  {
+   "policy_id": "expected_profit",
+   "retention": 0.39999859,
+   "approx_npv_usd": 10103300
+  },
+  {
+   "policy_id": "expected_return",
+   "retention": 0.39999859,
+   "approx_npv_usd": 10952000
+  },
+  {
+   "policy_id": "lc_subgrade",
+   "retention": 0.39999859,
+   "approx_npv_usd": 2134700
+  },
+  {
+   "policy_id": "risk_min",
+   "retention": 0.39999859,
+   "approx_npv_usd": 8969600
+  },
+  {
+   "policy_id": "expected_profit",
+   "retention": 0.5,
+   "approx_npv_usd": 9312700
+  },
+  {
+   "policy_id": "expected_return",
+   "retention": 0.5,
+   "approx_npv_usd": 10551400
+  },
+  {
+   "policy_id": "lc_subgrade",
+   "retention": 0.5,
+   "approx_npv_usd": 5473400
+  },
+  {
+   "policy_id": "risk_min",
+   "retention": 0.5,
+   "approx_npv_usd": 11422300
+  },
+  {
+   "policy_id": "expected_profit",
+   "retention": 0.59999788,
+   "approx_npv_usd": 8981200
+  },
+  {
+   "policy_id": "expected_return",
+   "retention": 0.59999788,
+   "approx_npv_usd": 10193100
+  },
+  {
+   "policy_id": "lc_subgrade",
+   "retention": 0.59999788,
+   "approx_npv_usd": 6467400
+  },
+  {
+   "policy_id": "risk_min",
+   "retention": 0.59999788,
+   "approx_npv_usd": 14074400
+  },
+  {
+   "policy_id": "expected_profit",
+   "retention": 0.69999929,
+   "approx_npv_usd": 8117300
+  },
+  {
+   "policy_id": "expected_return",
+   "retention": 0.69999929,
+   "approx_npv_usd": 8243000
+  },
+  {
+   "policy_id": "lc_subgrade",
+   "retention": 0.69999929,
+   "approx_npv_usd": 7022800
+  },
+  {
+   "policy_id": "risk_min",
+   "retention": 0.69999929,
+   "approx_npv_usd": 14858800
+  },
+  {
+   "policy_id": "expected_profit",
+   "retention": 0.7194286,
+   "approx_npv_usd": 7878100
+  },
+  {
+   "policy_id": "expected_return",
+   "retention": 0.7194286,
+   "approx_npv_usd": 7878100
+  },
+  {
+   "policy_id": "lc_subgrade",
+   "retention": 0.7194286,
+   "approx_npv_usd": 7049000
+  },
+  {
+   "policy_id": "risk_min",
+   "retention": 0.7194286,
+   "approx_npv_usd": 14820400
+  },
+  {
+   "policy_id": "expected_profit",
+   "retention": 0.79999717,
+   "approx_npv_usd": 6305800
+  },
+  {
+   "policy_id": "expected_return",
+   "retention": 0.79999717,
+   "approx_npv_usd": 5709400
+  },
+  {
+   "policy_id": "lc_subgrade",
+   "retention": 0.79999717,
+   "approx_npv_usd": 6134800
+  },
+  {
+   "policy_id": "risk_min",
+   "retention": 0.79999717,
+   "approx_npv_usd": 12323400
+  },
+  {
+   "policy_id": "expected_profit",
+   "retention": 0.89999859,
+   "approx_npv_usd": 3553300
+  },
+  {
+   "policy_id": "expected_return",
+   "retention": 0.89999859,
+   "approx_npv_usd": 1597300
+  },
+  {
+   "policy_id": "lc_subgrade",
+   "retention": 0.89999859,
+   "approx_npv_usd": 3098500
+  },
+  {
+   "policy_id": "risk_min",
+   "retention": 0.89999859,
+   "approx_npv_usd": 6543400
+  },
+  {
+   "policy_id": "expected_profit",
+   "retention": 1.0,
+   "approx_npv_usd": -7934300
+  },
+  {
+   "policy_id": "expected_return",
+   "retention": 1.0,
+   "approx_npv_usd": -7934300
+  },
+  {
+   "policy_id": "lc_subgrade",
+   "retention": 1.0,
+   "approx_npv_usd": -7934300
+  },
+  {
+   "policy_id": "risk_min",
+   "retention": 1.0,
+   "approx_npv_usd": -7934300
+  }
+ ],
+ "detail_at_positive_ep_count": [
+  {
+   "policy_id": "risk_min",
+   "loans": 203617,
+   "retention": 0.719429,
+   "capital_deployed_usd": 2712501000,
+   "actual_defaults": 21629,
+   "observed_pd": 0.106224,
+   "expected_npv_usd": 55441700,
+   "approx_npv_usd": 14820400,
+   "expected_return": 0.020439,
+   "realized_return": 0.005464,
+   "improvement_vs_all_usd": 22754700
+  },
+  {
+   "policy_id": "expected_return",
+   "loans": 203617,
+   "retention": 0.719429,
+   "capital_deployed_usd": 2770483600,
+   "actual_defaults": 28186,
+   "observed_pd": 0.138427,
+   "expected_npv_usd": 73195200,
+   "approx_npv_usd": 7878100,
+   "expected_return": 0.02642,
+   "realized_return": 0.002844,
+   "improvement_vs_all_usd": 15812400
+  },
+  {
+   "policy_id": "expected_profit",
+   "loans": 203617,
+   "retention": 0.719429,
+   "capital_deployed_usd": 2770483600,
+   "actual_defaults": 28186,
+   "observed_pd": 0.138427,
+   "expected_npv_usd": 73195200,
+   "approx_npv_usd": 7878100,
+   "expected_return": 0.02642,
+   "realized_return": 0.002844,
+   "improvement_vs_all_usd": 15812400
+  },
+  {
+   "policy_id": "lc_subgrade",
+   "loans": 203617,
+   "retention": 0.719429,
+   "capital_deployed_usd": 2653223000,
+   "actual_defaults": 22186,
+   "observed_pd": 0.108959,
+   "expected_npv_usd": 39456600,
+   "approx_npv_usd": 7049000,
+   "expected_return": 0.014871,
+   "realized_return": 0.002657,
+   "improvement_vs_all_usd": 14983300
+  }
+ ],
+ "pd_sources": {
+  "risk_min": "contract_lgb_cal",
+  "expected_profit": "hybrid_subgrade_lgb_cal",
+  "expected_return": "hybrid_subgrade_lgb_cal",
+  "lc_subgrade": "lc_subgrade"
+ }
+}

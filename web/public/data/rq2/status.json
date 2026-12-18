@@ -1,0 +1,106 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq2.status",
+ "title": "Loan status of all accepted records",
+ "cohort_id": "originated_2007_2018",
+ "cohort": {
+  "id": "originated_2007_2018",
+  "label": "Originated loans 2007–2018",
+  "population_count": 2260668,
+  "scope": "historically originated loans (33 metadata rows excluded)"
+ },
+ "source": {
+  "report_id": "D3",
+  "report_file": "lending_club_rq2_exploratory_findings.md",
+  "section": "2.1",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq2_exploratory_findings.md#21-observed-loan-status-distribution",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   15
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": null
+ },
+ "units": {
+  "count": "count",
+  "share": "fraction",
+  "outstanding_principal_usd": "USD"
+ },
+ "rows": [
+  {
+   "status": "Fully Paid",
+   "count": 1076751,
+   "share": 0.476291,
+   "outstanding_principal_usd": 0.0
+  },
+  {
+   "status": "Current",
+   "count": 878317,
+   "share": 0.388515,
+   "outstanding_principal_usd": 9125761000.0
+  },
+  {
+   "status": "Charged Off",
+   "count": 268559,
+   "share": 0.118795,
+   "outstanding_principal_usd": 0.0
+  },
+  {
+   "status": "Late (31-120 days)",
+   "count": 21467,
+   "share": 0.009496,
+   "outstanding_principal_usd": 244246400.0
+  },
+  {
+   "status": "In Grace Period",
+   "count": 8436,
+   "share": 0.003732,
+   "outstanding_principal_usd": 92044360.0
+  },
+  {
+   "status": "Late (16-30 days)",
+   "count": 4349,
+   "share": 0.001924,
+   "outstanding_principal_usd": 47949890.0
+  },
+  {
+   "status": "Does not meet the credit policy. Status:Fully Paid",
+   "count": 1988,
+   "share": 0.000879,
+   "outstanding_principal_usd": 0.0
+  },
+  {
+   "status": "Does not meet the credit policy. Status:Charged Off",
+   "count": 761,
+   "share": 0.000337,
+   "outstanding_principal_usd": 0.0
+  },
+  {
+   "status": "Default",
+   "count": 40,
+   "share": 1.8e-05,
+   "outstanding_principal_usd": 382933.1
+  },
+  {
+   "status": "Missing",
+   "count": 33,
+   "share": 1.5e-05,
+   "outstanding_principal_usd": 0.0
+  }
+ ],
+ "label_map": {
+  "Fully Paid": 0,
+  "Does not meet the credit policy. Status:Fully Paid": 0,
+  "Charged Off": 1,
+  "Default": 1,
+  "Does not meet the credit policy. Status:Charged Off": 1,
+  "Current": null,
+  "In Grace Period": null,
+  "Late (16-30 days)": null,
+  "Late (31-120 days)": null,
+  "Missing": null
+ }
+}

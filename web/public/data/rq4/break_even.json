@@ -1,0 +1,222 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq4.break_even",
+ "title": "Expected profit and break-even PD (2015)",
+ "cohort_id": "issued_2015_36m_resolved",
+ "cohort": {
+  "id": "issued_2015_36m_resolved",
+  "label": "2015 · 36-month originated loans",
+  "year": 2015,
+  "term_months": 36,
+  "population_count": 283026,
+  "observed_defaults": 42132,
+  "original_principal_usd": 3624300800,
+  "scope": "historically originated loans"
+ },
+ "source": {
+  "report_id": "D7",
+  "report_file": "lending_club_rq4_final.md",
+  "section": "8",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq4_final.md#8-expected-profit-and-break-even-pd-cell-42",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   54
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": null
+ },
+ "units": {
+  "mean_pd": "fraction",
+  "mean_break_even_pd": "fraction",
+  "mean_expected_return": "fraction",
+  "positive_ep_share": "fraction",
+  "usd": "USD (from $M)"
+ },
+ "rows": [
+  {
+   "rate_band": "[-inf, 8.0)",
+   "loans": 67998,
+   "mean_pd": 0.058049,
+   "mean_break_even_pd": 0.059063,
+   "mean_expected_return": 0.000395,
+   "positive_ep_share": 0.575885
+  },
+  {
+   "rate_band": "[8.0, 12.0)",
+   "loans": 95929,
+   "mean_pd": 0.110334,
+   "mean_break_even_pd": 0.138872,
+   "mean_expected_return": 0.013837,
+   "positive_ep_share": 0.781651
+  },
+  {
+   "rate_band": "[12.0, 16.0)",
+   "loans": 85923,
+   "mean_pd": 0.175622,
+   "mean_break_even_pd": 0.210996,
+   "mean_expected_return": 0.01895,
+   "positive_ep_share": 0.749089
+  },
+  {
+   "rate_band": "[16.0, 20.0)",
+   "loans": 30309,
+   "mean_pd": 0.236847,
+   "mean_break_even_pd": 0.286325,
+   "mean_expected_return": 0.028222,
+   "positive_ep_share": 0.768848
+  },
+  {
+   "rate_band": "[20.0, 24.0)",
+   "loans": 2249,
+   "mean_pd": 0.280494,
+   "mean_break_even_pd": 0.324998,
+   "mean_expected_return": 0.027419,
+   "positive_ep_share": 0.748333
+  },
+  {
+   "rate_band": "[24.0, inf)",
+   "loans": 618,
+   "mean_pd": 0.322266,
+   "mean_break_even_pd": 0.252257,
+   "mean_expected_return": -0.038853,
+   "positive_ep_share": 0.202265
+  }
+ ],
+ "distribution": [
+  {
+   "measure": "pd",
+   "mean": 0.133,
+   "std": 0.0758,
+   "min": 0.0093,
+   "p01": 0.0222,
+   "p05": 0.0354,
+   "p25": 0.0746,
+   "median": 0.1185,
+   "p75": 0.1777,
+   "p95": 0.2792,
+   "p99": 0.3495,
+   "max": 0.6194
+  },
+  {
+   "measure": "G",
+   "mean": 1174.829,
+   "std": 1014.6107,
+   "min": 33.6951,
+   "p01": 122.4562,
+   "p05": 207.0001,
+   "p25": 489.8249,
+   "median": 863.5943,
+   "p75": 1476.7459,
+   "p95": 3246.1985,
+   "p99": 5235.9037,
+   "max": 7261.5991
+  },
+  {
+   "measure": "B",
+   "mean": -5248.9214,
+   "std": 3201.4382,
+   "min": -15004.1794,
+   "p01": -13877.9971,
+   "p05": -12003.3435,
+   "p25": -7009.3369,
+   "median": -4327.9126,
+   "p75": -2890.5027,
+   "p95": -1324.6585,
+   "p99": -666.3059,
+   "max": -398.3935
+  },
+  {
+   "measure": "expected_profit",
+   "mean": 205.7167,
+   "std": 444.5373,
+   "min": -4538.6222,
+   "p01": -691.8563,
+   "p05": -314.4922,
+   "p25": -19.0745,
+   "median": 122.6956,
+   "p75": 346.3868,
+   "p95": 985.7735,
+   "p99": 1950.7793,
+   "max": 4096.0295
+  },
+  {
+   "measure": "expected_return",
+   "mean": 0.0137,
+   "std": 0.0273,
+   "min": -0.1915,
+   "p01": -0.0591,
+   "p05": -0.0311,
+   "p25": -0.0023,
+   "median": 0.0135,
+   "p75": 0.0307,
+   "p95": 0.0585,
+   "p99": 0.0802,
+   "max": 0.1431
+  },
+  {
+   "measure": "break_even_pd",
+   "mean": 0.1591,
+   "std": 0.0734,
+   "min": 0.0499,
+   "p01": 0.0499,
+   "p05": 0.0504,
+   "p25": 0.1279,
+   "median": 0.1431,
+   "p75": 0.2101,
+   "p95": 0.2867,
+   "p99": 0.2967,
+   "max": 0.3334
+  },
+  {
+   "measure": "pd_safety_margin",
+   "mean": 0.0262,
+   "std": 0.0514,
+   "min": -0.3585,
+   "p01": -0.1115,
+   "p05": -0.0608,
+   "p25": -0.0046,
+   "median": 0.0273,
+   "p75": 0.0602,
+   "p95": 0.1073,
+   "p99": 0.1428,
+   "max": 0.2281
+  },
+  {
+   "measure": "approx_npv",
+   "mean": -28.0338,
+   "std": 3091.3292,
+   "min": -35350.0,
+   "p01": -14167.3299,
+   "p05": -5873.2691,
+   "p25": 143.0079,
+   "median": 484.4031,
+   "p75": 1026.1648,
+   "p95": 2619.4811,
+   "p99": 4618.7653,
+   "max": 12843.9578
+  }
+ ],
+ "policy": [
+  {
+   "policy_id": "accept_all",
+   "loans": 283026,
+   "retention": 1.0,
+   "funded_usd": 3624300800,
+   "expected_npv_usd": 58223200,
+   "approx_npv_usd": -7934300,
+   "observed_pd": 0.148863
+  },
+  {
+   "policy_id": "expected_profit",
+   "loans": 203617,
+   "retention": 0.719429,
+   "funded_usd": 2770483600,
+   "expected_npv_usd": 73195200,
+   "approx_npv_usd": 7878100,
+   "observed_pd": 0.138427
+  }
+ ]
+}

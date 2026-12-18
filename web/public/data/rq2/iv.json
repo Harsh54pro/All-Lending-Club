@@ -1,0 +1,834 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq2.iv",
+ "title": "Information Value (training 2007–2013, pooled terms)",
+ "cohort_id": "train_2007_2013_pooled",
+ "cohort": {
+  "id": "train_2007_2013_pooled",
+  "label": "Training years 2007–2013, pooled 36m + 60m mature loans",
+  "scope": "WOE/IV/VIF diagnostics; not the 36-month-only model sample"
+ },
+ "source": {
+  "report_id": "D4",
+  "report_file": "lending_club_rq2_econometrics_final.md",
+  "section": null,
+  "report_url": null,
+  "report_available": false,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   27
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": "D4 report not in repository; values are the notebook cell output. 0.5 additive smoothing."
+ },
+ "units": {
+  "information_value": "IV"
+ },
+ "rows": [
+  {
+   "feature": "sub_grade",
+   "information_value": 0.3597
+  },
+  {
+   "feature": "grade",
+   "information_value": 0.3295
+  },
+  {
+   "feature": "term_months",
+   "information_value": 0.1472
+  },
+  {
+   "feature": "fico",
+   "information_value": 0.1166
+  },
+  {
+   "feature": "loan_to_income",
+   "information_value": 0.1057
+  },
+  {
+   "feature": "dti",
+   "information_value": 0.0395
+  },
+  {
+   "feature": "revol_util",
+   "information_value": 0.0388
+  },
+  {
+   "feature": "annual_inc",
+   "information_value": 0.0367
+  },
+  {
+   "feature": "inq_last_6mths",
+   "information_value": 0.0363
+  },
+  {
+   "feature": "purpose",
+   "information_value": 0.0331
+  },
+  {
+   "feature": "verification_status",
+   "information_value": 0.0286
+  },
+  {
+   "feature": "revol_balance_to_income",
+   "information_value": 0.0142
+  },
+  {
+   "feature": "home_ownership",
+   "information_value": 0.0105
+  },
+  {
+   "feature": "credit_history_years",
+   "information_value": 0.0079
+  },
+  {
+   "feature": "emp_length",
+   "information_value": 0.0049
+  }
+ ],
+ "woe_tables": {
+  "sub_grade": [
+   {
+    "group": "B2",
+    "loans": 15173,
+    "bad": 1475,
+    "good": 13698,
+    "observed_pd": 0.097212,
+    "dist_good": 0.0704,
+    "dist_bad": 0.0409,
+    "woe": 0.544,
+    "iv_component": 0.0161
+   },
+   {
+    "group": "C4",
+    "loans": 11013,
+    "bad": 2169,
+    "good": 8844,
+    "observed_pd": 0.196949,
+    "dist_good": 0.0454,
+    "dist_bad": 0.0601,
+    "woe": -0.279,
+    "iv_component": 0.0041
+   },
+   {
+    "group": "C5",
+    "loans": 9964,
+    "bad": 2041,
+    "good": 7923,
+    "observed_pd": 0.204837,
+    "dist_good": 0.0407,
+    "dist_bad": 0.0565,
+    "woe": -0.3282,
+    "iv_component": 0.0052
+   },
+   {
+    "group": "C1",
+    "loans": 13460,
+    "bad": 1997,
+    "good": 11463,
+    "observed_pd": 0.148366,
+    "dist_good": 0.0589,
+    "dist_bad": 0.0553,
+    "woe": 0.0629,
+    "iv_component": 0.0002
+   },
+   {
+    "group": "B5",
+    "loans": 11949,
+    "bad": 1661,
+    "good": 10288,
+    "observed_pd": 0.139007,
+    "dist_good": 0.0529,
+    "dist_bad": 0.046,
+    "woe": 0.139,
+    "iv_component": 0.001
+   },
+   {
+    "group": "A4",
+    "loans": 9921,
+    "bad": 642,
+    "good": 9279,
+    "observed_pd": 0.064711,
+    "dist_good": 0.0477,
+    "dist_bad": 0.0178,
+    "woe": 0.9859,
+    "iv_component": 0.0295
+   },
+   {
+    "group": "E1",
+    "loans": 3445,
+    "bad": 904,
+    "good": 2541,
+    "observed_pd": 0.262409,
+    "dist_good": 0.0131,
+    "dist_bad": 0.025,
+    "woe": -0.6512,
+    "iv_component": 0.0078
+   },
+   {
+    "group": "F2",
+    "loans": 1647,
+    "bad": 565,
+    "good": 1082,
+    "observed_pd": 0.343048,
+    "dist_good": 0.0056,
+    "dist_bad": 0.0157,
+    "woe": -1.035,
+    "iv_component": 0.0104
+   },
+   {
+    "group": "C3",
+    "loans": 11528,
+    "bad": 2121,
+    "good": 9407,
+    "observed_pd": 0.183987,
+    "dist_good": 0.0483,
+    "dist_bad": 0.0587,
+    "woe": -0.1949,
+    "iv_component": 0.002
+   },
+   {
+    "group": "B1",
+    "loans": 12242,
+    "bad": 1075,
+    "good": 11167,
+    "observed_pd": 0.087812,
+    "dist_good": 0.0574,
+    "dist_bad": 0.0298,
+    "woe": 0.6559,
+    "iv_component": 0.0181
+   },
+   {
+    "group": "D1",
+    "loans": 8381,
+    "bad": 1761,
+    "good": 6620,
+    "observed_pd": 0.210118,
+    "dist_good": 0.034,
+    "dist_bad": 0.0488,
+    "woe": -0.3603,
+    "iv_component": 0.0053
+   },
+   {
+    "group": "A1",
+    "loans": 5395,
+    "bad": 161,
+    "good": 5234,
+    "observed_pd": 0.029842,
+    "dist_good": 0.0269,
+    "dist_bad": 0.0045,
+    "woe": 1.7942,
+    "iv_component": 0.0402
+   },
+   {
+    "group": "B3",
+    "loans": 18615,
+    "bad": 2016,
+    "good": 16599,
+    "observed_pd": 0.1083,
+    "dist_good": 0.0853,
+    "dist_bad": 0.0558,
+    "woe": 0.4237,
+    "iv_component": 0.0125
+   },
+   {
+    "group": "B4",
+    "loans": 17032,
+    "bad": 2179,
+    "good": 14853,
+    "observed_pd": 0.127936,
+    "dist_good": 0.0763,
+    "dist_bad": 0.0603,
+    "woe": 0.2348,
+    "iv_component": 0.0038
+   },
+   {
+    "group": "C2",
+    "loans": 12780,
+    "bad": 2042,
+    "good": 10738,
+    "observed_pd": 0.159781,
+    "dist_good": 0.0552,
+    "dist_bad": 0.0566,
+    "woe": -0.0247,
+    "iv_component": 0.0
+   },
+   {
+    "group": "D2",
+    "loans": 7503,
+    "bad": 1634,
+    "good": 5869,
+    "observed_pd": 0.21778,
+    "dist_good": 0.0302,
+    "dist_bad": 0.0453,
+    "woe": -0.4059,
+    "iv_component": 0.0061
+   },
+   {
+    "group": "A3",
+    "loans": 6727,
+    "bad": 349,
+    "good": 6378,
+    "observed_pd": 0.05188,
+    "dist_good": 0.0328,
+    "dist_bad": 0.0097,
+    "woe": 1.2199,
+    "iv_component": 0.0282
+   },
+   {
+    "group": "A5",
+    "loans": 10998,
+    "bad": 839,
+    "good": 10159,
+    "observed_pd": 0.076287,
+    "dist_good": 0.0522,
+    "dist_bad": 0.0232,
+    "woe": 0.809,
+    "iv_component": 0.0234
+   },
+   {
+    "group": "D5",
+    "loans": 5367,
+    "bad": 1306,
+    "good": 4061,
+    "observed_pd": 0.243339,
+    "dist_good": 0.0209,
+    "dist_bad": 0.0362,
+    "woe": -0.5501,
+    "iv_component": 0.0084
+   },
+   {
+    "group": "A2",
+    "loans": 5722,
+    "bad": 239,
+    "good": 5483,
+    "observed_pd": 0.041769,
+    "dist_good": 0.0282,
+    "dist_bad": 0.0066,
+    "woe": 1.4466,
+    "iv_component": 0.0312
+   },
+   {
+    "group": "E4",
+    "loans": 2891,
+    "bad": 876,
+    "good": 2015,
+    "observed_pd": 0.303009,
+    "dist_good": 0.0104,
+    "dist_bad": 0.0243,
+    "woe": -0.8516,
+    "iv_component": 0.0118
+   },
+   {
+    "group": "D3",
+    "loans": 6435,
+    "bad": 1435,
+    "good": 5000,
+    "observed_pd": 0.222999,
+    "dist_good": 0.0257,
+    "dist_bad": 0.0397,
+    "woe": -0.4363,
+    "iv_component": 0.0061
+   },
+   {
+    "group": "D4",
+    "loans": 6219,
+    "bad": 1510,
+    "good": 4709,
+    "observed_pd": 0.242804,
+    "dist_good": 0.0242,
+    "dist_bad": 0.0418,
+    "woe": -0.5472,
+    "iv_component": 0.0096
+   },
+   {
+    "group": "F3",
+    "loans": 1386,
+    "bad": 478,
+    "good": 908,
+    "observed_pd": 0.344877,
+    "dist_good": 0.0047,
+    "dist_bad": 0.0132,
+    "woe": -1.0432,
+    "iv_component": 0.009
+   },
+   {
+    "group": "E3",
+    "loans": 3075,
+    "bad": 864,
+    "good": 2211,
+    "observed_pd": 0.280976,
+    "dist_good": 0.0114,
+    "dist_bad": 0.0239,
+    "woe": -0.745,
+    "iv_component": 0.0094
+   },
+   {
+    "group": "F4",
+    "loans": 1104,
+    "bad": 415,
+    "good": 689,
+    "observed_pd": 0.375906,
+    "dist_good": 0.0035,
+    "dist_bad": 0.0115,
+    "woe": -1.1778,
+    "iv_component": 0.0094
+   },
+   {
+    "group": "F1",
+    "loans": 2006,
+    "bad": 616,
+    "good": 1390,
+    "observed_pd": 0.307079,
+    "dist_good": 0.0071,
+    "dist_bad": 0.0171,
+    "woe": -0.871,
+    "iv_component": 0.0086
+   },
+   {
+    "group": "E5",
+    "loans": 2389,
+    "bad": 727,
+    "good": 1662,
+    "observed_pd": 0.304311,
+    "dist_good": 0.0085,
+    "dist_bad": 0.0201,
+    "woe": -0.8579,
+    "iv_component": 0.01
+   },
+   {
+    "group": "G4",
+    "loans": 207,
+    "bad": 66,
+    "good": 141,
+    "observed_pd": 0.318841,
+    "dist_good": 0.0007,
+    "dist_bad": 0.0018,
+    "woe": -0.9292,
+    "iv_component": 0.001
+   },
+   {
+    "group": "E2",
+    "loans": 3838,
+    "bad": 1072,
+    "good": 2766,
+    "observed_pd": 0.279312,
+    "dist_good": 0.0142,
+    "dist_bad": 0.0297,
+    "woe": -0.7367,
+    "iv_component": 0.0114
+   },
+   {
+    "group": "G3",
+    "loans": 278,
+    "bad": 111,
+    "good": 167,
+    "observed_pd": 0.399281,
+    "dist_good": 0.0009,
+    "dist_bad": 0.0031,
+    "woe": -1.2774,
+    "iv_component": 0.0028
+   },
+   {
+    "group": "G2",
+    "loans": 396,
+    "bad": 135,
+    "good": 261,
+    "observed_pd": 0.340909,
+    "dist_good": 0.0013,
+    "dist_bad": 0.0038,
+    "woe": -1.0269,
+    "iv_component": 0.0025
+   },
+   {
+    "group": "G1",
+    "loans": 582,
+    "bad": 224,
+    "good": 358,
+    "observed_pd": 0.38488,
+    "dist_good": 0.0018,
+    "dist_bad": 0.0062,
+    "woe": -1.2163,
+    "iv_component": 0.0053
+   },
+   {
+    "group": "F5",
+    "loans": 865,
+    "bad": 337,
+    "good": 528,
+    "observed_pd": 0.389595,
+    "dist_good": 0.0027,
+    "dist_bad": 0.0093,
+    "woe": -1.2358,
+    "iv_component": 0.0082
+   },
+   {
+    "group": "G5",
+    "loans": 173,
+    "bad": 57,
+    "good": 116,
+    "observed_pd": 0.32948,
+    "dist_good": 0.0006,
+    "dist_bad": 0.0016,
+    "woe": -0.9782,
+    "iv_component": 0.001
+   }
+  ],
+  "grade": [
+   {
+    "group": "B",
+    "loans": 75011,
+    "bad": 8406,
+    "good": 66605,
+    "observed_pd": 0.112064,
+    "dist_good": 0.3423,
+    "dist_bad": 0.2329,
+    "woe": 0.3851,
+    "iv_component": 0.0421
+   },
+   {
+    "group": "C",
+    "loans": 58745,
+    "bad": 10370,
+    "good": 48375,
+    "observed_pd": 0.176526,
+    "dist_good": 0.2486,
+    "dist_bad": 0.2873,
+    "woe": -0.1446,
+    "iv_component": 0.0056
+   },
+   {
+    "group": "A",
+    "loans": 38763,
+    "bad": 2230,
+    "good": 36533,
+    "observed_pd": 0.057529,
+    "dist_good": 0.1877,
+    "dist_bad": 0.0618,
+    "woe": 1.1114,
+    "iv_component": 0.14
+   },
+   {
+    "group": "E",
+    "loans": 15638,
+    "bad": 4443,
+    "good": 11195,
+    "observed_pd": 0.284116,
+    "dist_good": 0.0575,
+    "dist_bad": 0.1231,
+    "woe": -0.7606,
+    "iv_component": 0.0499
+   },
+   {
+    "group": "F",
+    "loans": 7008,
+    "bad": 2411,
+    "good": 4597,
+    "observed_pd": 0.344035,
+    "dist_good": 0.0236,
+    "dist_bad": 0.0668,
+    "woe": -1.0394,
+    "iv_component": 0.0449
+   },
+   {
+    "group": "D",
+    "loans": 33905,
+    "bad": 7646,
+    "good": 26259,
+    "observed_pd": 0.225512,
+    "dist_good": 0.1349,
+    "dist_bad": 0.2118,
+    "woe": -0.4509,
+    "iv_component": 0.0347
+   },
+   {
+    "group": "G",
+    "loans": 1636,
+    "bad": 593,
+    "good": 1043,
+    "observed_pd": 0.362469,
+    "dist_good": 0.0054,
+    "dist_bad": 0.0164,
+    "woe": -1.1203,
+    "iv_component": 0.0124
+   }
+  ],
+  "term_months": [
+   {
+    "group": "36.0",
+    "loans": 175426,
+    "bad": 22157,
+    "good": 153269,
+    "observed_pd": 0.126304,
+    "dist_good": 0.7876,
+    "dist_bad": 0.6138,
+    "woe": 0.2493,
+    "iv_component": 0.0433
+   },
+   {
+    "group": "60.0",
+    "loans": 55280,
+    "bad": 13942,
+    "good": 41338,
+    "observed_pd": 0.252207,
+    "dist_good": 0.2124,
+    "dist_bad": 0.3862,
+    "woe": -0.5978,
+    "iv_component": 0.1039
+   }
+  ],
+  "fico": [
+   {
+    "group": "[722.0, 742.0)",
+    "loans": 26178,
+    "bad": 3084,
+    "good": 23094,
+    "observed_pd": 0.117809,
+    "dist_good": 0.1187,
+    "dist_bad": 0.0854,
+    "woe": 0.3286,
+    "iv_component": 0.0109
+   },
+   {
+    "group": "[742.0, 762.0)",
+    "loans": 14073,
+    "bad": 1327,
+    "good": 12746,
+    "observed_pd": 0.094294,
+    "dist_good": 0.0655,
+    "dist_bad": 0.0368,
+    "woe": 0.5774,
+    "iv_component": 0.0166
+   },
+   {
+    "group": "[692.0, 702.0)",
+    "loans": 31559,
+    "bad": 5189,
+    "good": 26370,
+    "observed_pd": 0.164422,
+    "dist_good": 0.1355,
+    "dist_bad": 0.1437,
+    "woe": -0.059,
+    "iv_component": 0.0005
+   },
+   {
+    "group": "[662.0, 672.0)",
+    "loans": 29513,
+    "bad": 6328,
+    "good": 23185,
+    "observed_pd": 0.214414,
+    "dist_good": 0.1191,
+    "dist_bad": 0.1753,
+    "woe": -0.3861,
+    "iv_component": 0.0217
+   },
+   {
+    "group": "[672.0, 682.0)",
+    "loans": 33570,
+    "bad": 6503,
+    "good": 27067,
+    "observed_pd": 0.193715,
+    "dist_good": 0.1391,
+    "dist_bad": 0.1801,
+    "woe": -0.2586,
+    "iv_component": 0.0106
+   },
+   {
+    "group": "[702.0, 722.0)",
+    "loans": 46640,
+    "bad": 6482,
+    "good": 40158,
+    "observed_pd": 0.138979,
+    "dist_good": 0.2064,
+    "dist_bad": 0.1796,
+    "woe": 0.1391,
+    "iv_component": 0.0037
+   },
+   {
+    "group": "[762.0, 802.0)",
+    "loans": 12334,
+    "bad": 830,
+    "good": 11504,
+    "observed_pd": 0.067294,
+    "dist_good": 0.0591,
+    "dist_bad": 0.023,
+    "woe": 0.9439,
+    "iv_component": 0.0341
+   },
+   {
+    "group": "[682.0, 692.0)",
+    "loans": 33876,
+    "bad": 6091,
+    "good": 27785,
+    "observed_pd": 0.179803,
+    "dist_good": 0.1428,
+    "dist_bad": 0.1687,
+    "woe": -0.167,
+    "iv_component": 0.0043
+   },
+   {
+    "group": "[802.0, inf)",
+    "loans": 2474,
+    "bad": 114,
+    "good": 2360,
+    "observed_pd": 0.046079,
+    "dist_good": 0.0121,
+    "dist_bad": 0.0032,
+    "woe": 1.3414,
+    "iv_component": 0.012
+   },
+   {
+    "group": "[-inf, 662.0)",
+    "loans": 489,
+    "bad": 151,
+    "good": 338,
+    "observed_pd": 0.308793,
+    "dist_good": 0.0017,
+    "dist_bad": 0.0042,
+    "woe": -0.8807,
+    "iv_component": 0.0022
+   }
+  ],
+  "loan_to_income": [
+   {
+    "group": "[0.2, 0.25)",
+    "loans": 35013,
+    "bad": 5202,
+    "good": 29811,
+    "observed_pd": 0.148573,
+    "dist_good": 0.1532,
+    "dist_bad": 0.1441,
+    "woe": 0.0612,
+    "iv_component": 0.0006
+   },
+   {
+    "group": "[0.05, 0.1)",
+    "loans": 27481,
+    "bad": 3126,
+    "good": 24355,
+    "observed_pd": 0.113751,
+    "dist_good": 0.1251,
+    "dist_bad": 0.0866,
+    "woe": 0.3682,
+    "iv_component": 0.0142
+   },
+   {
+    "group": "[0.15, 0.2)",
+    "loans": 37714,
+    "bad": 4968,
+    "good": 32746,
+    "observed_pd": 0.131728,
+    "dist_good": 0.1683,
+    "dist_bad": 0.1376,
+    "woe": 0.2011,
+    "iv_component": 0.0062
+   },
+   {
+    "group": "[-inf, 0.05)",
+    "loans": 9568,
+    "bad": 967,
+    "good": 8601,
+    "observed_pd": 0.101066,
+    "dist_good": 0.0442,
+    "dist_bad": 0.0268,
+    "woe": 0.5004,
+    "iv_component": 0.0087
+   },
+   {
+    "group": "[0.1, 0.15)",
+    "loans": 37697,
+    "bad": 4482,
+    "good": 33215,
+    "observed_pd": 0.118895,
+    "dist_good": 0.1707,
+    "dist_bad": 0.1242,
+    "woe": 0.3182,
+    "iv_component": 0.0148
+   },
+   {
+    "group": "[0.3, 0.4)",
+    "loans": 37395,
+    "bad": 7926,
+    "good": 29469,
+    "observed_pd": 0.211953,
+    "dist_good": 0.1514,
+    "dist_bad": 0.2195,
+    "woe": -0.3715,
+    "iv_component": 0.0253
+   },
+   {
+    "group": "[0.4, 0.5)",
+    "loans": 15830,
+    "bad": 3970,
+    "good": 11860,
+    "observed_pd": 0.25079,
+    "dist_good": 0.0609,
+    "dist_bad": 0.11,
+    "woe": -0.5903,
+    "iv_component": 0.0289
+   },
+   {
+    "group": "[0.25, 0.3)",
+    "loans": 28938,
+    "bad": 5143,
+    "good": 23795,
+    "observed_pd": 0.177725,
+    "dist_good": 0.1223,
+    "dist_bad": 0.1425,
+    "woe": -0.1528,
+    "iv_component": 0.0031
+   },
+   {
+    "group": "[0.5, inf)",
+    "loans": 1066,
+    "bad": 315,
+    "good": 751,
+    "observed_pd": 0.295497,
+    "dist_good": 0.0039,
+    "dist_bad": 0.0087,
+    "woe": -0.8167,
+    "iv_component": 0.004
+   },
+   {
+    "group": "Missing",
+    "loans": 4,
+    "bad": 0,
+    "good": 4,
+    "observed_pd": 0.0,
+    "dist_good": 0.0,
+    "dist_bad": 0.0,
+    "woe": 0.5126,
+    "iv_component": 0.0
+   }
+  ]
+ },
+ "heuristics": [
+  [
+   0,
+   0.02,
+   "very weak"
+  ],
+  [
+   0.02,
+   0.1,
+   "weak"
+  ],
+  [
+   0.1,
+   0.3,
+   "medium"
+  ],
+  [
+   0.3,
+   0.5,
+   "strong"
+  ],
+  [
+   0.5,
+   null,
+   "investigate"
+  ]
+ ]
+}

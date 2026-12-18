@@ -1,0 +1,140 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq2.engineered",
+ "title": "Engineered feature distributions (quantiles)",
+ "cohort_id": "mature_resolved",
+ "cohort": {
+  "id": "mature_resolved",
+  "label": "Mature resolved loans (36m through 2015, 60m through 2013)",
+  "population_count": 676302,
+  "observed_defaults": 100546,
+  "scope": "historically originated, resolved outcomes"
+ },
+ "source": {
+  "report_id": "D3",
+  "report_file": "lending_club_rq2_exploratory_findings.md",
+  "section": "9.1",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq2_exploratory_findings.md#91-descriptive-results",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   24
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": null
+ },
+ "units": {
+  "ratios": "fraction",
+  "credit_history_years": "years",
+  "log_income": "ln(USD)",
+  "fico": "score points"
+ },
+ "rows": [
+  {
+   "feature": "fico",
+   "count": 676302,
+   "mean": 697.4756,
+   "std": 31.1384,
+   "min": 612.0,
+   "p01": 662.0,
+   "p05": 662.0,
+   "median": 692.0,
+   "p95": 762.0,
+   "p99": 797.0,
+   "max": 847.5
+  },
+  {
+   "feature": "loan_to_income",
+   "count": 676296,
+   "mean": 0.203,
+   "std": 0.1092,
+   "min": 0.0003,
+   "p01": 0.0261,
+   "p05": 0.0514,
+   "median": 0.1875,
+   "p95": 0.408,
+   "p99": 0.4615,
+   "max": 10.0
+  },
+  {
+   "feature": "payment_to_income",
+   "count": 676296,
+   "mean": 0.0789,
+   "std": 0.0429,
+   "min": 0.0001,
+   "p01": 0.0104,
+   "p05": 0.0204,
+   "median": 0.0724,
+   "p95": 0.1591,
+   "p99": 0.1883,
+   "max": 4.4591
+  },
+  {
+   "feature": "combined_debt_burden",
+   "count": 676296,
+   "mean": 0.2543,
+   "std": 0.1025,
+   "min": 0.0004,
+   "p01": 0.0568,
+   "p05": 0.0983,
+   "median": 0.2486,
+   "p95": 0.4282,
+   "p99": 0.4926,
+   "max": 11.5923
+  },
+  {
+   "feature": "revol_balance_to_income",
+   "count": 676296,
+   "mean": 0.2298,
+   "std": 0.2033,
+   "min": 0.0,
+   "p01": 0.0038,
+   "p05": 0.0301,
+   "median": 0.1859,
+   "p95": 0.5579,
+   "p99": 0.9023,
+   "max": 16.4006
+  },
+  {
+   "feature": "credit_history_years",
+   "count": 676273,
+   "mean": 16.0742,
+   "std": 7.5293,
+   "min": 0.5038,
+   "p01": 3.833,
+   "p05": 6.0862,
+   "median": 14.5818,
+   "p95": 30.5845,
+   "p99": 39.5811,
+   "max": 71.0007
+  },
+  {
+   "feature": "open_account_ratio",
+   "count": 676273,
+   "mean": 0.4971,
+   "std": 0.1777,
+   "min": 0.0,
+   "p01": 0.1692,
+   "p05": 0.24,
+   "median": 0.4762,
+   "p95": 0.8333,
+   "p99": 1.0,
+   "max": 1.75
+  },
+  {
+   "feature": "log_income",
+   "count": 676296,
+   "mean": 11.0401,
+   "std": 0.5429,
+   "min": 7.0901,
+   "p01": 9.7718,
+   "p05": 10.1659,
+   "median": 11.0186,
+   "p95": 11.9184,
+   "p99": 12.4292,
+   "max": 16.0127
+  }
+ ]
+}

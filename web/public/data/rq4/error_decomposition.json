@@ -1,0 +1,161 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq4.error_decomposition",
+ "title": "Expected vs approximate realised NPV: forecast-error decomposition",
+ "cohort_id": "issued_2015_36m_resolved",
+ "cohort": {
+  "id": "issued_2015_36m_resolved",
+  "label": "2015 · 36-month originated loans",
+  "year": 2015,
+  "term_months": 36,
+  "population_count": 283026,
+  "observed_defaults": 42132,
+  "original_principal_usd": 3624300800,
+  "scope": "historically originated loans"
+ },
+ "source": {
+  "report_id": "D7",
+  "report_file": "lending_club_rq4_final.md",
+  "section": "9",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq4_final.md#9-forecast-error-decomposition-cell-43",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   55
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": "Accounting identity, not causal: EP − NPV = (y − p)(G − B) + (EP_y − NPV)."
+ },
+ "units": {
+  "usd": "USD (from $M)",
+  "share": "fraction",
+  "returns": "fraction",
+  "overestimation_pp": "percentage points"
+ },
+ "rows": [
+  {
+   "portfolio": "Accept All",
+   "loans": 283026,
+   "expected_usd": 58223200,
+   "outcome_conditioned_usd": 23078200,
+   "approx_npv_usd": -7934300,
+   "pd_error_usd": 35144900,
+   "payoff_error_usd": 31012500,
+   "total_error_usd": 66157500,
+   "pd_share": 0.531232,
+   "payoff_share": 0.468768
+  },
+  {
+   "portfolio": "Positive Expected Profit",
+   "loans": 203617,
+   "expected_usd": 73195200,
+   "outcome_conditioned_usd": 39215500,
+   "approx_npv_usd": 7878100,
+   "pd_error_usd": 33979700,
+   "payoff_error_usd": 31337500,
+   "total_error_usd": 65317100,
+   "pd_share": 0.520226,
+   "payoff_share": 0.479774
+  }
+ ],
+ "by_rate": [
+  {
+   "rate_band": "[-inf, 8.0)",
+   "default": 0,
+   "loans": 64360,
+   "estimated_return": 0.029904,
+   "realized_return": 0.022201,
+   "overestimation_pp": 0.7704
+  },
+  {
+   "rate_band": "[-inf, 8.0)",
+   "default": 1,
+   "loans": 3638,
+   "estimated_return": -0.436902,
+   "realized_return": -0.414404,
+   "overestimation_pp": -2.2498
+  },
+  {
+   "rate_band": "[8.0, 12.0)",
+   "default": 0,
+   "loans": 84470,
+   "estimated_return": 0.068138,
+   "realized_return": 0.061395,
+   "overestimation_pp": 0.6742
+  },
+  {
+   "rate_band": "[8.0, 12.0)",
+   "default": 1,
+   "loans": 11459,
+   "estimated_return": -0.414687,
+   "realized_return": -0.412494,
+   "overestimation_pp": -0.2193
+  },
+  {
+   "rate_band": "[12.0, 16.0)",
+   "default": 0,
+   "loans": 68761,
+   "estimated_return": 0.113965,
+   "realized_return": 0.105101,
+   "overestimation_pp": 0.8865
+  },
+  {
+   "rate_band": "[12.0, 16.0)",
+   "default": 1,
+   "loans": 17162,
+   "estimated_return": -0.416791,
+   "realized_return": -0.426509,
+   "overestimation_pp": 0.9718
+  },
+  {
+   "rate_band": "[16.0, 20.0)",
+   "default": 0,
+   "loans": 21574,
+   "estimated_return": 0.163798,
+   "realized_return": 0.151099,
+   "overestimation_pp": 1.2699
+  },
+  {
+   "rate_band": "[16.0, 20.0)",
+   "default": 1,
+   "loans": 8735,
+   "estimated_return": -0.40349,
+   "realized_return": -0.449404,
+   "overestimation_pp": 4.5914
+  },
+  {
+   "rate_band": "[20.0, 24.0)",
+   "default": 0,
+   "loans": 1395,
+   "estimated_return": 0.194014,
+   "realized_return": 0.198164,
+   "overestimation_pp": -0.4149
+  },
+  {
+   "rate_band": "[20.0, 24.0)",
+   "default": 1,
+   "loans": 854,
+   "estimated_return": -0.408222,
+   "realized_return": -0.456095,
+   "overestimation_pp": 4.7873
+  },
+  {
+   "rate_band": "[24.0, inf)",
+   "default": 0,
+   "loans": 334,
+   "estimated_return": 0.138593,
+   "realized_return": 0.249001,
+   "overestimation_pp": -11.0409
+  },
+  {
+   "rate_band": "[24.0, inf)",
+   "default": 1,
+   "loans": 284,
+   "estimated_return": -0.422247,
+   "realized_return": -0.492067,
+   "overestimation_pp": 6.982
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "lending-club-economics-site",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "The Economics of Lending Decisions: interactive research site for the Lending Club credit-risk project",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit -p . && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "typecheck": "tsc --noEmit -p .",
+    "test": "vitest run",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource/source-serif-4": "^5.3.2",
+    "echarts": "^6.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "typescript": "~5.8.3",
+    "vite": "^6.4.6",
+    "vitest": "^5.1.2"
+  }
+}

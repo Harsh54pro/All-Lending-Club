@@ -1,0 +1,105 @@
+{
+ "schema_version": 1,
+ "dataset_id": "meta.models",
+ "title": "Model registry",
+ "cohort_id": "illustrative",
+ "cohort": {
+  "id": "illustrative",
+  "label": "Illustrative example",
+  "scope": "not observed data"
+ },
+ "source": {
+  "report_id": null,
+  "report_file": null,
+  "section": null,
+  "report_url": null,
+  "report_available": null,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [],
+  "artifacts": [],
+  "evidence_type": "derived_exact",
+  "precision_note": null
+ },
+ "units": {},
+ "rows": [
+  {
+   "model_id": "lc_subgrade",
+   "label": "Lending Club sub-grade",
+   "short": "LC sub-grade",
+   "information_set": "historical_benchmark",
+   "color": "#64748B",
+   "line": "dashed"
+  },
+  {
+   "model_id": "linear_logit",
+   "label": "Linear logistic regression",
+   "short": "Logit",
+   "information_set": "independent",
+   "color": "#B45309",
+   "line": "solid"
+  },
+  {
+   "model_id": "independent_lgb_cal",
+   "label": "Independent LightGBM (calibrated)",
+   "short": "Independent",
+   "information_set": "independent",
+   "color": "#2563EB",
+   "line": "solid"
+  },
+  {
+   "model_id": "hybrid_subgrade_lgb_cal",
+   "label": "Independent + sub-grade LightGBM (calibrated)",
+   "short": "Hybrid",
+   "information_set": "uses_subgrade",
+   "color": "#7953B6",
+   "line": "solid"
+  },
+  {
+   "model_id": "contract_lgb_cal",
+   "label": "Contract-aware LightGBM (calibrated)",
+   "short": "Contract",
+   "information_set": "uses_contract",
+   "color": "#087F83",
+   "line": "solid"
+  },
+  {
+   "model_id": "independent_lgb_raw",
+   "label": "Independent LightGBM (raw)",
+   "short": "Independent raw",
+   "information_set": "independent",
+   "color": "#2563EB",
+   "line": "dotted"
+  },
+  {
+   "model_id": "hybrid_subgrade_lgb_raw",
+   "label": "Independent + sub-grade LightGBM (raw)",
+   "short": "Hybrid raw",
+   "information_set": "uses_subgrade",
+   "color": "#7953B6",
+   "line": "dotted"
+  },
+  {
+   "model_id": "contract_lgb_raw",
+   "label": "Contract-aware LightGBM (raw)",
+   "short": "Contract raw",
+   "information_set": "uses_contract",
+   "color": "#087F83",
+   "line": "dotted"
+  },
+  {
+   "model_id": "constant_baseline",
+   "label": "Constant baseline",
+   "short": "Constant",
+   "information_set": "historical_benchmark",
+   "color": "#94A3B8",
+   "line": "dotted"
+  }
+ ],
+ "information_sets": {
+  "independent": "Independent",
+  "uses_subgrade": "Uses sub-grade",
+  "uses_contract": "Uses contract/underwriting",
+  "historical_benchmark": "Historical benchmark"
+ }
+}

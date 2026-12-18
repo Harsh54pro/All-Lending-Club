@@ -1,0 +1,418 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq2.missingness",
+ "title": "Missingness and default rate by missing status (mature cohort)",
+ "cohort_id": "mature_resolved",
+ "cohort": {
+  "id": "mature_resolved",
+  "label": "Mature resolved loans (36m through 2015, 60m through 2013)",
+  "population_count": 676302,
+  "observed_defaults": 100546,
+  "scope": "historically originated, resolved outcomes"
+ },
+ "source": {
+  "report_id": "D3",
+  "report_file": "lending_club_rq2_exploratory_findings.md",
+  "section": "6",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq2_exploratory_findings.md#6-missingness-and-leakage-audit-cell-8",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   21
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": null
+ },
+ "units": {
+  "missing_count": "count",
+  "missing_share": "fraction",
+  "pd_missing": "fraction",
+  "pd_observed": "fraction",
+  "gap_pp": "percentage points"
+ },
+ "rows": [
+  {
+   "feature": "mths_since_last_record",
+   "dtype": "float64",
+   "unique": 123,
+   "missing_count": 571570,
+   "missing_share": 0.84514,
+   "pd_missing": 0.14491,
+   "pd_observed": 0.16921,
+   "gap_pp": -2.431
+  },
+  {
+   "feature": "mths_since_last_delinq",
+   "dtype": "float64",
+   "unique": 152,
+   "missing_count": 349867,
+   "missing_share": 0.51732,
+   "pd_missing": 0.14447,
+   "pd_observed": 0.15317,
+   "gap_pp": -0.87
+  },
+  {
+   "feature": "emp_length",
+   "dtype": "object",
+   "unique": 11,
+   "missing_count": 37605,
+   "missing_share": 0.0556,
+   "pd_missing": 0.20859,
+   "pd_observed": 0.14514,
+   "gap_pp": 6.345
+  },
+  {
+   "feature": "pub_rec_bankruptcies",
+   "dtype": "float64",
+   "unique": 11,
+   "missing_count": 1365,
+   "missing_share": 0.00202,
+   "pd_missing": 0.24469,
+   "pd_observed": 0.14848,
+   "gap_pp": 9.621
+  },
+  {
+   "feature": "last_pymnt_d",
+   "dtype": "object",
+   "unique": 136,
+   "missing_count": 526,
+   "missing_share": 0.00078,
+   "pd_missing": 1.0,
+   "pd_observed": 0.14801,
+   "gap_pp": 85.199
+  },
+  {
+   "feature": "revol_util",
+   "dtype": "float64",
+   "unique": 1315,
+   "missing_count": 418,
+   "missing_share": 0.00062,
+   "pd_missing": 0.20096,
+   "pd_observed": 0.14864,
+   "gap_pp": 5.232
+  },
+  {
+   "feature": "collections_12_mths_ex_med",
+   "dtype": "float64",
+   "unique": 11,
+   "missing_count": 145,
+   "missing_share": 0.00021,
+   "pd_missing": 0.1931,
+   "pd_observed": 0.14866,
+   "gap_pp": 4.444
+  },
+  {
+   "feature": "acc_now_delinq",
+   "dtype": "float64",
+   "unique": 8,
+   "missing_count": 29,
+   "missing_share": 4e-05,
+   "pd_missing": 0.10345,
+   "pd_observed": 0.14867,
+   "gap_pp": -4.522
+  },
+  {
+   "feature": "pub_rec",
+   "dtype": "float64",
+   "unique": 29,
+   "missing_count": 29,
+   "missing_share": 4e-05,
+   "pd_missing": 0.10345,
+   "pd_observed": 0.14867,
+   "gap_pp": -4.522
+  },
+  {
+   "feature": "inq_last_6mths",
+   "dtype": "float64",
+   "unique": 28,
+   "missing_count": 29,
+   "missing_share": 4e-05,
+   "pd_missing": 0.10345,
+   "pd_observed": 0.14867,
+   "gap_pp": -4.522
+  },
+  {
+   "feature": "earliest_cr_line",
+   "dtype": "object",
+   "unique": 691,
+   "missing_count": 29,
+   "missing_share": 4e-05,
+   "pd_missing": 0.10345,
+   "pd_observed": 0.14867,
+   "gap_pp": -4.522
+  },
+  {
+   "feature": "open_acc",
+   "dtype": "float64",
+   "unique": 71,
+   "missing_count": 29,
+   "missing_share": 4e-05,
+   "pd_missing": 0.10345,
+   "pd_observed": 0.14867,
+   "gap_pp": -4.522
+  },
+  {
+   "feature": "delinq_2yrs",
+   "dtype": "float64",
+   "unique": 26,
+   "missing_count": 29,
+   "missing_share": 4e-05,
+   "pd_missing": 0.10345,
+   "pd_observed": 0.14867,
+   "gap_pp": -4.522
+  },
+  {
+   "feature": "total_acc",
+   "dtype": "float64",
+   "unique": 125,
+   "missing_count": 29,
+   "missing_share": 4e-05,
+   "pd_missing": 0.10345,
+   "pd_observed": 0.14867,
+   "gap_pp": -4.522
+  },
+  {
+   "feature": "annual_inc",
+   "dtype": "float64",
+   "unique": 40219,
+   "missing_count": 4,
+   "missing_share": 1e-05,
+   "pd_missing": 0.0,
+   "pd_observed": 0.14867,
+   "gap_pp": -14.867
+  },
+  {
+   "feature": "dti",
+   "dtype": "float64",
+   "unique": 4034,
+   "missing_count": 2,
+   "missing_share": 0.0,
+   "pd_missing": 0.5,
+   "pd_observed": 0.14867,
+   "gap_pp": 35.133
+  },
+  {
+   "feature": "home_ownership",
+   "dtype": "object",
+   "unique": 6,
+   "missing_count": 0,
+   "missing_share": 0.0,
+   "pd_missing": null,
+   "pd_observed": 0.14867,
+   "gap_pp": null
+  },
+  {
+   "feature": "verification_status",
+   "dtype": "object",
+   "unique": 3,
+   "missing_count": 0,
+   "missing_share": 0.0,
+   "pd_missing": null,
+   "pd_observed": 0.14867,
+   "gap_pp": null
+  },
+  {
+   "feature": "fico_range_low",
+   "dtype": "float64",
+   "unique": 48,
+   "missing_count": 0,
+   "missing_share": 0.0,
+   "pd_missing": null,
+   "pd_observed": 0.14867,
+   "gap_pp": null
+  },
+  {
+   "feature": "fico_range_high",
+   "dtype": "float64",
+   "unique": 48,
+   "missing_count": 0,
+   "missing_share": 0.0,
+   "pd_missing": null,
+   "pd_observed": 0.14867,
+   "gap_pp": null
+  },
+  {
+   "feature": "application_type",
+   "dtype": "object",
+   "unique": 2,
+   "missing_count": 0,
+   "missing_share": 0.0,
+   "pd_missing": null,
+   "pd_observed": 0.14867,
+   "gap_pp": null
+  },
+  {
+   "feature": "revol_bal",
+   "dtype": "float64",
+   "unique": 65737,
+   "missing_count": 0,
+   "missing_share": 0.0,
+   "pd_missing": null,
+   "pd_observed": 0.14867,
+   "gap_pp": null
+  },
+  {
+   "feature": "loan_amnt",
+   "dtype": "float64",
+   "unique": 1372,
+   "missing_count": 0,
+   "missing_share": 0.0,
+   "pd_missing": null,
+   "pd_observed": 0.14867,
+   "gap_pp": null
+  },
+  {
+   "feature": "purpose",
+   "dtype": "object",
+   "unique": 14,
+   "missing_count": 0,
+   "missing_share": 0.0,
+   "pd_missing": null,
+   "pd_observed": 0.14867,
+   "gap_pp": null
+  },
+  {
+   "feature": "term",
+   "dtype": "object",
+   "unique": 2,
+   "missing_count": 0,
+   "missing_share": 0.0,
+   "pd_missing": null,
+   "pd_observed": 0.14867,
+   "gap_pp": null
+  },
+  {
+   "feature": "installment",
+   "dtype": "float64",
+   "unique": 59977,
+   "missing_count": 0,
+   "missing_share": 0.0,
+   "pd_missing": null,
+   "pd_observed": 0.14867,
+   "gap_pp": null
+  },
+  {
+   "feature": "grade",
+   "dtype": "object",
+   "unique": 7,
+   "missing_count": 0,
+   "missing_share": 0.0,
+   "pd_missing": null,
+   "pd_observed": 0.14867,
+   "gap_pp": null
+  },
+  {
+   "feature": "sub_grade",
+   "dtype": "object",
+   "unique": 35,
+   "missing_count": 0,
+   "missing_share": 0.0,
+   "pd_missing": null,
+   "pd_observed": 0.14867,
+   "gap_pp": null
+  },
+  {
+   "feature": "int_rate",
+   "dtype": "float64",
+   "unique": 542,
+   "missing_count": 0,
+   "missing_share": 0.0,
+   "pd_missing": null,
+   "pd_observed": 0.14867,
+   "gap_pp": null
+  },
+  {
+   "feature": "funded_amnt",
+   "dtype": "float64",
+   "unique": 1372,
+   "missing_count": 0,
+   "missing_share": 0.0,
+   "pd_missing": null,
+   "pd_observed": 0.14867,
+   "gap_pp": null
+  },
+  {
+   "feature": "total_pymnt",
+   "dtype": "float64",
+   "unique": 633829,
+   "missing_count": 0,
+   "missing_share": 0.0,
+   "pd_missing": null,
+   "pd_observed": 0.14867,
+   "gap_pp": null
+  },
+  {
+   "feature": "total_rec_int",
+   "dtype": "float64",
+   "unique": 332180,
+   "missing_count": 0,
+   "missing_share": 0.0,
+   "pd_missing": null,
+   "pd_observed": 0.14867,
+   "gap_pp": null
+  },
+  {
+   "feature": "total_rec_prncp",
+   "dtype": "float64",
+   "unique": 88755,
+   "missing_count": 0,
+   "missing_share": 0.0,
+   "pd_missing": null,
+   "pd_observed": 0.14867,
+   "gap_pp": null
+  },
+  {
+   "feature": "total_rec_late_fee",
+   "dtype": "float64",
+   "unique": 10848,
+   "missing_count": 0,
+   "missing_share": 0.0,
+   "pd_missing": null,
+   "pd_observed": 0.14867,
+   "gap_pp": null
+  },
+  {
+   "feature": "recoveries",
+   "dtype": "float64",
+   "unique": 62628,
+   "missing_count": 0,
+   "missing_share": 0.0,
+   "pd_missing": null,
+   "pd_observed": 0.14867,
+   "gap_pp": null
+  },
+  {
+   "feature": "collection_recovery_fee",
+   "dtype": "float64",
+   "unique": 64790,
+   "missing_count": 0,
+   "missing_share": 0.0,
+   "pd_missing": null,
+   "pd_observed": 0.14867,
+   "gap_pp": null
+  },
+  {
+   "feature": "out_prncp",
+   "dtype": "float64",
+   "unique": 1,
+   "missing_count": 0,
+   "missing_share": 0.0,
+   "pd_missing": null,
+   "pd_observed": 0.14867,
+   "gap_pp": null
+  }
+ ],
+ "post_origination_fields": [
+  "last_pymnt_d",
+  "total_pymnt",
+  "total_rec_prncp",
+  "total_rec_int",
+  "total_rec_late_fee",
+  "recoveries",
+  "collection_recovery_fee",
+  "out_prncp",
+  "funded_amnt"
+ ]
+}

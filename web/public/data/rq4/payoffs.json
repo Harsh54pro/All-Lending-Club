@@ -1,0 +1,167 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq4.payoffs",
+ "title": "Conditional payoff ratios by rate × amount segment (training 2007–13)",
+ "cohort_id": "train_2007_2013_36m",
+ "cohort": {
+  "id": "train_2007_2013_36m",
+  "label": "Training 2007–2013 · 36-month mature loans",
+  "population_count": 175426,
+  "observed_defaults": 22157
+ },
+ "source": {
+  "report_id": "D7",
+  "report_file": "lending_club_rq4_final.md",
+  "section": "7",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq4_final.md#7-conditional-payoff-estimation-cell-41",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   53
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": "Only 10 of 72 segment/outcome rows were printed in the notebook (head and tail); the rest were not exported."
+ },
+ "units": {
+  "mean_payoff": "fraction of funded principal",
+  "shrunk_payoff": "fraction of funded principal",
+  "observations": "count"
+ },
+ "rows": [
+  {
+   "row": 0,
+   "rate_band": "[-inf, 8.0)",
+   "amount_band": "[0.0, 5000.0)",
+   "default": 0,
+   "observations": 3446,
+   "mean_payoff": 0.0316,
+   "median_payoff": 0.0323,
+   "payoff_std": 0.0149,
+   "global_payoff": 0.1065,
+   "shrunk_payoff": 0.0337
+  },
+  {
+   "row": 1,
+   "rate_band": "[-inf, 8.0)",
+   "amount_band": "[0.0, 5000.0)",
+   "default": 1,
+   "observations": 239,
+   "mean_payoff": -0.4544,
+   "median_payoff": -0.4436,
+   "payoff_std": 0.2666,
+   "global_payoff": -0.4101,
+   "shrunk_payoff": -0.4414
+  },
+  {
+   "row": 2,
+   "rate_band": "[-inf, 8.0)",
+   "amount_band": "[5000.0, 10000.0)",
+   "default": 0,
+   "observations": 8010,
+   "mean_payoff": 0.0336,
+   "median_payoff": 0.0355,
+   "payoff_std": 0.0142,
+   "global_payoff": 0.1065,
+   "shrunk_payoff": 0.0345
+  },
+  {
+   "row": 3,
+   "rate_band": "[-inf, 8.0)",
+   "amount_band": "[5000.0, 10000.0)",
+   "default": 1,
+   "observations": 469,
+   "mean_payoff": -0.461,
+   "median_payoff": -0.4648,
+   "payoff_std": 0.2651,
+   "global_payoff": -0.4101,
+   "shrunk_payoff": -0.4521
+  },
+  {
+   "row": 4,
+   "rate_band": "[-inf, 8.0)",
+   "amount_band": "[10000.0, 15000.0)",
+   "default": 0,
+   "observations": 6270,
+   "mean_payoff": 0.0337,
+   "median_payoff": 0.0347,
+   "payoff_std": 0.0138,
+   "global_payoff": 0.1065,
+   "shrunk_payoff": 0.0349
+  },
+  {
+   "row": 67,
+   "rate_band": "[24.0, inf)",
+   "amount_band": "[15000.0, 20000.0)",
+   "default": 1,
+   "observations": 10,
+   "mean_payoff": -0.3493,
+   "median_payoff": -0.3047,
+   "payoff_std": 0.2859,
+   "global_payoff": -0.4101,
+   "shrunk_payoff": -0.4046
+  },
+  {
+   "row": 68,
+   "rate_band": "[24.0, inf)",
+   "amount_band": "[20000.0, 25000.0)",
+   "default": 0,
+   "observations": 23,
+   "mean_payoff": 0.229,
+   "median_payoff": 0.2695,
+   "payoff_std": 0.1107,
+   "global_payoff": 0.1065,
+   "shrunk_payoff": 0.1294
+  },
+  {
+   "row": 69,
+   "rate_band": "[24.0, inf)",
+   "amount_band": "[20000.0, 25000.0)",
+   "default": 1,
+   "observations": 5,
+   "mean_payoff": -0.4791,
+   "median_payoff": -0.6075,
+   "payoff_std": 0.401,
+   "global_payoff": -0.4101,
+   "shrunk_payoff": -0.4134
+  },
+  {
+   "row": 70,
+   "rate_band": "[24.0, inf)",
+   "amount_band": "[25000.0, 40000.0)",
+   "default": 0,
+   "observations": 41,
+   "mean_payoff": 0.2735,
+   "median_payoff": 0.3108,
+   "payoff_std": 0.0799,
+   "global_payoff": 0.1065,
+   "shrunk_payoff": 0.1551
+  },
+  {
+   "row": 71,
+   "rate_band": "[24.0, inf)",
+   "amount_band": "[25000.0, 40000.0)",
+   "default": 1,
+   "observations": 18,
+   "mean_payoff": -0.4556,
+   "median_payoff": -0.4385,
+   "payoff_std": 0.2986,
+   "global_payoff": -0.4101,
+   "shrunk_payoff": -0.4171
+  }
+ ],
+ "total_segment_rows": 72,
+ "exported_rows": 10,
+ "global": {
+  "good": 0.10654,
+  "default": -0.41014
+ },
+ "shrinkage_k": 100,
+ "test_summary": {
+  "mean_g_ratio": 0.1008,
+  "mean_b_ratio": -0.4143,
+  "mean_g_usd": 1233.24,
+  "mean_b_usd": -5097.71
+ }
+}

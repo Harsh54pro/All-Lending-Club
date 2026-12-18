@@ -1,0 +1,5 @@
+# Exported datasets are hashed byte-for-byte: keep LF everywhere.
+web/public/data/** text eol=lf
+*.json text eol=lf
+*.png binary
+*.woff2 binary

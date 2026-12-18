@@ -1,0 +1,105 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq2.ml_initial",
+ "title": "Initial LightGBM and XGBoost runs (2014 validation)",
+ "cohort_id": "valid_2014_36m",
+ "cohort": {
+  "id": "valid_2014_36m",
+  "label": "2014 validation · 36-month mature loans",
+  "year": 2014,
+  "term_months": 36,
+  "population_count": 162570,
+  "observed_defaults": 22315
+ },
+ "source": {
+  "report_id": "D5",
+  "report_file": "lending_club_rq2_machine_learning_final.md",
+  "section": "3",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq2_machine_learning_final.md#3-initial-boosting-experiments-cells-2324",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   35,
+   36
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": "XGBoost was evaluated on 2014 only; no 2015 XGBoost result exists."
+ },
+ "units": {
+  "auc": "probability",
+  "predicted_pd": "fraction",
+  "time_sec": "seconds per fit"
+ },
+ "rows": [
+  {
+   "model": "LightGBM — Contract-Aware",
+   "algorithm": "lightgbm",
+   "information_set": "uses_contract",
+   "best_iteration": 277,
+   "train_auc": 0.716,
+   "roc_auc": 0.6783,
+   "gini": 0.3567,
+   "average_precision": 0.238,
+   "ks": 0.2616,
+   "brier": 0.1129,
+   "log_loss": 0.3765,
+   "predicted_pd": 0.127029,
+   "observed_pd": 0.137264,
+   "time_sec": 11.8121,
+   "auc_gap": 0.0377
+  },
+  {
+   "model": "XGBoost — Contract-Aware",
+   "algorithm": "xgboost",
+   "information_set": "uses_contract",
+   "best_iteration": 284,
+   "train_auc": 0.7299,
+   "roc_auc": 0.6777,
+   "gini": 0.3553,
+   "average_precision": 0.2364,
+   "ks": 0.2603,
+   "brier": 0.113,
+   "log_loss": 0.3767,
+   "predicted_pd": 0.127248,
+   "observed_pd": 0.137264,
+   "time_sec": 3.2887,
+   "auc_gap": 0.0523
+  },
+  {
+   "model": "LightGBM — Independent",
+   "algorithm": "lightgbm",
+   "information_set": "independent",
+   "best_iteration": 382,
+   "train_auc": 0.717,
+   "roc_auc": 0.6634,
+   "gini": 0.3268,
+   "average_precision": 0.2258,
+   "ks": 0.2362,
+   "brier": 0.1138,
+   "log_loss": 0.3801,
+   "predicted_pd": 0.130032,
+   "observed_pd": 0.137264,
+   "time_sec": 13.4966,
+   "auc_gap": 0.0536
+  },
+  {
+   "model": "XGBoost — Independent",
+   "algorithm": "xgboost",
+   "information_set": "independent",
+   "best_iteration": 375,
+   "train_auc": 0.7287,
+   "roc_auc": 0.6632,
+   "gini": 0.3265,
+   "average_precision": 0.2254,
+   "ks": 0.2379,
+   "brier": 0.1138,
+   "log_loss": 0.3802,
+   "predicted_pd": 0.129986,
+   "observed_pd": 0.137264,
+   "time_sec": 4.1705,
+   "auc_gap": 0.0655
+  }
+ ]
+}

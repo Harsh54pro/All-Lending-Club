@@ -1,0 +1,278 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq4.severity",
+ "title": "Exposure and loss severity of training defaults",
+ "cohort_id": "train_defaults_2007_2013",
+ "cohort": {
+  "id": "train_defaults_2007_2013",
+  "label": "Defaulted training loans 2007–2013 (36m)",
+  "population_count": 22157,
+  "observed_defaults": 22157
+ },
+ "source": {
+  "report_id": "D7",
+  "report_file": "lending_club_rq4_final.md",
+  "section": "5",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq4_final.md#5-exposure-and-loss-severity-cell-39",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   51
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": "Snapshot proxies: EAD = funded − principal received; net recovery = recoveries − collection fee."
+ },
+ "units": {
+  "usd": "USD",
+  "ratios": "fraction"
+ },
+ "rows": [
+  {
+   "measure": "ead_proxy",
+   "count": 22157,
+   "mean": 6693.865,
+   "std": 5284.8604,
+   "min": 2.19,
+   "p01": 343.4768,
+   "p05": 931.454,
+   "p25": 2881.44,
+   "median": 5365.87,
+   "p75": 8907.34,
+   "p95": 17315.396,
+   "p99": 25432.7536,
+   "max": 35000.0
+  },
+  {
+   "measure": "net_recoveries",
+   "count": 22157,
+   "mean": 679.8386,
+   "std": 1129.4972,
+   "min": 0.0,
+   "p01": 0.0,
+   "p05": 0.02,
+   "p25": 7.64,
+   "median": 344.643,
+   "p75": 885.1788,
+   "p95": 2464.7977,
+   "p99": 5002.4268,
+   "max": 28169.162
+  },
+  {
+   "measure": "net_principal_loss_proxy",
+   "count": 22157,
+   "mean": 6014.0264,
+   "std": 4849.1617,
+   "min": -6350.4,
+   "p01": 241.2635,
+   "p05": 760.4526,
+   "p25": 2540.2724,
+   "median": 4747.5754,
+   "p75": 8083.45,
+   "p95": 15665.2092,
+   "p99": 23200.3112,
+   "max": 35000.0
+  },
+  {
+   "measure": "ead_to_original_principal",
+   "count": 22157,
+   "mean": 0.5864,
+   "std": 0.2461,
+   "min": 0.0004,
+   "p01": 0.0629,
+   "p05": 0.1395,
+   "p25": 0.403,
+   "median": 0.6142,
+   "p75": 0.7902,
+   "p95": 0.936,
+   "p99": 0.9803,
+   "max": 1.0
+  },
+  {
+   "measure": "lgd_proxy",
+   "count": 22157,
+   "mean": 0.8959,
+   "std": 0.1259,
+   "min": -0.4009,
+   "p01": 0.2627,
+   "p05": 0.6896,
+   "p25": 0.8583,
+   "median": 0.9025,
+   "p75": 0.9981,
+   "p95": 1.0,
+   "p99": 1.0,
+   "max": 1.0
+  },
+  {
+   "measure": "recovery_rate_proxy",
+   "count": 22157,
+   "mean": 0.1041,
+   "std": 0.1259,
+   "min": 0.0,
+   "p01": 0.0,
+   "p05": 0.0,
+   "p25": 0.0019,
+   "median": 0.0975,
+   "p75": 0.1417,
+   "p95": 0.3104,
+   "p99": 0.7373,
+   "max": 1.4009
+  },
+  {
+   "measure": "loss_to_original_principal",
+   "count": 22157,
+   "mean": 0.5287,
+   "std": 0.2402,
+   "min": -0.254,
+   "p01": 0.0341,
+   "p05": 0.1148,
+   "p25": 0.3443,
+   "median": 0.5469,
+   "p75": 0.7233,
+   "p95": 0.896,
+   "p99": 0.9554,
+   "max": 1.0
+  }
+ ],
+ "checks": [
+  {
+   "check": "Negative EAD proxy",
+   "count": 0
+  },
+  {
+   "check": "Zero or near-zero EAD proxy",
+   "count": 2
+  },
+  {
+   "check": "Negative net recoveries",
+   "count": 0
+  },
+  {
+   "check": "Negative net principal loss",
+   "count": 50
+  },
+  {
+   "check": "LGD below zero",
+   "count": 50
+  },
+  {
+   "check": "LGD above one",
+   "count": 0
+  },
+  {
+   "check": "EAD ratio above one",
+   "count": 0
+  }
+ ],
+ "vintage": [
+  {
+   "year": 2007,
+   "defaults": 158,
+   "funded_usd": 1428800,
+   "ead_usd": 904600,
+   "net_recovery_usd": 73400,
+   "net_loss_usd": 831200,
+   "exposure_ratio": 0.633111,
+   "ead_weighted_lgd": 0.918844,
+   "loss_rate": 0.581731,
+   "share_with_recoveries": 0.993671
+  },
+  {
+   "year": 2008,
+   "defaults": 496,
+   "funded_usd": 4708000,
+   "ead_usd": 3090400,
+   "net_recovery_usd": 176700,
+   "net_loss_usd": 2913700,
+   "exposure_ratio": 0.656416,
+   "ead_weighted_lgd": 0.942824,
+   "loss_rate": 0.618885,
+   "share_with_recoveries": 0.969758
+  },
+  {
+   "year": 2009,
+   "defaults": 723,
+   "funded_usd": 7600300,
+   "ead_usd": 4997000,
+   "net_recovery_usd": 346300,
+   "net_loss_usd": 4650700,
+   "exposure_ratio": 0.65748,
+   "ead_weighted_lgd": 0.930698,
+   "loss_rate": 0.611915,
+   "share_with_recoveries": 0.986169
+  },
+  {
+   "year": 2010,
+   "defaults": 1000,
+   "funded_usd": 9418000,
+   "ead_usd": 5799800,
+   "net_recovery_usd": 430300,
+   "net_loss_usd": 5369500,
+   "exposure_ratio": 0.61582,
+   "ead_weighted_lgd": 0.925813,
+   "loss_rate": 0.570134,
+   "share_with_recoveries": 0.997
+  },
+  {
+   "year": 2011,
+   "defaults": 1499,
+   "funded_usd": 12664400,
+   "ead_usd": 7346600,
+   "net_recovery_usd": 532700,
+   "net_loss_usd": 6813900,
+   "exposure_ratio": 0.580102,
+   "ead_weighted_lgd": 0.927489,
+   "loss_rate": 0.538039,
+   "share_with_recoveries": 0.987992
+  },
+  {
+   "year": 2012,
+   "defaults": 5903,
+   "funded_usd": 68282200,
+   "ead_usd": 39993700,
+   "net_recovery_usd": 3644700,
+   "net_loss_usd": 36349000,
+   "exposure_ratio": 0.585712,
+   "ead_weighted_lgd": 0.908867,
+   "loss_rate": 0.532335,
+   "share_with_recoveries": 0.981874
+  },
+  {
+   "year": 2013,
+   "defaults": 12378,
+   "funded_usd": 150254200,
+   "ead_usd": 86183800,
+   "net_recovery_usd": 9859100,
+   "net_loss_usd": 76324800,
+   "exposure_ratio": 0.573587,
+   "ead_weighted_lgd": 0.885604,
+   "loss_rate": 0.507971,
+   "share_with_recoveries": 0.923655
+  },
+  {
+   "year": 2014,
+   "defaults": 22315,
+   "funded_usd": 270900800,
+   "ead_usd": 154630100,
+   "net_recovery_usd": 17687800,
+   "net_loss_usd": 136942300,
+   "exposure_ratio": 0.5708,
+   "ead_weighted_lgd": 0.885612,
+   "loss_rate": 0.505507,
+   "share_with_recoveries": 0.753619
+  },
+  {
+   "year": 2015,
+   "defaults": 42132,
+   "funded_usd": 524461000,
+   "ead_usd": 306934400,
+   "net_recovery_usd": 32929600,
+   "net_loss_usd": 274004800,
+   "exposure_ratio": 0.585238,
+   "ead_weighted_lgd": 0.892714,
+   "loss_rate": 0.52245,
+   "share_with_recoveries": 0.719572
+  }
+ ]
+}

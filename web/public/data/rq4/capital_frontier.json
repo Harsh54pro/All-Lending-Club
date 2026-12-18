@@ -1,0 +1,359 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq4.capital_frontier",
+ "title": "Approximate realised NPV under a common capital ceiling",
+ "cohort_id": "issued_2015_36m_resolved",
+ "cohort": {
+  "id": "issued_2015_36m_resolved",
+  "label": "2015 · 36-month originated loans",
+  "year": 2015,
+  "term_months": 36,
+  "population_count": 283026,
+  "observed_defaults": 42132,
+  "original_principal_usd": 3624300800,
+  "scope": "historically originated loans"
+ },
+ "source": {
+  "report_id": "D7",
+  "report_file": "lending_club_rq4_final.md",
+  "section": "11",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq4_final.md#11-capital-constrained-optimization-cell-45",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   57
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": "Upper budget; positive-profit policies may leave capital unused. Greedy knapsack approximation; full ledgers at 60% and 80% only."
+ },
+ "units": {
+  "budget": "fraction of $3.6243B",
+  "approx_npv_usd": "USD (from $M)"
+ },
+ "rows": [
+  {
+   "policy_id": "expected_profit",
+   "budget": 0.1,
+   "approx_npv_usd": 4386300
+  },
+  {
+   "policy_id": "expected_return",
+   "budget": 0.1,
+   "approx_npv_usd": 4926200
+  },
+  {
+   "policy_id": "lc_subgrade",
+   "budget": 0.1,
+   "approx_npv_usd": -1566300
+  },
+  {
+   "policy_id": "risk_min",
+   "budget": 0.1,
+   "approx_npv_usd": 1312300
+  },
+  {
+   "policy_id": "expected_profit",
+   "budget": 0.2,
+   "approx_npv_usd": 7062700
+  },
+  {
+   "policy_id": "expected_return",
+   "budget": 0.2,
+   "approx_npv_usd": 7442500
+  },
+  {
+   "policy_id": "lc_subgrade",
+   "budget": 0.2,
+   "approx_npv_usd": -1082800
+  },
+  {
+   "policy_id": "risk_min",
+   "budget": 0.2,
+   "approx_npv_usd": 2708600
+  },
+  {
+   "policy_id": "expected_profit",
+   "budget": 0.3,
+   "approx_npv_usd": 7981700
+  },
+  {
+   "policy_id": "expected_return",
+   "budget": 0.3,
+   "approx_npv_usd": 9647100
+  },
+  {
+   "policy_id": "lc_subgrade",
+   "budget": 0.3,
+   "approx_npv_usd": 451000
+  },
+  {
+   "policy_id": "risk_min",
+   "budget": 0.3,
+   "approx_npv_usd": 4390200
+  },
+  {
+   "policy_id": "expected_profit",
+   "budget": 0.4,
+   "approx_npv_usd": 9316500
+  },
+  {
+   "policy_id": "expected_return",
+   "budget": 0.4,
+   "approx_npv_usd": 10420700
+  },
+  {
+   "policy_id": "lc_subgrade",
+   "budget": 0.4,
+   "approx_npv_usd": 1530700
+  },
+  {
+   "policy_id": "risk_min",
+   "budget": 0.4,
+   "approx_npv_usd": 7308500
+  },
+  {
+   "policy_id": "expected_profit",
+   "budget": 0.5,
+   "approx_npv_usd": 9965300
+  },
+  {
+   "policy_id": "expected_return",
+   "budget": 0.5,
+   "approx_npv_usd": 10844100
+  },
+  {
+   "policy_id": "lc_subgrade",
+   "budget": 0.5,
+   "approx_npv_usd": 4144300
+  },
+  {
+   "policy_id": "risk_min",
+   "budget": 0.5,
+   "approx_npv_usd": 10218400
+  },
+  {
+   "policy_id": "expected_profit",
+   "budget": 0.6,
+   "approx_npv_usd": 9432000
+  },
+  {
+   "policy_id": "expected_return",
+   "budget": 0.6,
+   "approx_npv_usd": 10196300
+  },
+  {
+   "policy_id": "lc_subgrade",
+   "budget": 0.6,
+   "approx_npv_usd": 7034900
+  },
+  {
+   "policy_id": "risk_min",
+   "budget": 0.6,
+   "approx_npv_usd": 13101000
+  },
+  {
+   "policy_id": "expected_profit",
+   "budget": 0.7,
+   "approx_npv_usd": 8907600
+  },
+  {
+   "policy_id": "expected_return",
+   "budget": 0.7,
+   "approx_npv_usd": 9374400
+  },
+  {
+   "policy_id": "lc_subgrade",
+   "budget": 0.7,
+   "approx_npv_usd": 7004200
+  },
+  {
+   "policy_id": "risk_min",
+   "budget": 0.7,
+   "approx_npv_usd": 14725200
+  },
+  {
+   "policy_id": "expected_profit",
+   "budget": 0.8,
+   "approx_npv_usd": 7878100
+  },
+  {
+   "policy_id": "expected_return",
+   "budget": 0.8,
+   "approx_npv_usd": 7878100
+  },
+  {
+   "policy_id": "lc_subgrade",
+   "budget": 0.8,
+   "approx_npv_usd": 6297200
+  },
+  {
+   "policy_id": "risk_min",
+   "budget": 0.8,
+   "approx_npv_usd": 13325300
+  },
+  {
+   "policy_id": "expected_profit",
+   "budget": 0.9,
+   "approx_npv_usd": 7878100
+  },
+  {
+   "policy_id": "expected_return",
+   "budget": 0.9,
+   "approx_npv_usd": 7878100
+  },
+  {
+   "policy_id": "lc_subgrade",
+   "budget": 0.9,
+   "approx_npv_usd": 3256000
+  },
+  {
+   "policy_id": "risk_min",
+   "budget": 0.9,
+   "approx_npv_usd": 7286900
+  },
+  {
+   "policy_id": "expected_profit",
+   "budget": 1.0,
+   "approx_npv_usd": 7878100
+  },
+  {
+   "policy_id": "expected_return",
+   "budget": 1.0,
+   "approx_npv_usd": 7878100
+  },
+  {
+   "policy_id": "lc_subgrade",
+   "budget": 1.0,
+   "approx_npv_usd": -7934300
+  },
+  {
+   "policy_id": "risk_min",
+   "budget": 1.0,
+   "approx_npv_usd": -7934300
+  }
+ ],
+ "details": [
+  {
+   "policy_id": "risk_min",
+   "budget": 0.6,
+   "budget_usd": 2174580500,
+   "capital_deployed_usd": 2174580100,
+   "utilization": 1.0,
+   "unused_usd": 400,
+   "loans": 157300,
+   "retention": 0.555779,
+   "observed_pd": 0.087597,
+   "expected_npv_usd": 41929800,
+   "approx_npv_usd": 13101000,
+   "expected_return": 0.019282,
+   "realized_return": 0.006025
+  },
+  {
+   "policy_id": "expected_return",
+   "budget": 0.6,
+   "budget_usd": 2174580500,
+   "capital_deployed_usd": 2174580000,
+   "utilization": 1.0,
+   "unused_usd": 500,
+   "loans": 156523,
+   "retention": 0.553034,
+   "observed_pd": 0.143717,
+   "expected_npv_usd": 69890700,
+   "approx_npv_usd": 10196300,
+   "expected_return": 0.03214,
+   "realized_return": 0.004689
+  },
+  {
+   "policy_id": "expected_profit",
+   "budget": 0.6,
+   "budget_usd": 2174580500,
+   "capital_deployed_usd": 2174580200,
+   "utilization": 1.0,
+   "unused_usd": 300,
+   "loans": 134287,
+   "retention": 0.474469,
+   "observed_pd": 0.142061,
+   "expected_npv_usd": 68483800,
+   "approx_npv_usd": 9432000,
+   "expected_return": 0.031493,
+   "realized_return": 0.004337
+  },
+  {
+   "policy_id": "lc_subgrade",
+   "budget": 0.6,
+   "budget_usd": 2174580500,
+   "capital_deployed_usd": 2174580000,
+   "utilization": 1.0,
+   "unused_usd": 500,
+   "loans": 162851,
+   "retention": 0.575392,
+   "observed_pd": 0.091298,
+   "expected_npv_usd": 24910900,
+   "approx_npv_usd": 7034900,
+   "expected_return": 0.011456,
+   "realized_return": 0.003235
+  },
+  {
+   "policy_id": "lc_subgrade",
+   "budget": 0.8,
+   "budget_usd": 2899440600,
+   "capital_deployed_usd": 2899439600,
+   "utilization": 1.0,
+   "unused_usd": 1000,
+   "loans": 224295,
+   "retention": 0.792489,
+   "observed_pd": 0.118286,
+   "expected_npv_usd": 44031700,
+   "approx_npv_usd": 6297200,
+   "expected_return": 0.015186,
+   "realized_return": 0.002172
+  },
+  {
+   "policy_id": "risk_min",
+   "budget": 0.8,
+   "budget_usd": 2899440600,
+   "capital_deployed_usd": 2899440600,
+   "utilization": 1.0,
+   "unused_usd": 100,
+   "loans": 220271,
+   "retention": 0.778271,
+   "observed_pd": 0.113733,
+   "expected_npv_usd": 59173900,
+   "approx_npv_usd": 13325300,
+   "expected_return": 0.020409,
+   "realized_return": 0.004596
+  },
+  {
+   "policy_id": "expected_profit",
+   "budget": 0.8,
+   "budget_usd": 2899440600,
+   "capital_deployed_usd": 2770483600,
+   "utilization": 0.955523,
+   "unused_usd": 128957100,
+   "loans": 203617,
+   "retention": 0.719429,
+   "observed_pd": 0.138427,
+   "expected_npv_usd": 73195200,
+   "approx_npv_usd": 7878100,
+   "expected_return": 0.02642,
+   "realized_return": 0.002844
+  },
+  {
+   "policy_id": "expected_return",
+   "budget": 0.8,
+   "budget_usd": 2899440600,
+   "capital_deployed_usd": 2770483600,
+   "utilization": 0.955523,
+   "unused_usd": 128957100,
+   "loans": 203617,
+   "retention": 0.719429,
+   "observed_pd": 0.138427,
+   "expected_npv_usd": 73195200,
+   "approx_npv_usd": 7878100,
+   "expected_return": 0.02642,
+   "realized_return": 0.002844
+  }
+ ]
+}

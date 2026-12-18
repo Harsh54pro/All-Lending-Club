@@ -1,0 +1,56 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq1.data_scope",
+ "title": "Raw records examined",
+ "cohort_id": "raw_files_2007_2018",
+ "cohort": {
+  "id": "raw_files_2007_2018",
+  "label": "Raw accepted + rejected files, 2007–2018Q4",
+  "accepted_records": 2260701,
+  "rejected_records": 27648741,
+  "scope": "raw records, not unique applicants"
+ },
+ "source": {
+  "report_id": "D0",
+  "report_file": "lending_club_initial_audit.md",
+  "section": "1",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_initial_audit.md#1-dataset-overview",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   0,
+   1
+  ],
+  "artifacts": [],
+  "evidence_type": "reported_output",
+  "precision_note": "Counts from the raw file shapes; duplicates are not proven duplicate applications."
+ },
+ "units": {
+  "records": "count",
+  "fields": "count",
+  "share": "fraction"
+ },
+ "rows": [
+  {
+   "dataset": "accepted",
+   "records": 2260701,
+   "fields": 151,
+   "share": 0.0755848605,
+   "probable_metadata_rows": 33,
+   "identical_rows": 0
+  },
+  {
+   "dataset": "rejected",
+   "records": 27648741,
+   "fields": 9,
+   "share": 0.9244151395,
+   "probable_metadata_rows": null,
+   "identical_rows": 157954
+  }
+ ],
+ "notes": [
+  "No cross-dataset identifier exists to join accepted and rejected records.",
+  "29,909,442 is a record count, not a count of unique applicants."
+ ]
+}

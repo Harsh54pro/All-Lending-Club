@@ -1,0 +1,186 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq2.maturity",
+ "title": "Outcome resolution by vintage and term",
+ "cohort_id": "originated_2007_2018",
+ "cohort": {
+  "id": "originated_2007_2018",
+  "label": "Originated loans 2007–2018",
+  "population_count": 2260668,
+  "scope": "historically originated loans (33 metadata rows excluded)"
+ },
+ "source": {
+  "report_id": "D3",
+  "report_file": "lending_club_rq2_exploratory_findings.md",
+  "section": "3.2",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq2_exploratory_findings.md#32-outcome-resolution-by-contractual-term",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   16
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": null
+ },
+ "units": {
+  "total": "count",
+  "resolved": "count",
+  "resolved_share": "fraction"
+ },
+ "rows": [
+  {
+   "year": 2007,
+   "term_months": 36,
+   "total": 603,
+   "resolved": 603,
+   "resolved_share": 1.0
+  },
+  {
+   "year": 2008,
+   "term_months": 36,
+   "total": 2393,
+   "resolved": 2393,
+   "resolved_share": 1.0
+  },
+  {
+   "year": 2009,
+   "term_months": 36,
+   "total": 5281,
+   "resolved": 5281,
+   "resolved_share": 1.0
+  },
+  {
+   "year": 2010,
+   "term_months": 36,
+   "total": 9156,
+   "resolved": 9156,
+   "resolved_share": 1.0
+  },
+  {
+   "year": 2010,
+   "term_months": 60,
+   "total": 3381,
+   "resolved": 3381,
+   "resolved_share": 1.0
+  },
+  {
+   "year": 2011,
+   "term_months": 36,
+   "total": 14101,
+   "resolved": 14101,
+   "resolved_share": 1.0
+  },
+  {
+   "year": 2011,
+   "term_months": 60,
+   "total": 7620,
+   "resolved": 7620,
+   "resolved_share": 1.0
+  },
+  {
+   "year": 2012,
+   "term_months": 36,
+   "total": 43470,
+   "resolved": 43470,
+   "resolved_share": 1.0
+  },
+  {
+   "year": 2012,
+   "term_months": 60,
+   "total": 9897,
+   "resolved": 9897,
+   "resolved_share": 1.0
+  },
+  {
+   "year": 2013,
+   "term_months": 36,
+   "total": 100422,
+   "resolved": 100422,
+   "resolved_share": 1.0
+  },
+  {
+   "year": 2013,
+   "term_months": 60,
+   "total": 34392,
+   "resolved": 34382,
+   "resolved_share": 0.9997
+  },
+  {
+   "year": 2014,
+   "term_months": 36,
+   "total": 162570,
+   "resolved": 162570,
+   "resolved_share": 1.0
+  },
+  {
+   "year": 2014,
+   "term_months": 60,
+   "total": 73059,
+   "resolved": 60533,
+   "resolved_share": 0.8285
+  },
+  {
+   "year": 2015,
+   "term_months": 36,
+   "total": 283173,
+   "resolved": 283026,
+   "resolved_share": 0.9995
+  },
+  {
+   "year": 2015,
+   "term_months": 60,
+   "total": 137922,
+   "resolved": 92520,
+   "resolved_share": 0.6708
+  },
+  {
+   "year": 2016,
+   "term_months": 36,
+   "total": 323495,
+   "resolved": 232361,
+   "resolved_share": 0.7183
+  },
+  {
+   "year": 2016,
+   "term_months": 60,
+   "total": 110912,
+   "resolved": 60744,
+   "resolved_share": 0.5477
+  },
+  {
+   "year": 2017,
+   "term_months": 36,
+   "total": 320419,
+   "resolved": 128551,
+   "resolved_share": 0.4012
+  },
+  {
+   "year": 2017,
+   "term_months": 60,
+   "total": 123160,
+   "resolved": 40770,
+   "resolved_share": 0.331
+  },
+  {
+   "year": 2018,
+   "term_months": 36,
+   "total": 344671,
+   "resolved": 41272,
+   "resolved_share": 0.1197
+  },
+  {
+   "year": 2018,
+   "term_months": 60,
+   "total": 150571,
+   "resolved": 15046,
+   "resolved_share": 0.0999
+  }
+ ],
+ "maturity_rule": {
+  "36": 2015,
+  "60": 2013
+ },
+ "snapshot_note": "Snapshot appears to be spring 2019 (last payment 2019-03, last credit pull 2019-04); not independently confirmed."
+}

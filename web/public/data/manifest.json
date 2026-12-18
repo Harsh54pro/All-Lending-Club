@@ -1,0 +1,825 @@
+{
+ "schema_version": 1,
+ "generated_by": "scripts/export_web_data.py",
+ "source_tables": "results/tables",
+ "datasets": [
+  {
+   "dataset_id": "meta.models",
+   "title": "Model registry",
+   "path": "meta/models.json",
+   "cohort_id": "illustrative",
+   "report_id": null,
+   "section": null,
+   "notebook_cells": [],
+   "evidence_type": "derived_exact",
+   "rows": 9,
+   "sha256": "a5b50b021ba75d16"
+  },
+  {
+   "dataset_id": "meta.policies",
+   "title": "RQ4 policy registry",
+   "path": "meta/policies.json",
+   "cohort_id": "illustrative",
+   "report_id": null,
+   "section": null,
+   "notebook_cells": [],
+   "evidence_type": "derived_exact",
+   "rows": 5,
+   "sha256": "91d5e24637eb63ab"
+  },
+  {
+   "dataset_id": "rq1.annual_records",
+   "title": "Accepted and rejected records by year",
+   "path": "rq1/annual_records.json",
+   "cohort_id": "raw_files_by_year",
+   "report_id": "D1",
+   "section": "9",
+   "notebook_cells": [
+    4
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 12,
+   "sha256": "8020b29cc66d5405"
+  },
+  {
+   "dataset_id": "rq1.boundaries",
+   "title": "Accepted-loan boundaries by origination year",
+   "path": "rq1/boundaries.json",
+   "cohort_id": "originated_2007_2018",
+   "report_id": "D2",
+   "section": "2",
+   "notebook_cells": [
+    6
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 0,
+   "sha256": "cecd9c2ea15c1a23"
+  },
+  {
+   "dataset_id": "rq1.data_scope",
+   "title": "Raw records examined",
+   "path": "rq1/data_scope.json",
+   "cohort_id": "raw_files_2007_2018",
+   "report_id": "D0",
+   "section": "1",
+   "notebook_cells": [
+    0,
+    1
+   ],
+   "evidence_type": "reported_output",
+   "rows": 2,
+   "sha256": "c5017cf2a151bd4a"
+  },
+  {
+   "dataset_id": "rq1.employment_ablation",
+   "title": "Out-of-time acceptance benchmark with and without employment",
+   "path": "rq1/employment_ablation.json",
+   "cohort_id": "acceptance_sample_300k",
+   "report_id": "D2",
+   "section": "7",
+   "notebook_cells": [
+    11
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 2,
+   "sha256": "0f9eb8aa039e32bf"
+  },
+  {
+   "dataset_id": "rq1.feature_audit",
+   "title": "Comparable accepted/rejected fields",
+   "path": "rq1/feature_audit.json",
+   "cohort_id": "raw_files_2007_2018",
+   "report_id": "D1",
+   "section": "2",
+   "notebook_cells": [
+    3
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 8,
+   "sha256": "5f80c4a6292fb8ba"
+  },
+  {
+   "dataset_id": "rq1.glm",
+   "title": "Weighted binomial GLM of acceptance (odds ratios)",
+   "path": "rq1/glm.json",
+   "cohort_id": "acceptance_sample_300k",
+   "report_id": "D2",
+   "section": "6",
+   "notebook_cells": [
+    10
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 41,
+   "sha256": "903db27eea1bdf35"
+  },
+  {
+   "dataset_id": "rq1.rejected_diagnostics",
+   "title": "Rejected-file data-quality indicators by application year",
+   "path": "rq1/rejected_diagnostics.json",
+   "cohort_id": "raw_files_by_year",
+   "report_id": "D2",
+   "section": "3",
+   "notebook_cells": [
+    7
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 11,
+   "sha256": "55af18967464ba87"
+  },
+  {
+   "dataset_id": "rq1.selection_bands",
+   "title": "Observed issued-record share by band",
+   "path": "rq1/selection_bands.json",
+   "cohort_id": "raw_files_2007_2018",
+   "report_id": "D2",
+   "section": "4",
+   "notebook_cells": [
+    8
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 36,
+   "sha256": "9e41860297813440"
+  },
+  {
+   "dataset_id": "rq2.ablation",
+   "title": "Feature-set ablation (LightGBM, 2014 validation)",
+   "path": "rq2/ablation.json",
+   "cohort_id": "valid_2014_36m",
+   "report_id": "D5",
+   "section": "4",
+   "notebook_cells": [
+    37
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 7,
+   "sha256": "4eaccd4bb118d17c"
+  },
+  {
+   "dataset_id": "rq2.calibration_2014",
+   "title": "Calibration methods compared (Jul–Dec 2014)",
+   "path": "rq2/calibration_2014.json",
+   "cohort_id": "valid_2014_36m",
+   "report_id": "D5",
+   "section": "8",
+   "notebook_cells": [
+    41
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 12,
+   "sha256": "509f38145f68d3fc"
+  },
+  {
+   "dataset_id": "rq2.cohort",
+   "title": "Cohort construction and chronological split",
+   "path": "rq2/cohort.json",
+   "cohort_id": "originated_2007_2018",
+   "report_id": "D3",
+   "section": "4",
+   "notebook_cells": [
+    18,
+    34
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 6,
+   "sha256": "6d3c8b375d60afd5"
+  },
+  {
+   "dataset_id": "rq2.correlated_pairs",
+   "title": "Highly correlated feature pairs (Pearson, |r| above threshold)",
+   "path": "rq2/correlated_pairs.json",
+   "cohort_id": "mature_resolved",
+   "report_id": "D3",
+   "section": "10",
+   "notebook_cells": [
+    25
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 7,
+   "sha256": "ffa5ac36c98f43ab"
+  },
+  {
+   "dataset_id": "rq2.deciles_2014",
+   "title": "2014 validation risk-decile tables",
+   "path": "rq2/deciles_2014.json",
+   "cohort_id": "valid_2014_36m",
+   "report_id": "D4",
+   "section": null,
+   "notebook_cells": [
+    33
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 0,
+   "sha256": "56439e4097f2f85f"
+  },
+  {
+   "dataset_id": "rq2.econ_logit",
+   "title": "Explanatory logit: conditional odds ratios",
+   "path": "rq2/econ_logit.json",
+   "cohort_id": "train_2007_2013_36m",
+   "report_id": "D4",
+   "section": null,
+   "notebook_cells": [
+    30
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 48,
+   "sha256": "b2e496c1e1a24ab3"
+  },
+  {
+   "dataset_id": "rq2.engineered",
+   "title": "Engineered feature distributions (quantiles)",
+   "path": "rq2/engineered.json",
+   "cohort_id": "mature_resolved",
+   "report_id": "D3",
+   "section": "9.1",
+   "notebook_cells": [
+    24
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 8,
+   "sha256": "0d532339dd9ba9eb"
+  },
+  {
+   "dataset_id": "rq2.final_2015",
+   "title": "Retrospective 2015 holdout evaluation",
+   "path": "rq2/final_2015.json",
+   "cohort_id": "issued_2015_36m_resolved",
+   "report_id": "D5",
+   "section": "9",
+   "notebook_cells": [
+    42
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 8,
+   "sha256": "c38d8c49c49e2d77"
+  },
+  {
+   "dataset_id": "rq2.iv",
+   "title": "Information Value (training 2007–2013, pooled terms)",
+   "path": "rq2/iv.json",
+   "cohort_id": "train_2007_2013_pooled",
+   "report_id": "D4",
+   "section": null,
+   "notebook_cells": [
+    27
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 15,
+   "sha256": "87d49069d9cf8b82"
+  },
+  {
+   "dataset_id": "rq2.leaderboard_2014",
+   "title": "2014 validation leaderboard (raw scores, before calibration)",
+   "path": "rq2/leaderboard_2014.json",
+   "cohort_id": "valid_2014_36m",
+   "report_id": "D5",
+   "section": "3",
+   "notebook_cells": [
+    31,
+    37,
+    38
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 6,
+   "sha256": "a2b71f529c5ebea6"
+  },
+  {
+   "dataset_id": "rq2.maturity",
+   "title": "Outcome resolution by vintage and term",
+   "path": "rq2/maturity.json",
+   "cohort_id": "originated_2007_2018",
+   "report_id": "D3",
+   "section": "3.2",
+   "notebook_cells": [
+    16
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 21,
+   "sha256": "2705ab045e7620f2"
+  },
+  {
+   "dataset_id": "rq2.missingness",
+   "title": "Missingness and default rate by missing status (mature cohort)",
+   "path": "rq2/missingness.json",
+   "cohort_id": "mature_resolved",
+   "report_id": "D3",
+   "section": "6",
+   "notebook_cells": [
+    21
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 37,
+   "sha256": "b469006591852596"
+  },
+  {
+   "dataset_id": "rq2.ml_initial",
+   "title": "Initial LightGBM and XGBoost runs (2014 validation)",
+   "path": "rq2/ml_initial.json",
+   "cohort_id": "valid_2014_36m",
+   "report_id": "D5",
+   "section": "3",
+   "notebook_cells": [
+    35,
+    36
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 4,
+   "sha256": "a7965227cbc643fd"
+  },
+  {
+   "dataset_id": "rq2.preprocessing",
+   "title": "Training-only preprocessing (medians, ratio winsorisation bounds)",
+   "path": "rq2/preprocessing.json",
+   "cohort_id": "train_2007_2013_36m",
+   "report_id": "D4",
+   "section": null,
+   "notebook_cells": [
+    29
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 13,
+   "sha256": "3db14c633646b7db"
+  },
+  {
+   "dataset_id": "rq2.risk_bands",
+   "title": "Observed default rate by feature band",
+   "path": "rq2/risk_bands.json",
+   "cohort_id": "mature_resolved",
+   "report_id": "D3",
+   "section": "8",
+   "notebook_cells": [
+    23
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 54,
+   "sha256": "cb417aee71b7a764"
+  },
+  {
+   "dataset_id": "rq2.shap",
+   "title": "Mean absolute SHAP (log-odds), 10,000 validation loans",
+   "path": "rq2/shap.json",
+   "cohort_id": "valid_2014_36m",
+   "report_id": "D5",
+   "section": "6",
+   "notebook_cells": [
+    39
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 29,
+   "sha256": "fc31e263c62f18f5"
+  },
+  {
+   "dataset_id": "rq2.smd",
+   "title": "Standardised mean differences, default minus non-default",
+   "path": "rq2/smd.json",
+   "cohort_id": "mature_resolved",
+   "report_id": "D3",
+   "section": "7",
+   "notebook_cells": [
+    22
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 15,
+   "sha256": "d581ae9c0daf8a0c"
+  },
+  {
+   "dataset_id": "rq2.specification",
+   "title": "Econometric specification comparison (2014 validation)",
+   "path": "rq2/specification.json",
+   "cohort_id": "valid_2014_36m",
+   "report_id": "D4",
+   "section": null,
+   "notebook_cells": [
+    31,
+    32
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 3,
+   "sha256": "ab0e7c0a64527259"
+  },
+  {
+   "dataset_id": "rq2.stability",
+   "title": "Characteristic stability, training vs 2014",
+   "path": "rq2/stability.json",
+   "cohort_id": "valid_2014_36m",
+   "report_id": "D5",
+   "section": "7",
+   "notebook_cells": [
+    40
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 29,
+   "sha256": "a19886a25247ae76"
+  },
+  {
+   "dataset_id": "rq2.status",
+   "title": "Loan status of all accepted records",
+   "path": "rq2/status.json",
+   "cohort_id": "originated_2007_2018",
+   "report_id": "D3",
+   "section": "2.1",
+   "notebook_cells": [
+    15
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 10,
+   "sha256": "42466521dc78a519"
+  },
+  {
+   "dataset_id": "rq2.tuning",
+   "title": "LightGBM configuration comparison (2014 validation)",
+   "path": "rq2/tuning.json",
+   "cohort_id": "valid_2014_36m",
+   "report_id": "D5",
+   "section": "5",
+   "notebook_cells": [
+    38
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 12,
+   "sha256": "e9de99f502ec6d10"
+  },
+  {
+   "dataset_id": "rq2.vif",
+   "title": "Variance inflation factors (preliminary numeric specification)",
+   "path": "rq2/vif.json",
+   "cohort_id": "train_2007_2013_pooled",
+   "report_id": "D4",
+   "section": null,
+   "notebook_cells": [
+    28
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 14,
+   "sha256": "26ab2f3ca184ffc4"
+  },
+  {
+   "dataset_id": "rq2.vintage_risk",
+   "title": "Observed default rate by mature vintage and term",
+   "path": "rq2/vintage_risk.json",
+   "cohort_id": "mature_resolved",
+   "report_id": "D3",
+   "section": "4.1",
+   "notebook_cells": [
+    19
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 13,
+   "sha256": "9def09b2571a83ad"
+  },
+  {
+   "dataset_id": "rq2.vintage_status",
+   "title": "Outcome status by origination year",
+   "path": "rq2/vintage_status.json",
+   "cohort_id": "originated_2007_2018",
+   "report_id": "D3",
+   "section": "3.1",
+   "notebook_cells": [
+    16
+   ],
+   "evidence_type": "derived_exact",
+   "rows": 12,
+   "sha256": "22e1aa6fb8b9dac5"
+  },
+  {
+   "dataset_id": "rq3.appetite",
+   "title": "Risk-appetite selection with PD stress",
+   "path": "rq3/appetite.json",
+   "cohort_id": "issued_2015_36m_resolved",
+   "report_id": "D6",
+   "section": "5.2",
+   "notebook_cells": [
+    47
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 27,
+   "sha256": "855841c4a59ef6dd"
+  },
+  {
+   "dataset_id": "rq3.capital_80",
+   "title": "80% minimum-capital portfolios under two objectives",
+   "path": "rq3/capital_80.json",
+   "cohort_id": "issued_2015_36m_resolved",
+   "report_id": "D6",
+   "section": "4.2",
+   "notebook_cells": [
+    46
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 10,
+   "sha256": "1abec4cddbdd8183"
+  },
+  {
+   "dataset_id": "rq3.capital_frontier",
+   "title": "Capital-weighted observed default rate, objective B",
+   "path": "rq3/capital_frontier.json",
+   "cohort_id": "issued_2015_36m_resolved",
+   "report_id": "D6",
+   "section": "4.5",
+   "notebook_cells": [
+    46
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 40,
+   "sha256": "88f27ea72d88afa3"
+  },
+  {
+   "dataset_id": "rq3.fixed_volume",
+   "title": "Fixed-volume selection: lowest-PD K loans",
+   "path": "rq3/fixed_volume.json",
+   "cohort_id": "issued_2015_36m_resolved",
+   "report_id": "D6",
+   "section": "3.3",
+   "notebook_cells": [
+    44,
+    45
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 55,
+   "sha256": "0871f166b5ca67f5"
+  },
+  {
+   "dataset_id": "rq3.paired",
+   "title": "Paired comparison against LC sub-grade at equal loan count",
+   "path": "rq3/paired.json",
+   "cohort_id": "issued_2015_36m_resolved",
+   "report_id": "D6",
+   "section": "6",
+   "notebook_cells": [
+    48
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 20,
+   "sha256": "eb1e5a2db621e0d6"
+  },
+  {
+   "dataset_id": "rq3.population",
+   "title": "2015 decision population and frozen scores",
+   "path": "rq3/population.json",
+   "cohort_id": "issued_2015_36m_resolved",
+   "report_id": "D6",
+   "section": "2",
+   "notebook_cells": [
+    43
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 5,
+   "sha256": "d13fc7b7e7b54f06"
+  },
+  {
+   "dataset_id": "rq4.accounting",
+   "title": "Payment identity reconciliation and gross cash economics",
+   "path": "rq4/accounting.json",
+   "cohort_id": "resolved_36m_2007_2015",
+   "report_id": "D7",
+   "section": "4",
+   "notebook_cells": [
+    50
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 3,
+   "sha256": "e1759cbe220742a0"
+  },
+  {
+   "dataset_id": "rq4.break_even",
+   "title": "Expected profit and break-even PD (2015)",
+   "path": "rq4/break_even.json",
+   "cohort_id": "issued_2015_36m_resolved",
+   "report_id": "D7",
+   "section": "8",
+   "notebook_cells": [
+    54
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 6,
+   "sha256": "7c8a97f739774eb2"
+  },
+  {
+   "dataset_id": "rq4.capital_frontier",
+   "title": "Approximate realised NPV under a common capital ceiling",
+   "path": "rq4/capital_frontier.json",
+   "cohort_id": "issued_2015_36m_resolved",
+   "report_id": "D7",
+   "section": "11",
+   "notebook_cells": [
+    57
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 40,
+   "sha256": "80c126b76011f8f1"
+  },
+  {
+   "dataset_id": "rq4.error_decomposition",
+   "title": "Expected vs approximate realised NPV: forecast-error decomposition",
+   "path": "rq4/error_decomposition.json",
+   "cohort_id": "issued_2015_36m_resolved",
+   "report_id": "D7",
+   "section": "9",
+   "notebook_cells": [
+    55
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 2,
+   "sha256": "bb097c581e9cb2eb"
+  },
+  {
+   "dataset_id": "rq4.joint",
+   "title": "Joint capital-budget and risk-appetite optimisation (PD × 1.2)",
+   "path": "rq4/joint.json",
+   "cohort_id": "issued_2015_36m_resolved",
+   "report_id": "D7",
+   "section": "13",
+   "notebook_cells": [
+    59
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 16,
+   "sha256": "ccf963f7066efb88"
+  },
+  {
+   "dataset_id": "rq4.npv_summary",
+   "title": "Reconstructed approximate NPV by period and outcome",
+   "path": "rq4/npv_summary.json",
+   "cohort_id": "resolved_36m_2007_2015",
+   "report_id": "D7",
+   "section": "6",
+   "notebook_cells": [
+    52
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 9,
+   "sha256": "2d71366c42cb673b"
+  },
+  {
+   "dataset_id": "rq4.payoff_window",
+   "title": "Payoff estimation window × PD stress (profit policy)",
+   "path": "rq4/payoff_window.json",
+   "cohort_id": "issued_2015_36m_resolved",
+   "report_id": "D7",
+   "section": "12",
+   "notebook_cells": [
+    58
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 9,
+   "sha256": "61d0071fb7d2a9f9"
+  },
+  {
+   "dataset_id": "rq4.payoffs",
+   "title": "Conditional payoff ratios by rate × amount segment (training 2007–13)",
+   "path": "rq4/payoffs.json",
+   "cohort_id": "train_2007_2013_36m",
+   "report_id": "D7",
+   "section": "7",
+   "notebook_cells": [
+    53
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 10,
+   "sha256": "02b37d1f0a21cd36"
+  },
+  {
+   "dataset_id": "rq4.population",
+   "title": "Resolved 36-month loans used for financial analysis",
+   "path": "rq4/population.json",
+   "cohort_id": "resolved_36m_2007_2015",
+   "report_id": "D7",
+   "section": "2",
+   "notebook_cells": [
+    49
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 3,
+   "sha256": "e4912bbbbcd0a8ec"
+  },
+  {
+   "dataset_id": "rq4.sensitivity",
+   "title": "Financial sensitivity: 12 one-at-a-time scenarios + combined adverse",
+   "path": "rq4/sensitivity.json",
+   "cohort_id": "issued_2015_36m_resolved",
+   "report_id": "D7",
+   "section": "14",
+   "notebook_cells": [
+    60
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 36,
+   "sha256": "f024ccc567ed5652"
+  },
+  {
+   "dataset_id": "rq4.severity",
+   "title": "Exposure and loss severity of training defaults",
+   "path": "rq4/severity.json",
+   "cohort_id": "train_defaults_2007_2013",
+   "report_id": "D7",
+   "section": "5",
+   "notebook_cells": [
+    51
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 7,
+   "sha256": "cb2ab55f42e0fdb5"
+  },
+  {
+   "dataset_id": "rq4.volume_frontier",
+   "title": "Approximate realised NPV at equal loan count",
+   "path": "rq4/volume_frontier.json",
+   "cohort_id": "issued_2015_36m_resolved",
+   "report_id": "D7",
+   "section": "10",
+   "notebook_cells": [
+    56
+   ],
+   "evidence_type": "exported_from_notebook",
+   "rows": 44,
+   "sha256": "b654094fc519a1fd"
+  }
+ ],
+ "missing_sources": [
+  "D4 (lending_club_rq2_econometrics_final.md) is referenced by the research reports but is not present in the repository"
+ ],
+ "export_requests": [
+  {
+   "id": "roc_pr_2015",
+   "needs": "decision_population_2015.parquet (Kaggle)",
+   "for": [
+    "rq2-roc-pr"
+   ],
+   "task": "roc_curve / precision_recall_curve for each frozen 2015 score, reduced to <=200 points with endpoints retained"
+  },
+  {
+   "id": "calibration_bins_2015",
+   "needs": "decision_population_2015.parquet",
+   "for": [
+    "rq2-calibration-gap"
+   ],
+   "task": "quantile-bin mean predicted PD, observed rate and counts per model (raw and calibrated)"
+  },
+  {
+   "id": "dense_fixed_volume",
+   "needs": "decision_population_2015.parquet + seed-42 tie values",
+   "for": [
+    "rq3-volume-frontier"
+   ],
+   "task": "cumulative aggregates on a finer predefined retention grid using the notebook's tie-breaker"
+  },
+  {
+   "id": "appetite_full_grid",
+   "needs": "risk_appetite_df",
+   "for": [
+    "rq3-appetite"
+   ],
+   "task": "all 75 model x appetite x stress rows"
+  },
+  {
+   "id": "capital_objective_a_frontier",
+   "needs": "capital_policy_df",
+   "for": [
+    "rq3-objective-switch"
+   ],
+   "task": "objective A rows for every capital target and model"
+  },
+  {
+   "id": "payoff_segments_full",
+   "needs": "segment_payoffs",
+   "for": [
+    "rq4-payoff-heatmap"
+   ],
+   "task": "all 72 rate x amount x outcome rows"
+  },
+  {
+   "id": "rq4_frontier_ledgers",
+   "needs": "economic_frontier_df, profit_capital_df",
+   "for": [
+    "rq4-policy-frontier"
+   ],
+   "task": "expected NPV, loans, capital, default rate at every grid point (only realised NPV was printed)"
+  },
+  {
+   "id": "shap_dependence_bins",
+   "needs": "SHAP arrays (validation sample)",
+   "for": [
+    "rq2-shap"
+   ],
+   "task": "aggregated dependence bins; beeswarm shown as original figure only"
+  },
+  {
+   "id": "correlation_matrices",
+   "needs": "pearson_corr, spearman_corr",
+   "for": [
+    "rq2-correlation"
+   ],
+   "task": "full matrices as JSON"
+  },
+  {
+   "id": "econometrics_report_d4",
+   "needs": "lending_club_rq2_econometrics_final.md",
+   "for": [
+    "rq2-odds-forest",
+    "rq2-specification",
+    "rq2-vif-iv"
+   ],
+   "task": "add the D4 report to reports/; site currently cites notebook cells 27–33 directly"
+  }
+ ]
+}

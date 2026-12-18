@@ -1,0 +1,106 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq2.correlated_pairs",
+ "title": "Highly correlated feature pairs (Pearson, |r| above threshold)",
+ "cohort_id": "mature_resolved",
+ "cohort": {
+  "id": "mature_resolved",
+  "label": "Mature resolved loans (36m through 2015, 60m through 2013)",
+  "population_count": 676302,
+  "observed_defaults": 100546,
+  "scope": "historically originated, resolved outcomes"
+ },
+ "source": {
+  "report_id": "D3",
+  "report_file": "lending_club_rq2_exploratory_findings.md",
+  "section": "10",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq2_exploratory_findings.md#10-correlation-and-multicollinearity-cell-12",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   25
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": "Full correlation matrices were rendered as heatmaps but not exported as data."
+ },
+ "units": {
+  "correlation": "Pearson r"
+ },
+ "rows": [
+  {
+   "feature_1": "fico_range_high",
+   "feature_2": "fico",
+   "pearson": 1.0
+  },
+  {
+   "feature_1": "fico_range_low",
+   "feature_2": "fico",
+   "pearson": 1.0
+  },
+  {
+   "feature_1": "fico_range_low",
+   "feature_2": "fico_range_high",
+   "pearson": 1.0
+  },
+  {
+   "feature_1": "loan_amnt",
+   "feature_2": "installment",
+   "pearson": 0.978
+  },
+  {
+   "feature_1": "loan_to_income",
+   "feature_2": "payment_to_income",
+   "pearson": 0.9736
+  },
+  {
+   "feature_1": "dti",
+   "feature_2": "combined_debt_burden",
+   "pearson": 0.9138
+  },
+  {
+   "feature_1": "annual_inc",
+   "feature_2": "log_income",
+   "pearson": 0.7027
+  }
+ ],
+ "spearman_pairs_from_report": [
+  {
+   "feature_1": "revol_bal",
+   "feature_2": "revol_balance_to_income",
+   "spearman": 0.79
+  },
+  {
+   "feature_1": "open_acc",
+   "feature_2": "total_acc",
+   "spearman": 0.68
+  },
+  {
+   "feature_1": "fico",
+   "feature_2": "int_rate",
+   "spearman": -0.46
+  },
+  {
+   "feature_1": "fico",
+   "feature_2": "revol_util",
+   "spearman": -0.37
+  },
+  {
+   "feature_1": "loan_amnt",
+   "feature_2": "annual_inc",
+   "spearman": 0.49
+  },
+  {
+   "feature_1": "credit_history_years",
+   "feature_2": "total_acc",
+   "spearman": 0.36
+  },
+  {
+   "feature_1": "annual_inc",
+   "feature_2": "log_income",
+   "spearman": 1.0
+  }
+ ],
+ "spearman_precision_note": "Spearman values read from the heatmap as reported in D3 section 10 (2 decimals)."
+}

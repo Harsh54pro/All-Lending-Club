@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq4.npv_summary",
+ "title": "Reconstructed approximate NPV by period and outcome",
+ "cohort_id": "resolved_36m_2007_2015",
+ "cohort": {
+  "id": "resolved_36m_2007_2015",
+  "label": "Resolved 36-month loans, 2007–2015",
+  "population_count": 621022
+ },
+ "source": {
+  "report_id": "D7",
+  "report_file": "lending_club_rq4_final.md",
+  "section": "6",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq4_final.md#6-discounted-cash-flow-reconstruction-cell-40",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   52
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": "Base assumptions: 5% annual discount, 1% upfront cost, 6-month recovery delay, uniform receipt timing."
+ },
+ "units": {
+  "usd": "USD (from $M)",
+  "npv_return": "fraction",
+  "share_negative": "fraction"
+ },
+ "rows": [
+  {
+   "period": "Training",
+   "outcome": "All",
+   "loans": 175426,
+   "mean_months": 25.4394,
+   "funded_usd": 2076398000,
+   "net_cash_surplus_usd": 215491900,
+   "approx_npv_usd": 70299900,
+   "mean_npv_usd": 400.7384,
+   "median_npv_usd": 722.9903,
+   "npv_return": 0.033857,
+   "share_negative": 0.132603
+  },
+  {
+   "period": "Training",
+   "outcome": "0",
+   "loans": 153269,
+   "mean_months": 26.6736,
+   "funded_usd": 1822042100,
+   "net_cash_surplus_usd": 310433300,
+   "approx_npv_usd": 175470200,
+   "mean_npv_usd": 1144.8512,
+   "median_npv_usd": 854.7101,
+   "npv_return": 0.096304,
+   "share_negative": 0.016918
+  },
+  {
+   "period": "Training",
+   "outcome": "1",
+   "loans": 22157,
+   "mean_months": 16.9018,
+   "funded_usd": 254355900,
+   "net_cash_surplus_usd": -94941500,
+   "approx_npv_usd": -105170300,
+   "mean_npv_usd": -4746.5926,
+   "median_npv_usd": -3590.3823,
+   "npv_return": -0.413477,
+   "share_negative": 0.932843
+  },
+  {
+   "period": "Validation",
+   "outcome": "All",
+   "loans": 162570,
+   "mean_months": 24.1883,
+   "funded_usd": 2046040800,
+   "net_cash_surplus_usd": 180507700,
+   "approx_npv_usd": 43783700,
+   "mean_npv_usd": 269.3221,
+   "median_npv_usd": 648.4913,
+   "npv_return": 0.021399,
+   "share_negative": 0.140364
+  },
+  {
+   "period": "Validation",
+   "outcome": "0",
+   "loans": 140255,
+   "mean_months": 25.2778,
+   "funded_usd": 1775140000,
+   "net_cash_surplus_usd": 277323800,
+   "approx_npv_usd": 151680200,
+   "mean_npv_usd": 1081.4604,
+   "median_npv_usd": 775.4605,
+   "npv_return": 0.085447,
+   "share_negative": 0.013982
+  },
+  {
+   "period": "Validation",
+   "outcome": "1",
+   "loans": 22315,
+   "mean_months": 17.3407,
+   "funded_usd": 270900800,
+   "net_cash_surplus_usd": -96816100,
+   "approx_npv_usd": -107896500,
+   "mean_npv_usd": -4835.1572,
+   "median_npv_usd": -3644.5285,
+   "npv_return": -0.398288,
+   "share_negative": 0.934708
+  },
+  {
+   "period": "Testing",
+   "outcome": "All",
+   "loans": 283026,
+   "mean_months": 24.2795,
+   "funded_usd": 3624300800,
+   "net_cash_surplus_usd": 230269400,
+   "approx_npv_usd": -7934300,
+   "mean_npv_usd": -28.0338,
+   "median_npv_usd": 484.4031,
+   "npv_return": -0.002189,
+   "share_negative": 0.172539
+  },
+  {
+   "period": "Testing",
+   "outcome": "0",
+   "loans": 240894,
+   "mean_months": 25.5634,
+   "funded_usd": 3099839800,
+   "net_cash_surplus_usd": 433953000,
+   "approx_npv_usd": 216237800,
+   "mean_npv_usd": 897.6469,
+   "median_npv_usd": 600.7567,
+   "npv_return": 0.069758,
+   "share_negative": 0.036016
+  },
+  {
+   "period": "Testing",
+   "outcome": "1",
+   "loans": 42132,
+   "mean_months": 16.9389,
+   "funded_usd": 524461000,
+   "net_cash_surplus_usd": -203683600,
+   "approx_npv_usd": -224172100,
+   "mean_npv_usd": -5320.7077,
+   "median_npv_usd": -3941.5421,
+   "npv_return": -0.427433,
+   "share_negative": 0.953124
+  }
+ ],
+ "assumptions": {
+  "discount_rate": 0.05,
+  "upfront_cost": 0.01,
+  "recovery_delay_months": 6,
+  "timing": "uniform"
+ },
+ "duration_diagnostics": {
+  "missing_dates": 489,
+  "negative": 0,
+  "above_36": 49389,
+  "observed": 620533,
+  "mean": 24.600692,
+  "median": 27,
+  "max": 70
+ }
+}

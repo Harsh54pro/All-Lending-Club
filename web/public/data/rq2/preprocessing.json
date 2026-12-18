@@ -1,0 +1,112 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq2.preprocessing",
+ "title": "Training-only preprocessing (medians, ratio winsorisation bounds)",
+ "cohort_id": "train_2007_2013_36m",
+ "cohort": {
+  "id": "train_2007_2013_36m",
+  "label": "Training 2007–2013 · 36-month mature loans",
+  "population_count": 175426,
+  "observed_defaults": 22157
+ },
+ "source": {
+  "report_id": "D4",
+  "report_file": "lending_club_rq2_econometrics_final.md",
+  "section": null,
+  "report_url": null,
+  "report_available": false,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   29
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": "Bounds are training 0.5th/99.5th percentiles for ratios; medians used for imputation in econometric models."
+ },
+ "units": {
+  "lower_bound": "feature units",
+  "upper_bound": "feature units",
+  "median": "feature units"
+ },
+ "rows": [
+  {
+   "feature": "fico",
+   "lower_bound": null,
+   "upper_bound": null,
+   "median": 697.0
+  },
+  {
+   "feature": "log_income",
+   "lower_bound": null,
+   "upper_bound": null,
+   "median": 11.0021
+  },
+  {
+   "feature": "dti",
+   "lower_bound": null,
+   "upper_bound": null,
+   "median": 15.73
+  },
+  {
+   "feature": "loan_to_income",
+   "lower_bound": 0.0192,
+   "upper_bound": 0.4781,
+   "median": 0.1793
+  },
+  {
+   "feature": "revol_balance_to_income",
+   "lower_bound": 0.0,
+   "upper_bound": 1.0007,
+   "median": 0.1916
+  },
+  {
+   "feature": "revol_util",
+   "lower_bound": null,
+   "upper_bound": null,
+   "median": 57.9
+  },
+  {
+   "feature": "credit_history_years",
+   "lower_bound": null,
+   "upper_bound": null,
+   "median": 13.5825
+  },
+  {
+   "feature": "inq_last_6mths",
+   "lower_bound": null,
+   "upper_bound": null,
+   "median": 0.0
+  },
+  {
+   "feature": "delinq_2yrs",
+   "lower_bound": null,
+   "upper_bound": null,
+   "median": 0.0
+  },
+  {
+   "feature": "open_acc",
+   "lower_bound": null,
+   "upper_bound": null,
+   "median": 10.0
+  },
+  {
+   "feature": "total_acc",
+   "lower_bound": null,
+   "upper_bound": null,
+   "median": 22.0
+  },
+  {
+   "feature": "pub_rec",
+   "lower_bound": null,
+   "upper_bound": null,
+   "median": 0.0
+  },
+  {
+   "feature": "pub_rec_bankruptcies",
+   "lower_bound": null,
+   "upper_bound": null,
+   "median": 0.0
+  }
+ ]
+}

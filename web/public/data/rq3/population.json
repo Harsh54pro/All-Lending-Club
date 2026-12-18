@@ -1,0 +1,91 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq3.population",
+ "title": "2015 decision population and frozen scores",
+ "cohort_id": "issued_2015_36m_resolved",
+ "cohort": {
+  "id": "issued_2015_36m_resolved",
+  "label": "2015 · 36-month originated loans",
+  "year": 2015,
+  "term_months": 36,
+  "population_count": 283026,
+  "observed_defaults": 42132,
+  "original_principal_usd": 3624300800,
+  "scope": "historically originated loans"
+ },
+ "source": {
+  "report_id": "D6",
+  "report_file": "lending_club_rq3_final.md",
+  "section": "2",
+  "report_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/reports/lending_club_rq3_final.md#2-population-notation-and-implementation-cell-31",
+  "report_available": true,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   43
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": null
+ },
+ "units": {
+  "expected_defaults": "count (sum of PD)",
+  "predicted_pd": "fraction",
+  "min_pd": "fraction",
+  "max_pd": "fraction"
+ },
+ "rows": [
+  {
+   "model_id": "lc_subgrade",
+   "loans": 283026,
+   "expected_defaults": 35435.6506,
+   "actual_defaults": 42132,
+   "mean_predicted_pd": 0.125203,
+   "observed_pd": 0.148863,
+   "min_pd": 0.02993,
+   "max_pd": 0.376543
+  },
+  {
+   "model_id": "linear_logit",
+   "loans": 283026,
+   "expected_defaults": 36175.207,
+   "actual_defaults": 42132,
+   "mean_predicted_pd": 0.127816,
+   "observed_pd": 0.148863,
+   "min_pd": 0.006602,
+   "max_pd": 0.999989
+  },
+  {
+   "model_id": "independent_lgb_cal",
+   "loans": 283026,
+   "expected_defaults": 38040.0438,
+   "actual_defaults": 42132,
+   "mean_predicted_pd": 0.134405,
+   "observed_pd": 0.148863,
+   "min_pd": 0.008932,
+   "max_pd": 0.58934
+  },
+  {
+   "model_id": "hybrid_subgrade_lgb_cal",
+   "loans": 283026,
+   "expected_defaults": 37630.0317,
+   "actual_defaults": 42132,
+   "mean_predicted_pd": 0.132956,
+   "observed_pd": 0.148863,
+   "min_pd": 0.009313,
+   "max_pd": 0.619418
+  },
+  {
+   "model_id": "contract_lgb_cal",
+   "loans": 283026,
+   "expected_defaults": 36819.7947,
+   "actual_defaults": 42132,
+   "mean_predicted_pd": 0.130093,
+   "observed_pd": 0.148863,
+   "min_pd": 0.008814,
+   "max_pd": 0.609968
+  }
+ ],
+ "capital_weighted_observed_pd": 0.144707,
+ "capital_target_80_usd": 2899440640
+}

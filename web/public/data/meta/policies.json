@@ -1,0 +1,57 @@
+{
+ "schema_version": 1,
+ "dataset_id": "meta.policies",
+ "title": "RQ4 policy registry",
+ "cohort_id": "illustrative",
+ "cohort": {
+  "id": "illustrative",
+  "label": "Illustrative example",
+  "scope": "not observed data"
+ },
+ "source": {
+  "report_id": null,
+  "report_file": null,
+  "section": null,
+  "report_url": null,
+  "report_available": null,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [],
+  "artifacts": [],
+  "evidence_type": "derived_exact",
+  "precision_note": null
+ },
+ "units": {},
+ "rows": [
+  {
+   "policy_id": "accept_all",
+   "label": "Accept all",
+   "color": "#6B7280",
+   "line": "dashed"
+  },
+  {
+   "policy_id": "lc_subgrade",
+   "label": "LC sub-grade ranking",
+   "color": "#64748B",
+   "line": "solid"
+  },
+  {
+   "policy_id": "risk_min",
+   "label": "Risk minimisation (Contract PD)",
+   "color": "#087F83",
+   "line": "solid"
+  },
+  {
+   "policy_id": "expected_profit",
+   "label": "Expected profit (Hybrid PD)",
+   "color": "#7953B6",
+   "line": "solid"
+  },
+  {
+   "policy_id": "expected_return",
+   "label": "Expected return (Hybrid PD)",
+   "color": "#2563EB",
+   "line": "solid"
+  }
+ ]
+}

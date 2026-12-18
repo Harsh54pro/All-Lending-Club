@@ -1,0 +1,138 @@
+{
+ "schema_version": 1,
+ "dataset_id": "rq2.specification",
+ "title": "Econometric specification comparison (2014 validation)",
+ "cohort_id": "valid_2014_36m",
+ "cohort": {
+  "id": "valid_2014_36m",
+  "label": "2014 validation · 36-month mature loans",
+  "year": 2014,
+  "term_months": 36,
+  "population_count": 162570,
+  "observed_defaults": 22315
+ },
+ "source": {
+  "report_id": "D4",
+  "report_file": "lending_club_rq2_econometrics_final.md",
+  "section": null,
+  "report_url": null,
+  "report_available": false,
+  "notebook": "notebooks/all-lending-club-reboot.ipynb",
+  "notebook_url": "https://github.com/Harsh54pro/All-Lending-Club/blob/main/notebooks/all-lending-club-reboot.ipynb",
+  "notebook_cells": [
+   31,
+   32
+  ],
+  "artifacts": [],
+  "evidence_type": "exported_from_notebook",
+  "precision_note": null
+ },
+ "units": {
+  "roc_auc": "probability",
+  "log_likelihood": "nats",
+  "predicted_pd": "fraction",
+  "observed_pd": "fraction"
+ },
+ "rows": [
+  {
+   "model": "M1: Linear Logit",
+   "parameters": 42,
+   "log_likelihood": -63329.0124,
+   "aic": 126742.0247,
+   "bic": 127165.1736,
+   "mcfadden_r2": 0.0482,
+   "roc_auc": 0.6519,
+   "gini": 0.3039,
+   "average_precision": 0.2171,
+   "ks": 0.2217,
+   "brier": 0.1145,
+   "log_loss": 0.383,
+   "predicted_pd": 0.131024,
+   "observed_pd": 0.137264
+  },
+  {
+   "model": "M2: Quadratic Logit",
+   "parameters": 47,
+   "log_likelihood": -63277.7243,
+   "aic": 126649.4485,
+   "bic": 127122.9722,
+   "mcfadden_r2": 0.049,
+   "roc_auc": 0.653,
+   "gini": 0.306,
+   "average_precision": 0.2172,
+   "ks": 0.2223,
+   "brier": 0.1145,
+   "log_loss": 0.383,
+   "predicted_pd": 0.131342,
+   "observed_pd": 0.137264
+  },
+  {
+   "model": "M3: Interaction Logit",
+   "parameters": 50,
+   "log_likelihood": -63253.7459,
+   "aic": 126607.4919,
+   "bic": 127111.2405,
+   "mcfadden_r2": 0.0494,
+   "roc_auc": 0.6527,
+   "gini": 0.3055,
+   "average_precision": 0.2169,
+   "ks": 0.2222,
+   "brier": 0.1145,
+   "log_loss": 0.383,
+   "predicted_pd": 0.131767,
+   "observed_pd": 0.137264
+  }
+ ],
+ "lr_tests": [
+  {
+   "comparison": "M1 vs M2",
+   "lr_statistic": 102.576194,
+   "df": 5,
+   "p_value": 0.0
+  },
+  {
+   "comparison": "M2 vs M3",
+   "lr_statistic": 47.956657,
+   "df": 3,
+   "p_value": 2e-10
+  }
+ ],
+ "benchmarks": [
+  {
+   "model_id": "constant_baseline",
+   "model": "Constant Baseline",
+   "roc_auc": 0.5,
+   "gini": 0.0,
+   "average_precision": 0.1373,
+   "ks": 0.0,
+   "brier": 0.1185,
+   "log_loss": 0.4005,
+   "predicted_pd": 0.126304,
+   "observed_pd": 0.137264
+  },
+  {
+   "model_id": "lc_subgrade",
+   "model": "Lending Club Sub-grade",
+   "roc_auc": 0.6593,
+   "gini": 0.3185,
+   "average_precision": 0.2156,
+   "ks": 0.2365,
+   "brier": 0.1142,
+   "log_loss": 0.3813,
+   "predicted_pd": 0.13082,
+   "observed_pd": 0.137264
+  },
+  {
+   "model_id": "linear_logit",
+   "model": "Independent Logistic Regression",
+   "roc_auc": 0.6519,
+   "gini": 0.3039,
+   "average_precision": 0.2171,
+   "ks": 0.2217,
+   "brier": 0.1145,
+   "log_loss": 0.383,
+   "predicted_pd": 0.131024,
+   "observed_pd": 0.137264
+  }
+ ]
+}
