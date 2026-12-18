@@ -1,0 +1,7 @@
+# notebook cell 29 - Primary modelling population: 36-month loans
+
+Training population: (175426, 55)
+Validation population: (162570, 55)
+Testing population: (283026, 55)
+
+Remaining numerical missing values:

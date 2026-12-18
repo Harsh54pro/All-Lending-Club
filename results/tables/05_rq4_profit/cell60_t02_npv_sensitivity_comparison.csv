@@ -1,0 +1,13 @@
+Policy | Scenario,Accept All,Expected Profit,Risk Minimization
+Base,-7.9343,7.8781,14.8204
+Combined Adverse,-118.9449,-6.4796,-14.8279
+Funding 3%,69.7008,73.1442,76.8507
+Funding 7%,-81.7238,-18.6038,-24.239
+Funding 9%,-151.9396,-12.0394,-20.8327
+Immediate Recovery Proxy,-7.185,8.2965,15.1749
+No Origination Cost,28.3087,36.1441,41.2958
+Origination Cost 2%,-44.1773,-11.8349,-8.6352
+PD Stress 10%,-7.9343,11.0452,14.9503
+PD Stress 20%,-7.9343,13.9285,12.9469
+Recovery Delay 12 Months,-8.6655,7.4679,14.4133
+Terminal Payment Timing,-184.9126,-8.3568,-14.655

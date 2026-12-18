@@ -1,0 +1,4 @@
+index,Population,Loans,Defaults,Default Rate (%),36-Month Loans,60-Month Loans
+0,Training,230706,36099,15.6472,175426,55280
+1,Validation,162570,22315,13.7264,162570,0
+2,Testing,283026,42132,14.8863,283026,0

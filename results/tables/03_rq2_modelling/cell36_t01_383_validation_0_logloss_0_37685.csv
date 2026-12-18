@@ -1,0 +1,5 @@
+index,Model,Best Iteration,Training AUC,ROC-AUC,Gini,Average Precision,KS,Brier Score,Log Loss,Predicted PD (%),Observed Default (%),Training Time (sec),AUC Generalization Gap
+1,LightGBM — Contract-Aware,277,0.716,0.6783,0.3567,0.238,0.2616,0.1129,0.3765,12.7029,13.7264,11.8121,0.0377
+3,XGBoost — Contract-Aware,284,0.7299,0.6777,0.3553,0.2364,0.2603,0.113,0.3767,12.7248,13.7264,3.2887,0.0523
+0,LightGBM — Independent,382,0.717,0.6634,0.3268,0.2258,0.2362,0.1138,0.3801,13.0032,13.7264,13.4966,0.0536
+2,XGBoost — Independent,375,0.7287,0.6632,0.3265,0.2254,0.2379,0.1138,0.3802,12.9986,13.7264,4.1705,0.0655

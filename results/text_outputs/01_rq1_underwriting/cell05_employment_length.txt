@@ -1,0 +1,23 @@
+# notebook cell 5 - Employment length
+
+============================================================
+Loan Amount
+============================================================
+Accepted negative values: 0
+Rejected negative values: 0
+
+============================================================
+Debt-to-Income Ratio
+============================================================
+Accepted negative values: 2
+Rejected negative values: 1203063
+
+============================================================
+Credit Score (Comparability Unverified)
+============================================================
+Accepted negative values: 0
+Rejected negative values: 0
+
+EMPLOYMENT LENGTH DISTRIBUTION
+
+POLICY CODE DISTRIBUTION

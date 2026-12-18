@@ -1,0 +1,39 @@
+index,count,unique,top,freq
+id,2260701,2260701,Total amount funded in policy code 2: 521953170,1
+term,2260668,2,36 months,1609754
+grade,2260668,7,B,663557
+sub_grade,2260668,35,C1,145903
+emp_title,2093699,512694,Teacher,38824
+emp_length,2113761,11,10+ years,748005
+home_ownership,2260668,6,MORTGAGE,1111450
+verification_status,2260668,3,Source Verified,886231
+issue_d,2260668,139,Mar-2016,61992
+loan_status,2260668,9,Fully Paid,1076751
+pymnt_plan,2260668,2,n,2260048
+url,2260668,2260668,https://lendingclub.com/browse/loanDetail.acti...,1
+desc,126065,124500,,252
+purpose,2260668,14,debt_consolidation,1277877
+title,2237342,63154,Debt consolidation,1153293
+zip_code,2260667,956,112xx,23908
+addr_state,2260668,51,CA,314533
+earliest_cr_line,2260639,754,Sep-2004,15400
+initial_list_status,2260668,2,w,1535467
+last_pymnt_d,2258241,136,Mar-2019,853003
+next_pymnt_d,915358,106,Apr-2019,912221
+last_credit_pull_d,2260596,141,Mar-2019,1371381
+application_type,2260668,2,Individual,2139958
+verification_status_joint,115730,3,Not Verified,57403
+sec_app_earliest_cr_line,108021,663,Aug-2006,998
+hardship_flag,2260668,2,N,2259836
+hardship_type,10917,1,INTEREST ONLY-3 MONTHS DEFERRAL,10917
+hardship_reason,10917,9,NATURAL_DISASTER,2965
+hardship_status,10917,3,COMPLETED,7819
+hardship_start_date,10917,27,Sep-2017,2444
+hardship_end_date,10917,28,Dec-2017,1756
+payment_plan_start_date,10917,27,Sep-2017,1715
+hardship_loan_status,10917,5,Late (16-30 days),4770
+disbursement_method,2260668,2,Cash,2182546
+debt_settlement_flag,2260668,2,N,2226422
+debt_settlement_flag_date,34246,83,Feb-2019,2606
+settlement_status,34246,3,ACTIVE,14704
+settlement_date,34246,90,Jan-2019,1710

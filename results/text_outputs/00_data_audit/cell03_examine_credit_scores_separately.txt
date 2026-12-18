@@ -1,0 +1,4 @@
+# notebook cell 3 - Examine credit scores separately
+
+Accepted FICO scores:
+Rejected risk scores:

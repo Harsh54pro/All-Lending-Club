@@ -1,0 +1,4 @@
+# notebook cell 20 - Borrower financial capacity
+
+Modelling dataset: (676302, 41)
+Memory usage: 526.42 MB

@@ -1,0 +1,21 @@
+index,Challenger,Approval Rate (%),Benchmark Defaults,Challenger Defaults,Additional Defaults Excluded,Relative Default Reduction (%),CI Lower,CI Upper,Defaults Removed by Challenger,Defaults Introduced by Challenger,Loans Selected Differently,Paired P-value,Adjusted P-value
+0,Linear Logistic,50.0,11683,13223,-1540,-13.18155,-1751.0,-1330.0,4865,6405,79586,0.0,0.0
+1,Independent LightGBM — Calibrated,50.0,11683,12564,-881,-7.54087,-1077.0,-683.975,4810,5691,76562,0.0,0.0
+2,Independent + Sub-grade — Calibrated,50.0,11683,11682,1,0.00856,-154.0,154.025,3097,3096,45762,1.0,1.0
+3,Contract-Aware LightGBM — Calibrated,50.0,11683,11543,140,1.19832,-3.0,282.0,2650,2510,38108,0.05297,0.15892
+4,Linear Logistic,70.0,21096,22359,-1263,-5.98692,-1491.0,-1034.975,6373,7636,73712,0.0,0.0
+5,Independent LightGBM — Calibrated,70.0,21096,21780,-684,-3.24232,-915.0,-454.975,6420,7104,72026,0.0,0.0
+6,Independent + Sub-grade — Calibrated,70.0,21096,20708,388,1.83921,210.0,570.0,4467,4079,45742,3e-05,0.00028
+7,Contract-Aware LightGBM — Calibrated,70.0,21096,20600,496,2.35116,318.0,674.0,4288,3792,43366,0.0,0.0
+8,Linear Logistic,80.0,27008,27916,-908,-3.36197,-1139.0,-684.0,6251,7159,60920,0.0,0.0
+9,Independent LightGBM — Calibrated,80.0,27008,27447,-439,-1.62544,-666.0,-214.0,6389,6828,60216,0.00014,0.00125
+10,Independent + Sub-grade — Calibrated,80.0,27008,26473,535,1.98089,344.0,723.0,4900,4365,42328,0.0,0.0
+11,Contract-Aware LightGBM — Calibrated,80.0,27008,26441,567,2.09938,381.0,752.0,4753,4186,40748,0.0,0.0
+12,Linear Logistic,90.0,33560,34192,-632,-1.88319,-829.0,-437.0,4612,5244,37290,0.0,0.0
+13,Independent LightGBM — Calibrated,90.0,33560,33936,-376,-1.12038,-570.0,-177.0,4708,5084,37146,0.00015,0.00125
+14,Independent + Sub-grade — Calibrated,90.0,33560,33290,270,0.80453,98.0,436.025,3907,3637,28080,0.00195,0.01367
+15,Contract-Aware LightGBM — Calibrated,90.0,33560,33322,238,0.70918,73.0,404.0,3705,3467,26968,0.00513,0.03078
+16,Linear Logistic,95.0,37537,37892,-355,-0.94573,-512.0,-201.0,2999,3354,21742,1e-05,0.0001
+17,Independent LightGBM — Calibrated,95.0,37537,37666,-129,-0.34366,-286.0,30.0,3146,3275,21770,0.11017,0.22035
+18,Independent + Sub-grade — Calibrated,95.0,37537,37352,185,0.49285,42.0,322.0,2773,2588,17674,0.01196,0.04785
+19,Contract-Aware LightGBM — Calibrated,95.0,37537,37338,199,0.53014,57.0,338.0,2671,2472,16936,0.00576,0.03078

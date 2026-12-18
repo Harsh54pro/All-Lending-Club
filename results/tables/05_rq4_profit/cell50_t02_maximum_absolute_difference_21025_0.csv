@@ -1,0 +1,7 @@
+index,Population,Outcome,Loans,Average Funded Amount,Average Interest Received,Average Principal Received,Average Recoveries,Average Gross Surplus,Median Gross Surplus,Aggregate Gross Surplus ($M),Capital-Weighted Gross Return (%),Negative Cash Surplus (%)
+0,Training,Non-default,153269,11887.8712,2024.8289,11887.8711,0.0,2025.415,1626.53,310.4333,17.0377,0.0
+1,Training,Default,22157,11479.7073,1725.9657,4785.8423,767.1283,-4197.6527,-3143.81,-93.0074,-36.5659,86.7672
+2,Validation,Non-default,140255,12656.5185,1976.6731,12656.5184,0.0,1977.2829,1547.16,277.3238,15.6226,0.0
+3,Validation,Default,22315,12139.8499,1794.8534,5210.4255,951.6786,-4179.5739,-3105.81,-93.2672,-34.4285,86.9639
+4,Testing,Non-default,240894,12868.0657,1800.4232,12868.0657,0.0,1801.4272,1385.474,433.953,13.9992,0.0
+5,Testing,Default,42132,12448.0436,1664.5186,5162.9765,951.6115,-4664.3858,-3396.67,-196.5199,-37.4708,89.0463

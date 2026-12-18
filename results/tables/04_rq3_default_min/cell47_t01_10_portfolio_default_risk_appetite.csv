@@ -1,0 +1,16 @@
+index,Model,Risk Appetite (%),PD Stress Multiplier,Approved Loans,Approval Rate (%),Stressed Expected PD (%),Original Predicted PD (%),Observed Default Rate (%),Capital Deployed ($M),Risk Appetite Breached
+62,Contract-Aware LightGBM — Calibrated,10.0,1.0,226477,80.0199,10.0,10.0,11.682,2967.6494,True
+47,Independent + Sub-grade — Calibrated,10.0,1.0,218972,77.3682,10.0,10.0,11.3384,2874.7141,True
+17,Linear Logistic,10.0,1.0,215164,76.0227,10.0,10.0,11.9258,2855.6006,True
+2,Lending Club Sub-grade,10.0,1.0,209632,74.0681,10.0,10.0,11.1443,2725.4548,True
+32,Independent LightGBM — Calibrated,10.0,1.0,206720,73.0392,10.0,10.0,11.3453,2725.6718,True
+67,Contract-Aware LightGBM — Calibrated,10.0,1.1,203252,71.8139,10.0,9.0909,10.6119,2708.0843,True
+52,Independent + Sub-grade — Calibrated,10.0,1.1,194427,68.6958,10.0,9.0909,10.3067,2594.9172,True
+22,Linear Logistic,10.0,1.1,183439,64.8135,10.0,9.0909,10.7992,2473.0264,True
+7,Lending Club Sub-grade,10.0,1.1,181301,64.0581,10.0,9.0909,9.942,2390.876,False
+37,Independent LightGBM — Calibrated,10.0,1.1,179314,63.356,10.0,9.0909,10.2842,2399.6905,True
+72,Contract-Aware LightGBM — Calibrated,10.0,1.2,182580,64.51,10.0,8.3333,9.7617,2472.2281,False
+57,Independent + Sub-grade — Calibrated,10.0,1.2,172386,60.9082,10.0,8.3333,9.437,2338.8674,False
+12,Lending Club Sub-grade,10.0,1.2,156058,55.1391,10.0,8.3333,8.882,2094.3875,False
+27,Linear Logistic,10.0,1.2,155627,54.9868,10.0,8.3333,9.7997,2133.9036,False
+42,Independent LightGBM — Calibrated,10.0,1.2,155286,54.8663,10.0,8.3333,9.4175,2107.508,False

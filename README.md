@@ -1,236 +1,160 @@
-# LendingClub Loan Default Prediction & Profit-Optimized Lending Policy
+# Lending Club: Underwriting, Default Risk and Profit-Optimal Lending (2007–2018)
 
-Predicting loan default on **395,754 real LendingClub loans** and converting that prediction into a profit-maximizing approval policy — not just a probability score, but an actual lending decision backed by loan-level economics.
+An end-to-end credit-risk study on the full Lending Club history: **2.26 million issued loans and 27.6 million rejected applications**. It asks four questions in order. Who got approved? What predicts default? How do you pick the safest portfolio under a volume or capital limit? Does choosing loans by expected profit beat choosing them by risk?
 
-A modernized, extended rewrite of [*Lending Club Loan Defaulters Prediction*](https://www.kaggle.com/code/faressayah/lending-club-loan-defaulters-prediction).
+The work covers econometrics (weighted GLMs, WOE/IV, VIF), machine learning (LightGBM, XGBoost, SHAP, calibration), portfolio optimisation (knapsack-style selection, risk-appetite constraints, stress tests) and financial economics (cash-flow reconstruction, LGD, discounted NPV). Every model is validated **out of time** and compared with Lending Club's own sub-grade.
+
+| | |
+|---|---|
+| **Notebook** | [`notebooks/all-lending-club-reboot.ipynb`](notebooks/all-lending-club-reboot.ipynb) (62 cells, run on Kaggle) |
+| **Write-ups** | [`reports/`](reports/), seven Markdown reports, one per stage |
+| **All outputs** | [`results/`](results/README.md): 30 figures, 116 tables (CSV), 43 printed outputs |
 
 ---
 
-## Table of contents
+## Headline results
 
-- [Problem](#problem)
-- [Dataset](#dataset)
-- [Approach](#approach)
-- [Results](#results)
-- [Beating the incumbent: LendingClub's own grades](#beating-the-incumbent-lendingclubs-own-grades)
-- [Business impact: a profit-optimized policy](#business-impact-a-profit-optimized-policy)
-- [Sensitivity analysis](#sensitivity-analysis)
-- [Explainability](#explainability)
-- [Engineering notes: bugs found and fixed](#engineering-notes-bugs-found-and-fixed)
-- [Limitations](#limitations)
-- [Repository structure](#repository-structure)
-- [How to run](#how-to-run)
-- [Tech stack](#tech-stack)
+| Question | Result |
+|---|---|
+| **RQ1:** What did the historical underwriting look like? | A stable **FICO floor at 660** from 2009, loan caps rising **$25k → $35k → $40k**, and DTI ceilings stepping through ~25/30/35/40%. The acceptance share fell from 15% (2013) to 5% (2018). |
+| **RQ2:** Can ML beat Lending Club's grades? | On the 2015 out-of-time test, contract-aware LightGBM reaches **AUC 0.686 vs 0.678** for the sub-grade benchmark and 0.653 for logistic regression. A model using borrower data only (0.665) does **not** beat the sub-grade. |
+| **RQ3:** Fewest defaults at a fixed volume | At 80% approval the ML ranking selects **567 fewer defaults** than sub-grade ranking (paired 95% CI 381–752, Holm-adjusted). The default rate is 11.7% vs 14.9% when every loan is accepted. |
+| **RQ4:** Does profit-based selection pay? | Accepting every 2015 loan gives an approximate NPV of **−$7.9M**. Keeping only positive-expected-profit loans gives **+$7.9M**, and risk ranking at the same volume gives **+$14.8M**. The profit model expected $73M: half the gap comes from PD error and half from payoff error. |
 
 ---
 
-## Problem
+## Data
 
-A lender deciding whether to approve a loan faces two asymmetric errors:
+Lending Club accepted and rejected loan files, 2007 to 2018 Q4 ([Kaggle](https://www.kaggle.com/datasets/wordsforthewise/lending-club)). The raw CSVs were converted to Parquet for faster loading. The raw files are too large for GitHub; see [`data/README.md`](data/README.md).
 
-- **Approve a borrower who defaults** → lose most of the principal
-- **Reject a borrower who would have repaid** → lose the interest margin
+| | Accepted | Rejected |
+|---|---:|---:|
+| Rows | 2,260,701 | 27,648,741 |
+| Columns | 151 | 9 |
 
-Because these costs differ by an order of magnitude, the interesting question isn't just "how accurate is the model" but **"where should the approval line be drawn, and is that line more profitable than what's already in use?"** This project treats both questions as first-class, using only information available at application time.
+**Target definition.** `default = 1` for *Charged Off / Default*, and `0` for *Fully Paid*. To avoid right-censoring bias (current loans are not good loans yet), the modelling population is restricted to **mature cohorts**: 36-month loans issued up to 2015 and 60-month loans up to 2013. That gives 676k loans with 99.98% of outcomes known. The models themselves use the **621k mature 36-month loans**, split by origination year:
 
-## Dataset
+| Split | Years | Loans | Default rate |
+|---|---|---:|---:|
+| Train | 2007–2013 | 175,426 | 12.63% |
+| Validation | 2014 | 162,570 | 13.73% |
+| Test (out of time) | 2015 | 283,026 | 14.89% |
 
-- **395,754 funded loans** (396,030 raw rows, 276 dropped for residual missing values), from LendingClub via Kaggle
-- **19.61% default rate** (`Charged Off` vs `Fully Paid`)
-- 28 features after engineering, 135 after one-hot encoding
-- `issue_d` (loan issue date) is deliberately excluded as a model feature — it isn't known at application time and would leak information
+---
 
-## Approach
+## RQ1: Reverse-engineering historical underwriting
 
-**Feature engineering.** Parsed loan term and credit-history start into numerics, binarized sparse public-record counts, and replaced raw ZIP codes — which the original notebook one-hot encoded into hundreds of sparse columns — with a compact two-letter `state` field. Added domain ratio features (`loan_to_income`, `installment_to_loan`, `revol_bal_to_income`, `open_to_total_acc_ratio`, `annual_installment_to_income`) since tree models can't easily synthesize ratios from raw columns, and "obligation relative to capacity" is the core question in underwriting. Several of these ratios land in the **top 10 most important features** (see [Explainability](#explainability)).
+![Accepted vs rejected over time](results/figures/01_rq1_underwriting/fig01_cell04_accepted_vs_rejected_records__historical_acceptance_share.png)
 
-**Leakage control.** Three-way stratified train / validation / test split. The preprocessing pipeline and the `mort_acc` imputation lookup are fit on training data only. Validation drives early stopping, threshold selection, and calibration. The test set is scored exactly once.
+- Issued loans show hard boundaries: a minimum FICO midpoint of 662 every year from 2009 to 2018, and maximum loan amounts rising with each product change.
+- A weighted binomial GLM (amount, DTI and employment bands, year fixed effects) finds an **inverted-U in loan amount** and acceptance that falls steeply with DTI.
+- Employment length separates the classes almost perfectly (out-of-time AUC 0.94 with it, 0.74 without). Most rejected records are coded `< 1 year`, so this is treated as a **recording artifact, not an underwriting rule**. `policy_code` separates the classes perfectly as well, which is leakage, so it was excluded.
 
-**Models.** XGBoost and LightGBM, with class imbalance handled via `scale_pos_weight` rather than resampling (no synthetic rows, no discarded data). Benchmarked against three baselines: approve-everyone, **LendingClub's own `sub_grade`** (the incumbent system already in production), and logistic regression.
+Report: [`lending_club_underwriting_findings.md`](reports/lending_club_underwriting_findings.md), [`lending_club_rq1_final.md`](reports/lending_club_rq1_final.md)
 
-**Calibration.** `scale_pos_weight` deliberately inflates predicted probabilities to counteract class imbalance — useful for ranking applicants, invalid for reading the output as a real probability of default. Isotonic regression fitted on the validation set corrected the scale.
+## RQ2: What drives default?
 
-**Decision policy.** Rather than defaulting to a 0.5 cut-off, the operating threshold was chosen by maximizing **modeled portfolio profit** — interest earned on repaid loans minus principal lost on defaults (at an assumed loss-given-default, LGD) — swept on validation and applied once to test.
+![Default rate by feature band](results/figures/02_rq2_exploratory/fig09_cell23_default_rate_by_feature_band.png)
 
-**Validation.** Beyond the random test split, the model was also validated **out-of-time** (trained on earlier loan vintages, tested on later ones) and broken out by **grade, term, and purpose** to check where it's weak.
+Default risk falls steadily with FICO (20% → 4%) and income (21% → 10%). It rises with DTI, revolving utilisation and recent credit inquiries (13% → 28%). Loan amount on its own is almost flat. The groundwork included missingness and leakage audits (e.g. `last_pymnt_d` is missing only for defaulters), engineered burden ratios, WOE/IV, VIF and Spearman correlation.
 
-## Results
+**Models compared on the 2015 out-of-time test set:**
 
-| Metric | Value |
-|---|---|
-| **Best model** | LightGBM (calibrated) |
-| ROC-AUC | **0.7233** |
-| PR-AUC | 0.3839 (1.96× the 19.6% base rate) |
-| KS statistic | **0.3263** (above the 0.30 "usable scorecard" convention) |
-| Brier score, raw → calibrated | 0.2084 → **0.1409** |
-| Decile risk spread (D10 / D1) | **11.5×** |
-| Defaults captured in riskiest 3 deciles | **54.6%** |
-| Out-of-time ROC-AUC | 0.7105 (vs 0.7228 random split — a modest, honest 0.012 degradation) |
+| Model | AUC | Brier | Log loss |
+|---|---:|---:|---:|
+| Contract-aware LightGBM (calibrated) | **0.6856** | 0.1202 | 0.3944 |
+| Borrower features + sub-grade (calibrated) | 0.6843 | **0.1202** | **0.3943** |
+| Lending Club sub-grade benchmark | 0.6784 | 0.1215 | 0.3985 |
+| Borrower-only LightGBM (calibrated) | 0.6653 | 0.1215 | 0.3994 |
+| Linear logistic regression | 0.6529 | 0.1226 | 0.4040 |
 
-**Full model comparison** (test set, LightGBM/XGBoost raw rows at a neutral 0.5 threshold; the calibrated row is the actual deployed policy at its profit-optimal threshold):
+![2015 ROC and calibration](results/figures/03_rq2_modelling/fig22_cell42_2015_out_of_time_roc_and_calibration.png)
 
-| Model | ROC-AUC | PR-AUC | KS | Brier | Precision | Recall | Approval rate |
-|---|---|---|---|---|---|---|---|
-| LightGBM | 0.7234 | 0.3919 | 0.3255 | 0.2084 | 0.326 | 0.655 | 60.7% |
-| **LightGBM (calibrated) — deployed** | **0.7233** | 0.3839 | **0.3263** | **0.1409** | 0.565 | 0.097 | 96.7% |
-| XGBoost | 0.7228 | 0.3911 | 0.3246 | 0.2097 | 0.324 | 0.655 | 60.4% |
-| Logistic regression | 0.7134 | 0.3707 | 0.3122 | 0.2158 | 0.314 | 0.662 | 58.7% |
-| LC `sub_grade` (incumbent) | 0.6867 | 0.3266 | 0.2764 | 0.1468 | 0.385 | 0.002 | 99.9% |
-| Approve everyone | 0.5000 | 0.1961 | 0.0113 | 0.1577 | — | — | 100% |
+- **Feature ablation:** the financial ratios are interpretable but add only about 0.001 AUC, because the trees can rebuild them from their parts. Sub-grade adds about 0.015.
+- **SHAP:** FICO, log income, inquiries, loan-to-income and purpose drive the borrower-only model. Once grade and interest rate are added, FICO's attribution drops by about 70%.
+- **Stability:** 27 of 29 features have CSI < 0.10 between training and 2014, and score PSI is about 0.006.
+- **Calibration:** Platt and intercept recalibration improve log loss, but 2015 defaults are still **underpredicted by about 1.4–1.9 pp**, so the later policy work stress-tests PD.
 
-The deployed policy's low recall/high approval rate isn't a bug — it reflects the profit-optimal answer under the assumed loss economics (see [Business impact](#business-impact-a-profit-optimized-policy)), not a threshold picked for classification metrics.
+<details>
+<summary>SHAP: borrower-only model</summary>
 
-**Risk deciles** — applicants sorted by predicted risk, split into ten equal buckets. A healthy model shows the default rate climbing monotonically from D1 to D10:
+![SHAP beeswarm](results/figures/03_rq2_modelling/fig18_cell39_shap_beeswarm_independent_model.png)
+</details>
 
-| Decile | n | Default rate | Lift vs base rate |
-|---|---|---|---|
-| D1 (safest) | 5,937 | 4.13% | 0.21× |
-| D2 | 5,936 | 6.59% | 0.34× |
-| D3 | 5,936 | 9.79% | 0.50× |
-| D4 | 5,937 | 12.63% | 0.64× |
-| D5 | 5,936 | 15.33% | 0.78× |
-| D6 | 5,936 | 17.99% | 0.92× |
-| D7 | 5,937 | 22.64% | 1.15× |
-| D8 | 5,936 | 26.20% | 1.34× |
-| D9 | 5,936 | 33.22% | 1.69× |
-| D10 (riskiest) | 5,937 | **47.60%** | **2.43×** |
+Report: [`lending_club_rq2_exploratory_findings.md`](reports/lending_club_rq2_exploratory_findings.md), [`lending_club_rq2_machine_learning_final.md`](reports/lending_club_rq2_machine_learning_final.md)
 
-Monotonic across all ten buckets with no inversions — the strongest single piece of evidence that the model's risk ordering is trustworthy.
+## RQ3: Minimising default risk under constraints
 
-## Beating the incumbent: LendingClub's own grades
+Five frozen scores were used to select loans from the 2015 vintage ($3.62B of principal) under three kinds of constraint: **fixed loan count**, **minimum capital deployed** and **maximum portfolio risk appetite**.
 
-The comparison that actually matters commercially isn't against a synthetic baseline — it's against the grading system LendingClub already uses to price loans. The model beats it by a clear margin:
+![Approval volume trade-offs](results/figures/04_rq3_default_min/fig23_cell45_approval_volume_tradeoffs.png)
 
-| Model | ROC-AUC |
-|---|---|
-| LendingClub `sub_grade` | 0.6867 |
-| Logistic regression | 0.7134 |
-| **LightGBM (calibrated)** | **0.7233** (+0.037 over sub_grade) |
+- At equal volume, sorting by PD is provably optimal for expected defaults. Both hybrid models beat the sub-grade at 70, 80, 90 and 95% retention under paired exact binomial tests with Holm correction, but not at 50%.
+- Under a capital constraint, **minimising default count favours large loans**. Minimising expected defaulted principal instead keeps 43k more (smaller) loans and $36M less defaulted principal.
+- **All five models breach a 10% risk appetite** without a buffer, because of under-calibration. A 20% PD stress brings every one of them within the limit, at the cost of lending volume.
 
-**Segment breakdown** (AUC within each slice — checks the model isn't just re-deriving grade):
+Report: [`lending_club_rq3_final.md`](reports/lending_club_rq3_final.md)
 
-| Segment | n | Default rate | ROC-AUC |
-|---|---|---|---|
-| Grade A | 9,666 | 6.2% | 0.661 |
-| Grade B | 17,333 | 12.8% | 0.630 (weakest segment) |
-| Grade C | 15,965 | 21.1% | 0.639 |
-| Grade D | 9,620 | 29.4% | 0.646 |
-| Grade E | 4,566 | 36.1% | 0.646 |
-| Grade F | 1,747 | 42.6% | 0.638 |
-| Term = 36 months | 45,258 | 15.8% | 0.704 |
-| Term = 60 months | 14,106 | 31.9% | 0.678 |
-| Purpose = major_purchase | 1,288 | 16.2% | 0.747 (strongest segment) |
-| Purpose = credit_card | 12,683 | 16.5% | 0.725 |
-| Purpose = debt_consolidation | 35,080 | 20.9% | 0.721 |
-| Purpose = small_business | 830 | 29.5% | 0.675 |
+## RQ4: Expected profit vs risk ranking
 
-AUC *within* a single grade band is naturally lower than the overall 0.72 — this is expected (restriction of range: applicants inside one grade are already pre-selected to be similar in risk), not a sign the model is failing there.
+Each loan's cash flows are rebuilt from the payment data: the accounting identity is checked, exposure and LGD are measured, receipts are discounted at 5% with a 1% upfront cost and a 6-month recovery lag, and payoffs given default or repayment are estimated on the training years. Each loan then gets an **expected profit** and a **break-even PD**.
 
-## Business impact: a profit-optimized policy
+![Fixed-volume policy comparison](results/figures/05_rq4_profit/fig29_cell56_fixed_volume_economic_policy_comparison.png)
 
-Rather than an abstract cost ratio, the decision threshold was chosen from actual loan economics:
+![Capital-profit frontier](results/figures/05_rq4_profit/fig30_cell57_capital_profit_frontier.png)
 
-- **Approve, loan repays** → profit = total scheduled payments − principal
-- **Approve, loan defaults** → loss = principal × loss-given-default (LGD)
-- **Reject** → $0
+- **Estimated profit ≠ realised profit.** The profit policy expects $73M and realises about $7.9M. The gap splits **$34M PD error / $31M payoff error**.
+- **Risk ranking wins at 50–90% retention**, and **profit ranking wins when capital is scarce** (10–40%).
+- A 20% PD stress lifts the profit policy's NPV to $13.9M. Joint risk-and-profit optimisation reaches $14.5M while staying inside its risk limit.
+- Across **12 financial scenarios** (funding rate 3–9%, origination cost, recovery delay, cash-flow timing, PD stress), both policies beat accepting every loan in all 12. Neither policy dominates the other.
 
-At **LGD = 0.6** (a moderate assumption — see [Sensitivity analysis](#sensitivity-analysis) for the full range):
+Report: [`lending_club_rq4_final.md`](reports/lending_club_rq4_final.md)
 
-| Policy | Test-portfolio profit (59,364 loans) |
-|---|---|
-| Approve everyone | $79,823,240 |
-| Best possible `sub_grade`-based cutoff | $79,823,240 *(identical — see note below)* |
-| **Model policy @ threshold 0.480** | **$82,429,549** |
-
-**Uplift: $2,606,309 over both approve-everyone and the best sub_grade policy (~$44 per loan), while approving 96.6% of applicants** and cutting the default rate among approved loans from 19.6% to 18.3%.
-
-> **Why "best sub_grade policy" exactly equals "approve everyone":** this is a real finding, not a bug. At LGD = 0.6, no fixed sub-grade cutoff produces more expected profit than approving everyone — LendingClub's interest-rate pricing already compensates for grade-level risk well enough that grade alone isn't a profitable rejection signal. The gradient-boosted model *does* beat that line, meaning its value comes from finding **risk that grade-based pricing hasn't already priced in** (adverse selection within grade) — a more sophisticated result than simply "higher AUC."
-
-## Sensitivity analysis
-
-Every dollar figure above scales with the LGD assumption, so the policy was re-optimized across LGD = 0.3–0.9 to check the $2.6M figure isn't an artifact of one convenient number:
-
-| LGD | Approval rate | Profit uplift vs approve-all |
-|---|---|---|
-| 0.3 | 100.0% | ~$0.1M |
-| 0.4 | 99.5% | ~$0.3M |
-| 0.5 | 97.2% | ~$0.8M |
-| **0.6 (headline)** | **96.7%** | **$2.6M** |
-| 0.7 | 93.9% | ~$5.4M |
-| 0.8 | 93.0% | ~$8.3M |
-| 0.9 | 86.0% | ~$16.1M |
-
-*(Values above LGD = 0.6 read from the sensitivity chart to 1 decimal place — swap in the exact figures from `reports/lgd_sensitivity.csv` before citing them precisely.)*
-
-Both curves move monotonically in the expected direction: the more expensive a default is, the more valuable it becomes to screen for one, and that value compounds rather than growing linearly. The model adds value across the *entire* plausible range, not just at the specific LGD chosen for the headline number — and LendingClub's own historically low recovery rates on charged-off loans suggest the realistic LGD may sit closer to the 0.7–0.9 end of this range than to 0.6.
-
-## Explainability
-
-**Top features by gain** (LightGBM): `int_rate`, `dti`, `revol_util`, `revol_bal_to_income`, `open_to_total_acc_ratio`, `installment_to_loan`, `annual_inc`, `revol_bal`, `loan_to_income`, `annual_installment_to_income`.
-
-Five of the top ten are the **engineered ratio features** — direct evidence they were worth building rather than relying on raw columns alone.
-
-**SHAP direction** confirms intuitive, defensible relationships: higher interest rate, higher DTI, higher revolving utilization, and higher loan-to-income all push predicted risk up; a 36-month term (vs 60) pushes it down. No counter-intuitive or suspicious feature effects were found.
-
-*(See `reports/figures/feature_importance.png` and `reports/figures/shap_summary.png`.)*
-
-## Engineering notes: bugs found and fixed
-
-Two real defects were caught during development, each of which had silently produced misleading results before the fix:
-
-1. **Threshold invalidated by calibration.** An operating threshold tuned on raw (uncalibrated) probabilities was reused after isotonic calibration rescaled the entire distribution, collapsing recall from 0.75 to 0.15 in an earlier iteration. **Fix:** a threshold is only valid on the probability scale it was optimized for — recompute it after any rescaling. The same bug pattern resurfaced in a comparison table later and was fixed by scoring each probability scale at its own appropriate threshold.
-2. **LightGBM was silently undertrained**, stopping after only 6 boosting iterations in an early run (vs 917 in the final one). Three compounding causes: early stopping watched the default `binary_logloss`, which `scale_pos_weight` distorts; LightGBM kept watching that default metric even when another was supplied; and `subsample=0.8` had **no effect at all**, because LightGBM silently ignores `subsample` unless `subsample_freq > 0`. **Fix:** `eval_metric="average_precision"` + `first_metric_only=True` + `subsample_freq=1`.
-
-Both are documented here because they're easy mistakes to make again, and the before/after numbers (recall 0.75→0.15, LightGBM iterations 6→917) are a useful illustration of why validating intermediate outputs — not just final metrics — matters.
-
-## Limitations
-
-- **Survivorship bias.** The dataset contains only *funded* loans. Applicants LendingClub rejected outright never appear, so the model learns "who defaults among the already-approved," not "who defaults among all applicants." This is the single biggest caveat for any real deployment.
-- **LGD is an assumption, not a measurement.** Every dollar figure in this project scales linearly with it. The *shape* of the profit curve (monotonic, model beats baselines everywhere) is robust; the specific dollar amount at LGD = 0.6 is not.
-- **Modest temporal degradation.** Out-of-time ROC-AUC (0.7105) is meaningfully below the random-split figure (0.7228), meaning some of the random-split performance reflects vintage-specific patterns that don't fully generalize forward.
-- **Fair lending.** `state` is used as a feature, and geography can proxy for protected characteristics. Any real lending use would require disparate-impact testing, and this feature would likely need to be dropped or constrained.
+---
 
 ## Repository structure
 
 ```
-lending-club-risk/
 ├── notebooks/
-│   └── lending_club_default_prediction.ipynb   # full analysis, self-contained
-├── reports/
-│   ├── model_comparison.csv
-│   ├── decile_table.csv
-│   ├── segment_analysis.csv
-│   ├── lgd_sensitivity.csv
-│   ├── results_summary.json
-│   └── figures/
-│       ├── roc_pr_comparison.png
-│       ├── calibration.png
-│       ├── profit_curve.png
-│       ├── risk_deciles.png
-│       ├── feature_importance.png
-│       ├── shap_summary.png
-│       ├── shap_dependence.png
-│       └── lgd_sensitivity.png
-├── models/
-│   ├── preprocessor.joblib
-│   ├── best_model_calibrated.joblib
-│   ├── xgboost_model.joblib
-│   └── lightgbm_model.joblib
-├── PROJECT_DOCUMENTATION.md
-└── README.md
+│   └── all-lending-club-reboot.ipynb   # full analysis, outputs included
+├── reports/                            # stage-by-stage write-ups
+│   ├── lending_club_initial_audit.md
+│   ├── lending_club_underwriting_findings.md
+│   ├── lending_club_rq1_final.md
+│   ├── lending_club_rq2_exploratory_findings.md
+│   ├── lending_club_rq2_machine_learning_final.md
+│   ├── lending_club_rq3_final.md
+│   └── lending_club_rq4_final.md
+├── results/                            # extracted from the notebook
+│   ├── README.md                       # index of every figure and table
+│   ├── figures/<section>/*.png
+│   ├── tables/<section>/*.csv
+│   └── text_outputs/<section>/*.txt
+├── scripts/
+│   └── extract_notebook_outputs.py     # rebuilds results/ from the notebook
+├── data/
+│   ├── README.md                       # where to get the raw data
+│   └── acceptance_sample.parquet       # 300k-row RQ1 sample
+└── requirements.txt
 ```
 
-## How to run
+## Reproducing
 
-1. Download `lending_club_loan_two.csv` from the [source Kaggle notebook](https://www.kaggle.com/code/faressayah/lending-club-loan-defaulters-prediction) (or any LendingClub dataset containing that file).
-2. Open `notebooks/lending_club_default_prediction.ipynb` on Kaggle (it auto-detects the file under `/kaggle/input/`) or locally with the CSV in the working directory.
-3. Run all cells. Everything is self-contained — no external package required.
-4. Outputs land in `reports/` and `models/`; on Kaggle, click **Save Version** to make them downloadable from the Output tab.
+```bash
+pip install -r requirements.txt
+# 1. get the data (see data/README.md) and run the notebook (Kaggle recommended)
+# 2. rebuild results/ from the executed notebook
+python scripts/extract_notebook_outputs.py notebooks/all-lending-club-reboot.ipynb results
+```
 
-## Tech stack
+## Limitations (stated honestly)
 
-Python · pandas · scikit-learn · XGBoost · LightGBM · SHAP · matplotlib / seaborn · (optional: Optuna for hyperparameter tuning)
+- **Accepted loans only.** Rejected applicants have no repayment outcome, and no reject inference is done, so nothing here says how rejected borrowers would have performed.
+- **Retrospective, not point-in-time.** The 2015 test set was looked at during exploration, and labels from 2014 would not all have been mature when 2015 loans were issued.
+- **Reconstructed NPV, not audited investor profit.** Exact payment dates, fees and funding costs are not observed, so the dollar figures are approximations that depend on the scenario.
+- **Greedy constrained solutions** have no optimality certificate. Correlated defaults, concentration and regulatory capital are not modelled.
+- **No fairness audit** has been performed.
 
----
+## License
 
-*Based on the exploratory analysis and problem framing from [faressayah's LendingClub notebook](https://www.kaggle.com/code/faressayah/lending-club-loan-defaulters-prediction) on Kaggle. Data originally from LendingClub.*
+[MIT](LICENSE)

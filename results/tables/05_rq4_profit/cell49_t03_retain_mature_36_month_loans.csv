@@ -1,0 +1,4 @@
+index,Population,Loans,Defaults,Default Rate (%),Loan Amount ($M),Funded Amount ($M),Total Payments ($M)
+0,Training,175426,22157,12.6304,2080.5039,2076.398,2293.8239
+1,Validation,162570,22315,13.7264,2046.0408,2046.0408,2230.0974
+2,Testing,283026,42132,14.8863,3624.3008,3624.3008,3861.7339

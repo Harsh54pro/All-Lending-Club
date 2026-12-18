@@ -1,0 +1,17 @@
+index,Feature,Available
+0,loan_amnt,True
+1,funded_amnt,True
+2,int_rate,True
+3,installment,True
+4,term_months,True
+5,total_pymnt,True
+6,total_rec_prncp,True
+7,total_rec_int,True
+8,total_rec_late_fee,True
+9,recoveries,True
+10,collection_recovery_fee,True
+11,out_prncp,True
+12,last_pymnt_d,True
+13,issue_date,True
+14,issue_year,True
+15,default,True

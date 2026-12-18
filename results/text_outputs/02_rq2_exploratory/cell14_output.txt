@@ -1,0 +1,6 @@
+# notebook cell 14 - 
+
+Loading time: 9.05 seconds
+Observations: 2,260,701
+Features: 151
+Memory usage: 5.62 GB

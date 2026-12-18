@@ -1,0 +1,6 @@
+# notebook cell 16 - Inspect available temporal coverage
+
+Date coverage:
+Loan status counts by vintage:
+Loan status percentages by vintage:
+Outcome resolution by vintage and loan term:

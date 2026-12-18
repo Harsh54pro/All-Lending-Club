@@ -1,0 +1,3 @@
+# notebook cell 53 (Cell 41) - Historical conditional payoff estimation
+
+GLOBAL CONDITIONAL PAYOFF RATIOS

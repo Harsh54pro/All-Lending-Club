@@ -1,0 +1,8 @@
+index,Check,Count
+0,Negative EAD proxy,0
+1,Zero or near-zero EAD proxy,2
+2,Negative net recoveries,0
+3,Negative net principal loss,50
+4,LGD below zero,50
+5,LGD above one,0
+6,EAD ratio above one,0

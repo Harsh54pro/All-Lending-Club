@@ -1,0 +1,5 @@
+# notebook cell 39 (Cell 27) - SHAP analysis
+
+SHAP ANALYSIS: Independent
+
+SHAP ANALYSIS: Contract-Aware

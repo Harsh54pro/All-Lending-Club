@@ -1,0 +1,3 @@
+# notebook cell 43 - Load only if not already available
+
+Portfolio value ($M): 3624.3008

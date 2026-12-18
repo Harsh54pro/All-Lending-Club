@@ -1,0 +1,12 @@
+# notebook cell 35 - 
+
+Training LightGBM: Independent
+[100]	valid_0's binary_logloss: 0.382393
+[200]	valid_0's binary_logloss: 0.380709
+[300]	valid_0's binary_logloss: 0.380277
+[400]	valid_0's binary_logloss: 0.380184
+
+Training LightGBM: Contract-Aware
+[100]	valid_0's binary_logloss: 0.37763
+[200]	valid_0's binary_logloss: 0.376713
+[300]	valid_0's binary_logloss: 0.376534

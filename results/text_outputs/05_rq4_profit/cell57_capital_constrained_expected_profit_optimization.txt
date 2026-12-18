@@ -1,0 +1,7 @@
+# notebook cell 57 (Cell 45) - Capital-constrained expected-profit optimization
+
+COMPARISON AT 60% CAPITAL BUDGET
+
+COMPARISON AT 80% CAPITAL BUDGET
+
+REALIZED ECONOMIC FRONTIER

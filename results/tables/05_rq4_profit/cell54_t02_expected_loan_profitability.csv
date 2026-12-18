@@ -1,0 +1,8 @@
+index,Metric,Accept All,Positive Expected Profit Policy
+0,Total Loans,283026.0,203617.0
+1,Positive Expected Profit Loans,203617.0,203617.0
+2,Approval Rate (%),100.0,71.9429
+3,Total Funded Principal ($M),3624.3008,2770.4836
+4,Expected Profit ($M),58.2232,73.1952
+5,Approx Realized NPV ($M),-7.9343,7.8781
+6,Actual Default Rate (%),14.8863,13.8427

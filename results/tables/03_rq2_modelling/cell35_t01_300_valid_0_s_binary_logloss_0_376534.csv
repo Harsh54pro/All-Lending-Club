@@ -1,0 +1,3 @@
+index,Model,Best Iteration,Training AUC,ROC-AUC,Gini,Average Precision,KS,Brier Score,Log Loss,Predicted PD (%),Observed Default (%),Training Time (sec)
+0,LightGBM — Independent,382,0.717,0.6634,0.3268,0.2258,0.2362,0.1138,0.3801,13.0032,13.7264,13.4966
+1,LightGBM — Contract-Aware,277,0.716,0.6783,0.3567,0.238,0.2616,0.1129,0.3765,12.7029,13.7264,11.8121

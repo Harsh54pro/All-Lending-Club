@@ -1,0 +1,4 @@
+index,Model,ROC-AUC,Gini,Average Precision,KS,Brier Score,Log Loss,Predicted PD (%),Observed Default (%)
+0,Constant Baseline,0.5,0.0,0.1373,0.0,0.1185,0.4005,12.6304,13.7264
+1,Lending Club Sub-grade,0.6593,0.3185,0.2156,0.2365,0.1142,0.3813,13.082,13.7264
+2,Independent Logistic Regression,0.6519,0.3039,0.2171,0.2217,0.1145,0.383,13.1024,13.7264

@@ -1,0 +1,29 @@
+# notebook cell 2 - 
+
+============================================================
+ACCEPTED DATASET
+============================================================
+Total rows: 2260701
+Total columns: 151
+Duplicate rows: 0
+Completely empty rows: 0
+Completely empty columns: ['member_id']
+Constant columns: ['policy_code', 'hardship_type', 'deferral_term', 'hardship_length']
+
+Numerical statistics:
+
+Categorical statistics:
+
+============================================================
+REJECTED DATASET
+============================================================
+Total rows: 27648741
+Total columns: 9
+Duplicate rows: 157954
+Completely empty rows: 0
+Completely empty columns: []
+Constant columns: []
+
+Numerical statistics:
+
+Categorical statistics:

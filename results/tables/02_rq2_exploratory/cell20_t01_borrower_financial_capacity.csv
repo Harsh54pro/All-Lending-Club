@@ -1,0 +1,38 @@
+index,Feature,Category,Available
+0,annual_inc,Financial Capacity,True
+1,dti,Financial Capacity,True
+2,emp_length,Financial Capacity,True
+3,home_ownership,Financial Capacity,True
+4,verification_status,Financial Capacity,True
+5,application_type,Financial Capacity,True
+6,fico_range_low,Creditworthiness,True
+7,fico_range_high,Creditworthiness,True
+8,delinq_2yrs,Creditworthiness,True
+9,inq_last_6mths,Creditworthiness,True
+10,open_acc,Creditworthiness,True
+11,total_acc,Creditworthiness,True
+12,pub_rec,Creditworthiness,True
+13,pub_rec_bankruptcies,Creditworthiness,True
+14,revol_bal,Creditworthiness,True
+15,revol_util,Creditworthiness,True
+16,earliest_cr_line,Creditworthiness,True
+17,mths_since_last_delinq,Creditworthiness,True
+18,mths_since_last_record,Creditworthiness,True
+19,collections_12_mths_ex_med,Creditworthiness,True
+20,acc_now_delinq,Creditworthiness,True
+21,loan_amnt,Loan Characteristics,True
+22,term,Loan Characteristics,True
+23,purpose,Loan Characteristics,True
+24,int_rate,Contract Features,True
+25,installment,Contract Features,True
+26,grade,Contract Features,True
+27,sub_grade,Contract Features,True
+28,funded_amnt,Financial Outcomes,True
+29,total_pymnt,Financial Outcomes,True
+30,total_rec_prncp,Financial Outcomes,True
+31,total_rec_int,Financial Outcomes,True
+32,total_rec_late_fee,Financial Outcomes,True
+33,recoveries,Financial Outcomes,True
+34,collection_recovery_fee,Financial Outcomes,True
+35,out_prncp,Financial Outcomes,True
+36,last_pymnt_d,Financial Outcomes,True

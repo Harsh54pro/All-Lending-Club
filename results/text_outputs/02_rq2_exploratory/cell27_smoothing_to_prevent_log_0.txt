@@ -1,0 +1,11 @@
+# notebook cell 27 - Smoothing to prevent log(0)
+
+WOE TABLE: sub_grade
+
+WOE TABLE: grade
+
+WOE TABLE: term_months
+
+WOE TABLE: fico
+
+WOE TABLE: loan_to_income

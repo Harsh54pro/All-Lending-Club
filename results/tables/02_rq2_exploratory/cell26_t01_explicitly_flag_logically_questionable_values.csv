@@ -1,0 +1,5 @@
+index,Issue,Count,Default Rate (%)
+0,nonpositive_income,2,50.0
+1,negative_dti,0,
+2,negative_credit_history,0,
+3,inconsistent_account_ratio,2,0.0

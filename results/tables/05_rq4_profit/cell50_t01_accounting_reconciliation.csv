@@ -1,0 +1,4 @@
+index,Reconstruction,Mean Difference ($),Median Difference ($),Mean Absolute Error ($),P99 Absolute Error ($),Within $1 (%),Within $10 (%)
+0,payment_without_recoveries,126.1264,0.0,126.1278,2728.4618,89.2976,89.8139
+1,payment_with_recoveries,0.0,0.0,0.0015,0.0049,100.0,100.0
+2,payment_net_collection_fee,20.3642,0.0,20.3657,470.5442,89.9743,91.0082

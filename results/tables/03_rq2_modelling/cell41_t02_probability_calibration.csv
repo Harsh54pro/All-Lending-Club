@@ -1,0 +1,4 @@
+index,Model,Calibration,ROC-AUC,Gini,Average Precision,KS,Brier Score,Log Loss,Predicted PD (%),Observed Default (%)
+10,Independent + Sub-grade,Platt,0.68186,0.36372,0.24529,0.26516,0.11529,0.38187,13.44224,14.1257
+6,Contract-Aware LightGBM,Platt,0.68214,0.36428,0.24549,0.26663,0.11529,0.38188,13.29892,14.1257
+1,Independent LightGBM,Intercept,0.66554,0.33107,0.23303,0.23772,0.11634,0.38626,13.41578,14.1257

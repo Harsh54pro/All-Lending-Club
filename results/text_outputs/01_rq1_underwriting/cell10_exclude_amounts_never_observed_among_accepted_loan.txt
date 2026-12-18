@@ -1,0 +1,58 @@
+# notebook cell 10 - Exclude amounts never observed among accepted loans
+
+Generalized Linear Model Regression Results                  
+==============================================================================
+Dep. Variable:               accepted   No. Observations:               298621
+Model:                            GLM   Df Residuals:                298580.00
+Model Family:                Binomial   Df Model:                           40
+Link Function:                  Logit   Scale:                          1.0000
+Method:                          IRLS   Log-Likelihood:                -37555.
+Date:                Thu, 17 Dec 2026   Deviance:                       75110.
+Time:                        05:54:46   Pearson chi2:                 3.11e+05
+No. Iterations:                    28   Pseudo R-squ. (CS):             0.2492
+Covariance Type:                  HC0                                         
+===================================================================================================================================================
+                                                                                      coef    std err          z      P>|z|      [0.025      0.975]
+---------------------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                                          -0.8244      0.538     -1.532      0.126      -1.879       0.230
+C(amount_band, Treatment(reference='[15000.0, 20000.0)'))[T.[10000.0, 15000.0)]    -0.1946      0.034     -5.674      0.000      -0.262      -0.127
+C(amount_band, Treatment(reference='[15000.0, 20000.0)'))[T.[20000.0, 25000.0)]    -0.2333      0.040     -5.792      0.000      -0.312      -0.154
+C(amount_band, Treatment(reference='[15000.0, 20000.0)'))[T.[25000.0, 35000.0)]    -0.3847      0.041     -9.361      0.000      -0.465      -0.304
+C(amount_band, Treatment(reference='[15000.0, 20000.0)'))[T.[35000.0, 40001.0)]    -0.8961      0.048    -18.718      0.000      -0.990      -0.802
+C(amount_band, Treatment(reference='[15000.0, 20000.0)'))[T.[500.0, 5000.0)]       -1.1741      0.037    -31.588      0.000      -1.247      -1.101
+C(amount_band, Treatment(reference='[15000.0, 20000.0)'))[T.[5000.0, 10000.0)]     -0.3326      0.034     -9.871      0.000      -0.399      -0.267
+C(dti_band, Treatment(reference='[15.0, 20.0)'))[T.Missing]                        31.0898      0.394     78.829      0.000      30.317      31.863
+C(dti_band, Treatment(reference='[15.0, 20.0)'))[T.[-inf, 0.0)]                   -26.6995      0.043   -626.925      0.000     -26.783     -26.616
+C(dti_band, Treatment(reference='[15.0, 20.0)'))[T.[0.0, 5.0)]                     -1.4113      0.040    -34.886      0.000      -1.491      -1.332
+C(dti_band, Treatment(reference='[15.0, 20.0)'))[T.[10.0, 15.0)]                   -0.0860      0.032     -2.664      0.008      -0.149      -0.023
+C(dti_band, Treatment(reference='[15.0, 20.0)'))[T.[100.0, inf)]                   -4.4762      0.196    -22.785      0.000      -4.861      -4.091
+C(dti_band, Treatment(reference='[15.0, 20.0)'))[T.[20.0, 25.0)]                    0.0218      0.033      0.660      0.510      -0.043       0.087
+C(dti_band, Treatment(reference='[15.0, 20.0)'))[T.[25.0, 30.0)]                   -0.1285      0.036     -3.579      0.000      -0.199      -0.058
+C(dti_band, Treatment(reference='[15.0, 20.0)'))[T.[30.0, 35.0)]                   -0.3834      0.041     -9.371      0.000      -0.464      -0.303
+C(dti_band, Treatment(reference='[15.0, 20.0)'))[T.[35.0, 40.0)]                   -1.0514      0.055    -19.226      0.000      -1.159      -0.944
+C(dti_band, Treatment(reference='[15.0, 20.0)'))[T.[40.0, 50.0)]                   -2.1589      0.091    -23.811      0.000      -2.337      -1.981
+C(dti_band, Treatment(reference='[15.0, 20.0)'))[T.[5.0, 10.0)]                    -0.4132      0.035    -11.725      0.000      -0.482      -0.344
+C(dti_band, Treatment(reference='[15.0, 20.0)'))[T.[50.0, 100.0)]                  -2.1398      0.098    -21.945      0.000      -2.331      -1.949
+C(employment, Treatment(reference='10+ years'))[T.1 year]                          -0.7953      0.041    -19.375      0.000      -0.876      -0.715
+C(employment, Treatment(reference='10+ years'))[T.2 years]                         -0.3839      0.041     -9.419      0.000      -0.464      -0.304
+C(employment, Treatment(reference='10+ years'))[T.3 years]                         -0.3930      0.042     -9.352      0.000      -0.475      -0.311
+C(employment, Treatment(reference='10+ years'))[T.4 years]                         -0.3636      0.048     -7.549      0.000      -0.458      -0.269
+C(employment, Treatment(reference='10+ years'))[T.5 years]                         -3.0802      0.037    -83.440      0.000      -3.153      -3.008
+C(employment, Treatment(reference='10+ years'))[T.6 years]                         -0.1580      0.060     -2.652      0.008      -0.275      -0.041
+C(employment, Treatment(reference='10+ years'))[T.7 years]                          0.0394      0.064      0.612      0.541      -0.087       0.166
+C(employment, Treatment(reference='10+ years'))[T.8 years]                         -0.2739      0.061     -4.482      0.000      -0.394      -0.154
+C(employment, Treatment(reference='10+ years'))[T.9 years]                         -0.0734      0.066     -1.112      0.266      -0.203       0.056
+C(employment, Treatment(reference='10+ years'))[T.< 1 year]                        -5.0649      0.032   -157.400      0.000      -5.128      -5.002
+C(employment, Treatment(reference='10+ years'))[T.Missing]                         -2.1411      0.037    -58.122      0.000      -2.213      -2.069
+C(year)[T.2008]                                                                     0.3629      0.595      0.610      0.542      -0.803       1.529
+C(year)[T.2009]                                                                     0.3795      0.560      0.677      0.498      -0.719       1.478
+C(year)[T.2010]                                                                     1.2139      0.552      2.199      0.028       0.132       2.296
+C(year)[T.2011]                                                                     1.6749      0.547      3.060      0.002       0.602       2.748
+C(year)[T.2012]                                                                     2.2879      0.542      4.217      0.000       1.225       3.351
+C(year)[T.2013]                                                                     2.3212      0.539      4.308      0.000       1.265       3.377
+C(year)[T.2014]                                                                     2.4765      0.538      4.605      0.000       1.423       3.531
+C(year)[T.2015]                                                                     2.6625      0.537      4.955      0.000       1.609       3.716
+C(year)[T.2016]                                                                     2.1450      0.537      3.993      0.000       1.092       3.198
+C(year)[T.2017]                                                                     1.9666      0.537      3.662      0.000       0.914       3.019
+C(year)[T.2018]                                                                     2.0225      0.537      3.766      0.000       0.970       3.075
+===================================================================================================================================================

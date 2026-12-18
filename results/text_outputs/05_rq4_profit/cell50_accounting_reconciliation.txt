@@ -1,0 +1,6 @@
+# notebook cell 50 (Cell 38) - Accounting reconciliation
+
+FUNDING RECONCILIATION
+Loans with funding differences: 873
+Aggregate difference ($): 4105925.0
+Maximum absolute difference ($): 21025.0

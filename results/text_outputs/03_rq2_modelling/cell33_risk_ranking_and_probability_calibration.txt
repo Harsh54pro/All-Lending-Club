@@ -1,0 +1,9 @@
+# notebook cell 33 (Cell 21) - Risk ranking and probability calibration
+
+LENDING CLUB SUB-GRADE
+
+LINEAR LOGISTIC
+
+QUADRATIC LOGISTIC
+
+INTERACTION LOGISTIC

@@ -1,0 +1,4 @@
+# notebook cell 28 - Training-only complete cases for preliminary VIF
+
+Complete-case observations: 229158
+Complete-case coverage (%): 99.329

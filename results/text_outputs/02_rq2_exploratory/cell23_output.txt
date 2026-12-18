@@ -1,0 +1,13 @@
+# notebook cell 23 - 
+
+FICO_RANGE_LOW
+
+DTI
+
+ANNUAL_INC
+
+REVOL_UTIL
+
+INQ_LAST_6MTHS
+
+LOAN_AMNT

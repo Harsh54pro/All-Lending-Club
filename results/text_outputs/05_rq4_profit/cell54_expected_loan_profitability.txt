@@ -1,0 +1,5 @@
+# notebook cell 54 (Cell 42) - Expected loan profitability
+
+Loans with G <= B: 0
+Negative break-even PD: 0
+Break-even PD above 100%: 0

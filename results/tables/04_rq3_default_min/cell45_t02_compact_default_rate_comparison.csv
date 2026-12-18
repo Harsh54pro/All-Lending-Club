@@ -1,0 +1,56 @@
+index,Model,Approval Rate (%),Predicted PD (%),Observed PD (%),PD Underestimation (pp)
+0,Lending Club Sub-grade,10.0,3.821,3.519,-0.301
+1,Lending Club Sub-grade,20.0,5.125,4.894,-0.232
+2,Lending Club Sub-grade,30.0,6.113,6.056,-0.057
+3,Lending Club Sub-grade,40.0,6.978,7.203,0.226
+4,Lending Club Sub-grade,50.0,7.836,8.256,0.419
+5,Lending Club Sub-grade,60.0,8.762,9.491,0.729
+6,Lending Club Sub-grade,70.0,9.594,10.648,1.054
+7,Lending Club Sub-grade,80.0,10.552,11.928,1.377
+8,Lending Club Sub-grade,90.0,11.481,13.175,1.694
+9,Lending Club Sub-grade,95.0,11.955,13.961,2.006
+10,Lending Club Sub-grade,100.0,12.52,14.886,2.366
+11,Linear Logistic,10.0,4.09,4.247,0.158
+12,Linear Logistic,20.0,5.353,6.058,0.705
+13,Linear Logistic,30.0,6.323,7.271,0.948
+14,Linear Logistic,40.0,7.167,8.367,1.2
+15,Linear Logistic,50.0,7.951,9.344,1.393
+16,Linear Logistic,60.0,8.717,10.307,1.59
+17,Linear Logistic,70.0,9.503,11.286,1.783
+18,Linear Logistic,80.0,10.346,12.329,1.984
+19,Linear Logistic,90.0,11.318,13.423,2.105
+20,Linear Logistic,95.0,11.914,14.093,2.179
+21,Linear Logistic,100.0,12.782,14.886,2.105
+22,Independent LightGBM — Calibrated,10.0,3.932,3.777,-0.155
+23,Independent LightGBM — Calibrated,20.0,5.151,5.379,0.229
+24,Independent LightGBM — Calibrated,30.0,6.136,6.618,0.482
+25,Independent LightGBM — Calibrated,40.0,7.035,7.775,0.74
+26,Independent LightGBM — Calibrated,50.0,7.907,8.878,0.971
+27,Independent LightGBM — Calibrated,60.0,8.788,9.937,1.148
+28,Independent LightGBM — Calibrated,70.0,9.708,10.993,1.286
+29,Independent LightGBM — Calibrated,80.0,10.704,12.122,1.419
+30,Independent LightGBM — Calibrated,90.0,11.845,13.323,1.478
+31,Independent LightGBM — Calibrated,95.0,12.525,14.009,1.484
+32,Independent LightGBM — Calibrated,100.0,13.44,14.886,1.446
+33,Independent + Sub-grade — Calibrated,10.0,3.438,3.056,-0.382
+34,Independent + Sub-grade — Calibrated,20.0,4.564,4.561,-0.002
+35,Independent + Sub-grade — Calibrated,30.0,5.527,5.839,0.312
+36,Independent + Sub-grade — Calibrated,40.0,6.431,7.078,0.647
+37,Independent + Sub-grade — Calibrated,50.0,7.328,8.255,0.927
+38,Independent + Sub-grade — Calibrated,60.0,8.248,9.337,1.09
+39,Independent + Sub-grade — Calibrated,70.0,9.223,10.452,1.23
+40,Independent + Sub-grade — Calibrated,80.0,10.295,11.692,1.397
+41,Independent + Sub-grade — Calibrated,90.0,11.546,13.069,1.523
+42,Independent + Sub-grade — Calibrated,95.0,12.299,13.892,1.593
+43,Independent + Sub-grade — Calibrated,100.0,13.296,14.886,1.591
+44,Contract-Aware LightGBM — Calibrated,10.0,3.208,3.24,0.032
+45,Contract-Aware LightGBM — Calibrated,20.0,4.14,4.62,0.48
+46,Contract-Aware LightGBM — Calibrated,30.0,5.068,5.861,0.793
+47,Contract-Aware LightGBM — Calibrated,40.0,5.99,6.961,0.971
+48,Contract-Aware LightGBM — Calibrated,50.0,6.922,8.157,1.235
+49,Contract-Aware LightGBM — Calibrated,60.0,7.883,9.244,1.361
+50,Contract-Aware LightGBM — Calibrated,70.0,8.899,10.398,1.499
+51,Contract-Aware LightGBM — Calibrated,80.0,9.998,11.678,1.68
+52,Contract-Aware LightGBM — Calibrated,90.0,11.254,13.082,1.827
+53,Contract-Aware LightGBM — Calibrated,95.0,12.007,13.887,1.88
+54,Contract-Aware LightGBM — Calibrated,100.0,13.009,14.886,1.877

@@ -1,0 +1,6 @@
+index,Model,Loans,Expected Defaults,Actual Defaults,Predicted PD (%),Actual PD (%),Minimum PD (%),Maximum PD (%)
+0,Lending Club Sub-grade,283026,35435.6506,42132,12.5203,14.8863,2.993,37.6543
+1,Linear Logistic,283026,36175.207,42132,12.7816,14.8863,0.6602,99.9989
+2,Independent LightGBM — Calibrated,283026,38040.0438,42132,13.4405,14.8863,0.8932,58.934
+3,Independent + Sub-grade — Calibrated,283026,37630.0317,42132,13.2956,14.8863,0.9313,61.9418
+4,Contract-Aware LightGBM — Calibrated,283026,36819.7947,42132,13.0093,14.8863,0.8814,60.9968

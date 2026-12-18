@@ -1,0 +1,14 @@
+index,Lower Bound,Upper Bound,Median
+fico,,,697.0
+log_income,,,11.0021
+dti,,,15.73
+loan_to_income,0.0192,0.4781,0.1793
+revol_balance_to_income,0.0,1.0007,0.1916
+revol_util,,,57.9
+credit_history_years,,,13.5825
+inq_last_6mths,,,0.0
+delinq_2yrs,,,0.0
+open_acc,,,10.0
+total_acc,,,22.0
+pub_rec,,,0.0
+pub_rec_bankruptcies,,,0.0

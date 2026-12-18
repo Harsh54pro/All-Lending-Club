@@ -1,0 +1,6 @@
+index,Model,Approval Rate (%),Approved Loans,Rejected Loans,Expected Defaults,Actual Defaults,Predicted PD (%),Observed PD (%),Default Rate Reduction (%),Historical Defaults Excluded,Share of Defaults Excluded (%),Good Loans Excluded,Capital Deployed ($M),Capital Retained (%)
+51,Contract-Aware LightGBM — Calibrated,80.0,226420,56606,22636.708,26441,9.998,11.678,21.553,15691,37.242,40915,2967.01,81.864
+40,Independent + Sub-grade — Calibrated,80.0,226420,56606,23309.428,26473,10.295,11.692,21.458,15659,37.167,40947,2959.371,81.654
+7,Lending Club Sub-grade,80.0,226420,56606,23891.016,27008,10.552,11.928,19.871,15124,35.897,41482,2924.714,80.697
+29,Independent LightGBM — Calibrated,80.0,226420,56606,24234.868,27447,10.704,12.122,18.568,14685,34.855,41921,2958.034,81.617
+18,Linear Logistic,80.0,226420,56606,23424.282,27916,10.346,12.329,17.177,14216,33.742,42390,2990.189,82.504

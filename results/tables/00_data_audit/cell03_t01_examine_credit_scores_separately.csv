@@ -1,0 +1,9 @@
+index,Accepted Feature,Rejected Feature,Accepted Missing %,Rejected Missing %,Accepted Unique,Rejected Unique,Accepted Sample,Rejected Sample
+0,loan_amnt,Amount Requested,0.0015,0.0,1572,3640,"[3600.0, 24700.0, 20000.0]","[1000.0, 1000.0, 11000.0]"
+1,issue_d,Application Date,0.0015,0.0,139,4238,"[Dec-2015, Dec-2015, Dec-2015]","[2007-05-26, 2007-05-26, 2007-05-27]"
+2,title,Loan Title,1.0333,0.0047,63154,73927,"[Debt consolidation, Business, Debt consolidat...","[Wedding Covered but No Honeymoon, Consolidati..."
+3,dti,Debt-To-Income Ratio,0.0771,0.0,10845,126145,"[5.91, 16.06, 10.78]","[10%, 10%, 10%]"
+4,zip_code,Zip Code,0.0015,0.0011,956,1001,"[190xx, 577xx, 605xx]","[481xx, 010xx, 212xx]"
+5,addr_state,State,0.0015,0.0001,51,51,"[PA, SD, IL]","[NM, MA, MD]"
+6,emp_length,Employment Length,6.4998,3.4409,11,11,"[10+ years, 10+ years, 10+ years]","[4 years, < 1 year, 1 year]"
+7,policy_code,Policy Code,0.0015,0.0033,1,2,"[1.0, 1.0, 1.0]","[0.0, 0.0, 0.0]"

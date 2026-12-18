@@ -1,0 +1,5 @@
+index,Policy,Loans Retained,Approval Rate (%),Capital Deployed ($M),Actual Defaults,Observed Default Rate (%),Expected Profit ($M),Approx Realized NPV ($M),Expected NPV Return (%),Realized NPV Return (%),NPV Improvement vs Accept All ($M)
+18,Risk Minimization,203617,71.9429,2712.501,21629,10.6224,55.4417,14.8204,2.0439,0.5464,22.7547
+40,Expected Return,203617,71.9429,2770.4836,28186,13.8427,73.1952,7.8781,2.642,0.2844,15.8124
+29,Expected Profit,203617,71.9429,2770.4836,28186,13.8427,73.1952,7.8781,2.642,0.2844,15.8124
+7,LC Sub-grade,203617,71.9429,2653.223,22186,10.8959,39.4566,7.049,1.4871,0.2657,14.9833

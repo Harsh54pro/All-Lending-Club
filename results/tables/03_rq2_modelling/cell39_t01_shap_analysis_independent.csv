@@ -1,0 +1,24 @@
+index,Feature,Mean Absolute SHAP,Importance Share (%)
+0,fico,0.3038,19.9752
+1,log_income,0.1832,12.0458
+9,inq_last_6mths,0.1475,9.7025
+4,loan_to_income,0.1163,7.6487
+22,purpose,0.0998,6.5656
+2,dti,0.0897,5.9009
+7,revol_util,0.0781,5.1373
+21,home_ownership,0.0724,4.7582
+5,revol_balance_to_income,0.0601,3.9551
+16,mths_since_last_delinq,0.058,3.8149
+13,open_account_ratio,0.0574,3.777
+20,emp_length,0.0498,3.2737
+11,open_acc,0.0432,2.8387
+6,revol_bal,0.041,2.6987
+3,loan_amnt,0.0399,2.6225
+8,credit_history_years,0.036,2.3696
+17,mths_since_last_record,0.021,1.3804
+12,total_acc,0.0137,0.9006
+15,pub_rec_bankruptcies,0.0047,0.3107
+14,pub_rec,0.0042,0.2751
+10,delinq_2yrs,0.0007,0.0487
+18,collections_12_mths_ex_med,0.0,0.0
+19,acc_now_delinq,0.0,0.0

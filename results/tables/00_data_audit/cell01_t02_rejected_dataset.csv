@@ -1,0 +1,10 @@
+index,Data Type,Non-Null Count,Missing Count,Missing %,Unique Count,Sample Values
+Amount Requested,float64,27648741,0,0.0,3640,"[1000.0, 1000.0, 11000.0, 6000.0, 1500.0]"
+Application Date,object,27648741,0,0.0,4238,"[2007-05-26, 2007-05-26, 2007-05-27, 2007-05-2..."
+Loan Title,object,27647436,1305,0.0,73927,"[Wedding Covered but No Honeymoon, Consolidati..."
+Risk_Score,float64,9151111,18497630,66.9,692,"[693.0, 703.0, 715.0, 698.0, 509.0]"
+Debt-To-Income Ratio,object,27648741,0,0.0,126145,"[10%, 10%, 10%, 38.64%, 9.43%]"
+Zip Code,object,27648448,293,0.0,1001,"[481xx, 010xx, 212xx, 017xx, 209xx]"
+State,object,27648719,22,0.0,51,"[NM, MA, MD, MA, MD]"
+Employment Length,object,26697386,951355,3.44,11,"[4 years, < 1 year, 1 year, < 1 year, < 1 year]"
+Policy Code,float64,27647823,918,0.0,2,"[0.0, 0.0, 0.0, 0.0, 0.0]"

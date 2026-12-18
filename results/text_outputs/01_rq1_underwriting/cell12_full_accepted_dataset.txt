@@ -1,0 +1,4 @@
+# notebook cell 12 - Full accepted dataset
+
+accepted.parquet: 334.28 MB
+acceptance_sample.parquet: 1.22 MB

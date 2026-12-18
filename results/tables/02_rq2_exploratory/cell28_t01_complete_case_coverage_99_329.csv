@@ -1,0 +1,15 @@
+index,Feature,VIF,Tolerance
+11,total_acc,2.1581,0.4634
+13,pub_rec_bankruptcies,2.1034,0.4754
+10,open_acc,2.0847,0.4797
+12,pub_rec,2.0552,0.4866
+6,revol_util,1.8904,0.529
+1,fico,1.7507,0.5712
+2,log_income,1.6319,0.6128
+3,dti,1.4616,0.6842
+4,loan_to_income,1.4425,0.6932
+5,revol_balance_to_income,1.409,0.7097
+7,credit_history_years,1.2448,0.8033
+14,term_months,1.2105,0.8261
+9,delinq_2yrs,1.1033,0.9064
+8,inq_last_6mths,1.0514,0.9511

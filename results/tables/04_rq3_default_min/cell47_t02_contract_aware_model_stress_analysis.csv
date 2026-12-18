@@ -1,0 +1,16 @@
+index,Model,Risk Appetite (%),PD Stress Multiplier,Approved Loans,Approval Rate (%),Stressed Expected PD (%),Original Predicted PD (%),Observed Default Rate (%),Capital Deployed ($M),Risk Appetite Breached
+60,Contract-Aware LightGBM — Calibrated,5.0,1.0,82830,29.2659,5.0,5.0,5.7769,1242.7791,True
+61,Contract-Aware LightGBM — Calibrated,7.5,1.0,158714,56.0775,7.5,7.5,8.8177,2191.6694,True
+62,Contract-Aware LightGBM — Calibrated,10.0,1.0,226477,80.0199,10.0,10.0,11.682,2967.6494,True
+63,Contract-Aware LightGBM — Calibrated,12.5,1.0,276704,97.7663,12.5,12.5,14.3948,3549.7926,True
+64,Contract-Aware LightGBM — Calibrated,15.0,1.0,283026,100.0,13.0093,13.0093,14.8863,3624.3008,False
+65,Contract-Aware LightGBM — Calibrated,5.0,1.1,68981,24.3727,5.0,4.5454,5.1449,1057.5055,True
+66,Contract-Aware LightGBM — Calibrated,7.5,1.1,138404,48.9015,7.5,6.8182,8.0113,1943.6942,True
+67,Contract-Aware LightGBM — Calibrated,10.0,1.1,203252,71.8139,10.0,9.0909,10.6119,2708.0843,True
+68,Contract-Aware LightGBM — Calibrated,12.5,1.1,256926,90.7782,12.5,11.3636,13.203,3311.6107,True
+69,Contract-Aware LightGBM — Calibrated,15.0,1.1,283026,100.0,14.3103,13.0093,14.8863,3624.3008,False
+70,Contract-Aware LightGBM — Calibrated,5.0,1.2,57423,20.2889,5.0,4.1666,4.6723,896.6218,False
+71,Contract-Aware LightGBM — Calibrated,7.5,1.2,121157,42.8077,7.5,6.25,7.3021,1729.3188,False
+72,Contract-Aware LightGBM — Calibrated,10.0,1.2,182580,64.51,10.0,8.3333,9.7617,2472.2281,False
+73,Contract-Aware LightGBM — Calibrated,12.5,1.2,236420,83.533,12.5,10.4166,12.1631,3077.4218,False
+74,Contract-Aware LightGBM — Calibrated,15.0,1.2,276704,97.7663,15.0,12.5,14.3948,3549.7926,False

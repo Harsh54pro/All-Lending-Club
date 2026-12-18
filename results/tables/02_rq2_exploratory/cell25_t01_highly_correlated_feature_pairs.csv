@@ -1,0 +1,8 @@
+index,Feature 1,Feature 2,Correlation,Absolute Correlation
+90,fico_range_high,fico,1.0,1.0
+75,fico_range_low,fico,1.0,1.0
+74,fico_range_low,fico_range_high,1.0,1.0
+8,loan_amnt,installment,0.978,0.978
+195,loan_to_income,payment_to_income,0.9736,0.9736
+70,dti,combined_debt_burden,0.9138,0.9138
+20,annual_inc,log_income,0.7027,0.7027

@@ -1,0 +1,5 @@
+index,Policy,Capital Budget (%),Budget ($M),Capital Deployed ($M),Capital Utilization (%),Unused Capital ($M),Loans Approved,Approval Rate (%),Observed Default Rate (%),Expected Profit ($M),Approx Realized NPV ($M),Expected Return (%),Realized Return (%)
+21,Risk Minimization,60.0,2174.5805,2174.5801,100.0,0.0004,157300,55.5779,8.7597,41.9298,13.101,1.9282,0.6025
+23,Expected Return,60.0,2174.5805,2174.58,100.0,0.0005,156523,55.3034,14.3717,69.8907,10.1963,3.214,0.4689
+22,Expected Profit,60.0,2174.5805,2174.5802,100.0,0.0003,134287,47.4469,14.2061,68.4838,9.432,3.1493,0.4337
+20,LC Sub-grade,60.0,2174.5805,2174.58,100.0,0.0005,162851,57.5392,9.1298,24.9109,7.0349,1.1456,0.3235

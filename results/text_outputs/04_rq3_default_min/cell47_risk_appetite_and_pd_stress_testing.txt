@@ -1,0 +1,5 @@
+# notebook cell 47 (Cell 35) - Risk appetite and PD stress testing
+
+10% PORTFOLIO DEFAULT RISK APPETITE
+
+CONTRACT-AWARE MODEL: STRESS ANALYSIS

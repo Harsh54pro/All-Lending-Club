@@ -1,0 +1,5 @@
+# notebook cell 52 (Cell 40) - Approximate discounted cash-flow economics
+
+Missing payment dates: 489
+Negative elapsed months: 0
+Elapsed months above 36: 49389

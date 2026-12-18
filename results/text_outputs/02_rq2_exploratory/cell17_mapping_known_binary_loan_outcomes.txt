@@ -1,0 +1,4 @@
+# notebook cell 17 - Mapping known binary loan outcomes
+
+Target distribution:
+Default rate among known binary outcomes: 19.9807 %

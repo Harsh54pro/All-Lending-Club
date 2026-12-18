@@ -1,0 +1,5 @@
+index,Challenger,Approval Rate (%),Benchmark Defaults,Challenger Defaults,Additional Defaults Excluded,Relative Default Reduction (%),CI Lower,CI Upper,Defaults Removed by Challenger,Defaults Introduced by Challenger,Loans Selected Differently,Paired P-value,Adjusted P-value
+8,Linear Logistic,80.0,27008,27916,-908,-3.36197,-1139.0,-684.0,6251,7159,60920,0.0,0.0
+9,Independent LightGBM — Calibrated,80.0,27008,27447,-439,-1.62544,-666.0,-214.0,6389,6828,60216,0.00014,0.00125
+10,Independent + Sub-grade — Calibrated,80.0,27008,26473,535,1.98089,344.0,723.0,4900,4365,42328,0.0,0.0
+11,Contract-Aware LightGBM — Calibrated,80.0,27008,26441,567,2.09938,381.0,752.0,4753,4186,40748,0.0,0.0

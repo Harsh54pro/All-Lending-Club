@@ -1,0 +1,4 @@
+# notebook cell 34 - Maintain the same population for fair comparison
+
+Independent features: 23
+Contract-aware features: 29

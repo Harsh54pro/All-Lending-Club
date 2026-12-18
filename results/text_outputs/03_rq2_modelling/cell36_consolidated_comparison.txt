@@ -1,0 +1,16 @@
+# notebook cell 36 - Consolidated comparison
+
+Training XGBoost: Independent
+[0]	validation_0-logloss:0.39973
+[100]	validation_0-logloss:0.38216
+[200]	validation_0-logloss:0.38062
+[300]	validation_0-logloss:0.38029
+[400]	validation_0-logloss:0.38022
+[474]	validation_0-logloss:0.38028
+
+Training XGBoost: Contract-Aware
+[0]	validation_0-logloss:0.39931
+[100]	validation_0-logloss:0.37763
+[200]	validation_0-logloss:0.37677
+[300]	validation_0-logloss:0.37673
+[383]	validation_0-logloss:0.37685

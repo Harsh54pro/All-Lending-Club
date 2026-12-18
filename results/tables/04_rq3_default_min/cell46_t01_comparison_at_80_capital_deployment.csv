@@ -1,0 +1,11 @@
+index,Model,Objective,Capital Target (%),Capital Retained (%),Capital Overshoot ($),Loans Approved,Approval Rate (%),Capital Deployed ($M),Average Loan Amount ($),Expected Defaults,Actual Defaults,Observed Default Rate (%),Expected Defaulted Principal ($M),Observed Defaulted Principal ($M),Capital-Weighted Default Rate (%)
+76,Contract-Aware LightGBM — Calibrated,Minimize Expected Defaulted Principal,80.0,80.0002,8135.0,220271,77.8271,2899.4488,13163.0981,21474.7181,25052,11.3733,267.4055,321.5846,11.0912
+60,Independent + Sub-grade — Calibrated,Minimize Expected Defaulted Principal,80.0,80.0002,8435.0,221133,78.1317,2899.4491,13111.7883,22299.9413,25299,11.4406,278.6184,322.5835,11.1257
+28,Linear Logistic,Minimize Expected Defaulted Principal,80.0,80.0006,20060.0,218796,77.306,2899.4607,13251.8908,22119.6606,26350,12.0432,283.8629,342.9541,11.8282
+44,Independent LightGBM — Calibrated,Minimize Expected Defaulted Principal,80.0,80.0004,14185.0,221363,78.213,2899.4548,13098.1909,23282.3377,26397,11.9248,295.9117,335.1099,11.5577
+12,Lending Club Sub-grade,Minimize Expected Defaulted Principal,80.0,80.0001,4310.0,224294,79.2485,2899.445,12926.984,23517.0403,26532,11.8291,294.4554,328.0644,11.3147
+68,Contract-Aware LightGBM — Calibrated,Minimize Expected Defaults,80.0,80.0002,8410.0,176903,62.5042,2899.449,16390.0502,16931.2658,20259,11.452,295.4295,357.9862,12.3467
+52,Independent + Sub-grade — Calibrated,Minimize Expected Defaults,80.0,80.0001,2460.0,176546,62.378,2899.4431,16423.1594,17633.3063,20274,11.4837,308.0144,358.4572,12.363
+4,Lending Club Sub-grade,Minimize Expected Defaults,80.0,80.0,1410.0,172100,60.8071,2899.442,16847.4262,17667.323,20534,11.9314,320.3969,370.045,12.7626
+36,Independent LightGBM — Calibrated,Minimize Expected Defaults,80.0,80.0,760.0,175517,62.0144,2899.4414,16519.4334,18476.7731,20984,11.9555,324.723,368.3374,12.7037
+20,Linear Logistic,Minimize Expected Defaults,80.0,80.0,1485.0,173928,61.453,2899.4421,16670.3586,17823.4501,21151,12.1608,308.1764,372.4486,12.8455

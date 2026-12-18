@@ -1,0 +1,4 @@
+# notebook cell 24 - Valid income denominator
+
+Negative credit history: 0
+Open-account ratios above 1: 2

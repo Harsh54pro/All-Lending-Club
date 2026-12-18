@@ -1,0 +1,15 @@
+# notebook cell 9 - Sampling weights restore original class proportions
+
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 300000 entries, 0 to 299999
+Data columns (total 6 columns):
+ #   Column       Non-Null Count   Dtype  
+---  ------       --------------   -----  
+ 0   loan_amount  299996 non-null  float64
+ 1   dti          299916 non-null  float64
+ 2   employment   286679 non-null  object 
+ 3   year         299996 non-null  float64
+ 4   accepted     300000 non-null  int64  
+ 5   weight       300000 non-null  float64
+dtypes: float64(4), int64(1), object(1)
+memory usage: 13.7+ MB

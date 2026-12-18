@@ -1,0 +1,7 @@
+index,Population,Total Loans,Non-Defaults,Defaults,Unresolved,Outcome Coverage (%),Observed Default Rate (%),Total Originated Amount ($M)
+0,All Originated Loans,2260668,1078739,269360,912569,59.63,19.98,34016.12
+1,All Known Outcomes,1348099,1078739,269360,0,100.0,19.98,19424.76
+2,Mature 36-Month Loans,621169,534418,86604,147,99.98,13.95,7753.01
+3,Mature 60-Month Loans,55290,41338,13942,10,99.98,25.22,1092.37
+4,Combined Mature Population,676459,575756,100546,157,99.98,14.87,8845.38
+5,Mature Known Outcomes,676302,575756,100546,0,100.0,14.87,8843.07

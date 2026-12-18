@@ -1,0 +1,9 @@
+# notebook cell 8 - 1. Loan amount
+
+Loan Amount
+Accepted observations outside bins: 33
+Rejected observations outside bins: 0
+
+Debt-to-Income Ratio
+Accepted observations outside bins: 1744
+Rejected observations outside bins: 0
