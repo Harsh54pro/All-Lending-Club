@@ -61,4 +61,8 @@ The brief's target (< 500 KB initial, < 2.5 s LCP on throttled mobile) was met f
 - Not exported from the notebook, so shown as partial or as the original figure: ROC/PR arrays, 2015 calibration bins, per-loan SHAP, full payoff segments (10 of 72 rows), RQ4 frontier ledgers away from the detail points, the capital objective A frontier, 48 of 75 appetite combinations, and full correlation matrices. See `docs/evidence-manifest.md` § Export requests.
 - D4 (econometrics report) is missing from the repository.
 - The odds calculator and the single-loan calculator are illustrative and labelled so. They never use or store personal data.
-- Deployment: see the README. The site is not claimed live until the Pages workflow has deployed it and its smoke test has passed.
+
+## 6. Deployment
+
+- Live at **https://harsh54pro.github.io/All-Lending-Club/**, deployed by `.github/workflows/deploy.yml` (run 50264008967, commit `c20ae0f`): build, all tests and the live smoke test passed.
+- Checked on the live site: all 11 routes and lab modes render; all 49 chart ids present; all 30 evidence figures load; a fresh deep link (`#/profit-lab?s=rq4-joint-optimizer`) opens on the right chart; no console errors and no requests to any other host.

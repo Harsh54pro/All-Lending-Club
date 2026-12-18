@@ -6,6 +6,7 @@ The work covers econometrics (weighted GLMs, WOE/IV, VIF), machine learning (Lig
 
 | | |
 |---|---|
+| **Interactive website** | **[harsh54pro.github.io/All-Lending-Club/](https://harsh54pro.github.io/All-Lending-Club/)**: all four questions as an explorable story, with a risk lab and a profit lab, 49 charts, an evidence drawer on every chart and CSV downloads. Runs entirely in the browser: no login, no tracking |
 | **Notebook** | [`notebooks/all-lending-club-reboot.ipynb`](notebooks/all-lending-club-reboot.ipynb) (62 cells, run on Kaggle) |
 | **Write-ups** | [`reports/`](reports/), seven Markdown reports, one per stage |
 | **All outputs** | [`results/`](results/README.md): 30 figures, 116 tables (CSV), 43 printed outputs |
@@ -132,7 +133,12 @@ Report: [`lending_club_rq4_final.md`](reports/lending_club_rq4_final.md)
 │   ├── tables/<section>/*.csv
 │   └── text_outputs/<section>/*.txt
 ├── scripts/
-│   └── extract_notebook_outputs.py     # rebuilds results/ from the notebook
+│   ├── extract_notebook_outputs.py     # rebuilds results/ from the notebook
+│   ├── export_web_data.py              # results/tables -> versioned JSON for the website
+│   └── validate_web_data.py            # checks the JSON against report figures, units and hashes
+├── web/                                # the website (React + TypeScript + Vite + ECharts)
+├── docs/                               # website brief, evidence manifest, data dictionary, verification
+├── .github/workflows/deploy.yml        # validate, test, build, deploy to GitHub Pages
 ├── data/
 │   ├── README.md                       # where to get the raw data
 │   └── acceptance_sample.parquet       # 300k-row RQ1 sample
@@ -147,6 +153,16 @@ pip install -r requirements.txt
 # 2. rebuild results/ from the executed notebook
 python scripts/extract_notebook_outputs.py notebooks/all-lending-club-reboot.ipynb results
 ```
+
+Website (Node 20+; the raw data is not needed):
+
+```bash
+python scripts/export_web_data.py --tables results/tables --reports reports --out web/public/data
+python scripts/validate_web_data.py
+cd web && npm ci && npm test && npm run dev      # http://localhost:5173
+```
+
+Every push to `main` re-runs these checks plus browser tests and redeploys the site. See [`docs/verification.md`](docs/verification.md) for what was verified and what is still missing.
 
 ## Limitations (stated honestly)
 
